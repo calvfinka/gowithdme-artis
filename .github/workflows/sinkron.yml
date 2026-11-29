@@ -1,13 +1,13 @@
 # Sinkron Direktori Artis: ambil event dari Supabase, bangun ulang halaman artis, commit bila berubah.
 # Jalan sehari sekali (status "H-n" ikut segar), segera setelah event berline-up terbit (supabase/auto_sinkron_artis.sql),
-# saat src/tools/js diubah, atau manual: tab Actions > "Sinkron artis" > Run workflow.
+# saat src/tools/js/css diubah, atau manual: tab Actions > "Sinkron artis" > Run workflow.
 name: Sinkron artis
 on:
   schedule: [{cron: "17 21 * * *"}]  # 04.17 WIB; pemicu utama tetap dari Supabase
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["src/**", "tools/**", "js/**", "assets/**", ".github/workflows/sinkron.yml"]
+    paths: ["src/**", "tools/**", "js/**", "css/**", "assets/**", ".github/workflows/sinkron.yml"]
 permissions:
   contents: write
   pages: write
@@ -24,7 +24,7 @@ jobs:
       - name: Ambil data dan bangun
         run: |
           python3 tools/gen_events.py
-          export GWM_VER=$(git log -1 --format=%cd --date=format:%Y%m%d%H%M -- src tools js assets)
+          export GWM_VER=$(git log -1 --format=%cd --date=format:%Y%m%d%H%M -- src tools js css assets)
           python3 tools/build.py
           python3 tools/cek_hasil.py
       - name: Commit jika berubah

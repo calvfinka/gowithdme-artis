@@ -19,7 +19,7 @@ supabase/            auto_sinkron_artis.sql (pemicu bangun ulang otomatis)
 Tiap nama di kolom `lineup` sebuah event menjadi satu halaman artis (`/id/<slug>`). Halaman event, poster, dan tombol tiket tetap di situs utama
 (`https://gowithdme.com/<bahasa>/e/<slug>`), jadi semua tautan ke event berupa alamat penuh.
 
-**Sinkron** (`.github/workflows/sinkron.yml`): sehari sekali (status "H-n" ikut segar), segera setelah event berline-up terbit (pemicu Supabase), saat `src/tools/js` diubah, atau manual di Actions > "Sinkron artis" > Run workflow. Workflow mengambil data, membangun, memeriksa hasil (`cek_hasil.py`), lalu commit bila berubah.
+**Sinkron** (`.github/workflows/sinkron.yml`): sehari sekali (status "H-n" ikut segar), segera setelah event berline-up terbit (pemicu Supabase), saat `src/tools/js/css` diubah, atau manual di Actions > "Sinkron artis" > Run workflow. Workflow mengambil data, membangun, memeriksa hasil (`cek_hasil.py`), lalu commit bila berubah.
 
 ## Uji lokal
 ```

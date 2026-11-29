@@ -232,7 +232,13 @@
     if (a === "toreg") return show(loginView(true)); if (a === "tologin") return show(loginView(false));
     if (a === "google") { loadSb().then(function (sb) { return sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } }); }).then(function (r) { if (r && r.error) throw r.error; }).catch(function (x) { say(why(x), true); }); }
   }
-  function onChange(ev) { if (ev.target.name === "field" && ev.target.form.dataset.f === "edit") show(editView(ev.target.value)); }
+  /* Ganti bagian yang diubah tanpa menghapus alasan dan link bukti yang sudah diketik. */
+  function onChange(ev) {
+    var t = ev.target; if (t.name !== "field" || t.form.dataset.f !== "edit") return;
+    var al = t.form.elements.alasan.value, bk = t.form.elements.bukti.value;
+    show(editView(t.value));
+    var el = DLG.querySelector("form").elements; el.alasan.value = al; el.bukti.value = bk; el.field.focus();
+  }
   function onInput() {}
   function onSubmit(ev) {
     ev.preventDefault(); if (BUSY) return; var f = ev.target, k = f.dataset.f, el = f.elements;
