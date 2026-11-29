@@ -9,10 +9,13 @@ test("links: platform + https, kata 'utama' menandai link utama", () => {
     { platform: "instagram", url: "https://instagram.com/slank", is_primary: true },
     { platform: "spotify", url: "https://open.spotify.com/artist/1", is_primary: false }] });
 });
-test("links: platform tak dikenal, http biasa, atau tanpa alamat ditolak dengan nomor baris", () => {
-  assert.deepEqual(parseList("links", "instagram https://a.com/x\nfacebook https://fb.com/x"), { ok: false, line: 2 });
-  assert.deepEqual(parseList("links", "instagram http://instagram.com/x"), { ok: false, line: 1 });
+test("links: baris salah dilewati, bukan menggagalkan semua; semua salah -> gagal", () => {
+  const r = parseList("links", "instagram https://instagram.com/x\nfacebook https://fb.com/x");
+  assert.equal(r.ok, true); assert.deepEqual(r.arr.map(x => x.platform), ["instagram", "website"]);
+  const r2 = parseList("links", "instagram https://instagram.com/x\ninstagram http://instagram.com/x\nsaya suka");
+  assert.equal(r2.ok, true); assert.deepEqual(r2.arr.map(x => x.platform), ["instagram"]); assert.deepEqual(r2.skipped.map(z => z.line), [2, 3]);
   assert.deepEqual(parseList("links", "instagram"), { ok: false, line: 1 });
+  assert.deepEqual(parseList("links", "instagram http://instagram.com/x"), { ok: false, line: 1 });
 });
 test("members: nama | peran | masuk | keluar | status", () => {
   const r = parseList("members", "Kaka | Vokal | 1996 | | aktif\nBimbim");
@@ -46,24 +49,39 @@ test("errKey: kode dari trigger, duplikat, login, dan jaringan", () => {
 });
 
 test("validasi ganda: link kembar, dua link utama, alias kembar, tahun keluar < masuk ditolak dengan nomor baris", () => {
-  assert.deepEqual(parseList("links", "instagram https://instagram.com/a\ninstagram https://INSTAGRAM.com/A"), { ok: false, line: 2 });
-  assert.deepEqual(parseList("links", "instagram https://instagram.com/a utama\ninstagram https://instagram.com/b utama"), { ok: false, line: 2 });
+  const dup = parseList("links", "instagram https://instagram.com/a\ninstagram https://INSTAGRAM.com/A");
+  assert.equal(dup.arr.length, 1); assert.equal(dup.skipped[0].line, 2);
+  const dua = parseList("links", "instagram https://instagram.com/a utama\ninstagram https://instagram.com/b utama");
+  assert.deepEqual(dua.arr.map(x => x.is_primary), [true, false]);
   assert.equal(parseList("links", "instagram https://instagram.com/a utama\nspotify https://open.spotify.com/artist/1 utama").ok, true);
   assert.deepEqual(parseList("alias", "Slank\nslank"), { ok: false, line: 2 });
   assert.deepEqual(parseList("members", "A | b | 2005 | 2001 | keluar"), { ok: false, line: 1 });
   assert.equal(parseList("members", "A | b | 2001 | 2001 | keluar").ok, true);
 });
 
-test("links: platform dikenali dari alamat, judul berakhiran titik dua dilewati, linktree ditolak", () => {
+test("links: platform dikenali dari alamat, judul berakhiran titik dua dilewati", () => {
   const r = parseList("links", "Instagram:\nhttps://instagram.com/perunggu_\nhttps://twitter.com/perunggu utama\nyoutube https://youtu.be/abc");
   assert.deepEqual(r.arr, [
     { platform: "instagram", url: "https://instagram.com/perunggu_", is_primary: false },
     { platform: "x", url: "https://twitter.com/perunggu", is_primary: true },
     { platform: "youtube", url: "https://youtu.be/abc", is_primary: false }]);
-  assert.deepEqual(parseList("links", "https://linktr.ee/perunggu_"), { ok: false, line: 1 });
-  assert.deepEqual(parseList("links", "https://open.spotify.com/artist/1\nhttps://open.spotify.com/artist/1"), { ok: false, line: 2 });
+  assert.equal(r.skipped, undefined);
+  const k = parseList("links", "https://open.spotify.com/artist/1\nhttps://open.spotify.com/artist/1");
+  assert.equal(k.arr.length, 1); assert.equal(k.skipped.length, 1);
 });
-
+test("7 platform: Perunggu lolos (Linktree, Instagram, YouTube channel), situs lain jadi website", () => {
+  const r = parseList("links", "Official links:\nhttps://linktr.ee/perunggu_\nhttps://instagram.com/perunggu_\nhttps://www.youtube.com/channel/UCTkiKmLQPAC_pR9Nbnc-4IA\nhttps://perunggu.band/tour");
+  assert.equal(r.ok, true); assert.equal(r.skipped, undefined);
+  assert.deepEqual(r.arr.map(x => x.platform), ["linktree", "instagram", "youtube", "website"]);
+  assert.equal(parseList("links", "Link utama (semua link ada disini): https://linktr.ee/perunggu_").arr[0].is_primary, true);
+});
+test("links: label tidak cocok alamat dilewati; host aneh dan lebih dari 10 link dijaga", () => {
+  assert.equal(parseList("links", "instagram https://example.com/x\nhttps://instagram.com/ok").skipped.length, 1);
+  for (const bad of ["https://localhost/x", "https://example.com:8443/x", "https://user@example.com/x", "https://192.168.1.1/x"])
+    assert.equal(parseList("links", bad + "\nhttps://instagram.com/ok").skipped.length, 1, bad);
+  const many = Array.from({ length: 12 }, (_, i) => "https://site" + i + ".com/").join("\n");
+  const r = parseList("links", many); assert.equal(r.arr.length, 10); assert.equal(r.skipped.length, 2);
+});
 test("removedItems: usulan yang membuang link lama terdeteksi, yang hanya menambah tidak", () => {
   const old = [{ platform: "instagram", url: "https://instagram.com/perunggu_", is_primary: true }];
   const ganti = parseList("links", "youtube https://youtube.com/@perunggu").arr;

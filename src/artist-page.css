@@ -76,6 +76,8 @@ main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 .bt{font-size:13px;font-weight:700;border-radius:9px;padding:8px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .bt:hover{background:var(--hover)}
 .bt.pri{background:var(--brand);border-color:var(--brand);color:var(--bink)}
+.bt.ic{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0}
+.bt.ic svg{display:block}
 .bt.pri:hover{filter:brightness(1.08);background:var(--brand)}
 .ev[data-st="ended"]{opacity:.85}
 .ev[data-st="ended"] .ac{display:none}

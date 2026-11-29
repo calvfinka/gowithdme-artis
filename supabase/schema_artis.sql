@@ -71,6 +71,8 @@ language sql immutable as $$
     when 'youtube'   then 'youtube\.com|youtu\.be'
     when 'tiktok'    then 'tiktok\.com'
     when 'x'         then 'x\.com|twitter\.com'
+    when 'linktree'  then 'linktr\.ee'
+    when 'website'   then '[a-z0-9-]+\.[a-z]{2,}'
     else '$^' end || ')(/|\?|#|$)') $$;
 
 -- 2) Tabel ------------------------------------------------------------------------------------------------
@@ -127,7 +129,7 @@ end $$;
 create table if not exists public.artist_links(
   id uuid primary key default gen_random_uuid(),
   artist_id uuid not null references public.artists(id) on delete cascade,
-  platform text not null check (platform in ('instagram','spotify','youtube','tiktok','x')),
+  platform text not null check (platform in ('instagram','spotify','youtube','tiktok','x','linktree','website')),
   url text not null check (char_length(url) <= 300 and public.artist_link_ok(platform, url)),
   is_primary boolean not null default false);
 create unique index if not exists artist_links_uniq on public.artist_links(artist_id, platform, lower(url));

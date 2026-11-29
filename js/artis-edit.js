@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   var CFG = { url: "https://jhqkylnqvhrljpaknjcg.supabase.co", key: "sb_publishable_WEpourxfk4IKga2XyxKucQ_hkmxuJnY" };
-  var PLAT = ["instagram", "spotify", "youtube", "tiktok", "x"], LISTS = ["links", "members", "alias", "songs"];
+  var PLAT = ["instagram", "spotify", "youtube", "tiktok", "x", "linktree", "website"], CORE = ["instagram", "spotify", "youtube", "tiktok", "x"], LISTS = ["links", "members", "alias", "songs"];
   var FIELDS = ["bio_singkat", "genre", "kota_asal", "label", "nama_asli", "nama_panggung", "tahun_aktif_mulai", "tahun_aktif_selesai", "links", "members", "alias", "songs"];
   var MAXLEN = { nama_panggung: 80, nama_asli: 120, genre: 80, kota_asal: 80, label: 80, bio_singkat: 500 };
 
@@ -15,7 +15,7 @@
   function yr(s) { s = trim(s); return /^\d{4}$/.test(s) ? +s : null; }
   /* Satu baris link -> [_, platform, url, "utama"|undefined] atau null. Platform boleh ditulis, boleh dideteksi dari alamatnya. */
   function detectLink(l) {
-    var u = /(https:\/\/\S+)/i.exec(l), url, rest, prim, tok, host, d, plat;
+    var u = /(https:\/\/\S+)/i.exec(l), url, rest, prim, tok, host, d;
     if (!u) return null;
     url = u[1]; rest = l.replace(url, " ");
     prim = /\b(utama|primary)\b/i.test(rest);
@@ -23,22 +23,23 @@
     if (tok === "twitter") tok = "x";
     host = ((/^https:\/\/([^\/?#]+)/i.exec(url) || [])[1] || "").toLowerCase();
     d = /(^|\.)(instagram\.com|instagr\.am)$/.test(host) ? "instagram" : /(^|\.)(spotify\.com|spotify\.link|spoti\.fi)$/.test(host) ? "spotify"
-      : /(^|\.)(youtube\.com|youtu\.be)$/.test(host) ? "youtube" : /(^|\.)tiktok\.com$/.test(host) ? "tiktok" : /(^|\.)(x\.com|twitter\.com)$/.test(host) ? "x" : "";
-    plat = PLAT.indexOf(tok) >= 0 ? tok : d;
-    return plat ? [null, plat, url, prim ? "utama" : undefined] : null;
+      : /(^|\.)(youtube\.com|youtu\.be)$/.test(host) ? "youtube" : /(^|\.)tiktok\.com$/.test(host) ? "tiktok" : /(^|\.)(x\.com|twitter\.com)$/.test(host) ? "x"
+      : /(^|\.)linktr\.ee$/.test(host) ? "linktree" : /^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(host) ? "website" : "";
+    if (!d || url.length > 300) return null;
+    if (CORE.indexOf(tok) >= 0 && tok !== d) return null; /* label platform tidak cocok dengan alamatnya */
+    return [null, d, url, prim ? "utama" : undefined];
   }
   /* Teks baris -> daftar objek. Gagal -> {ok:false,line:n}. */
   function parseList(field, text) {
-    var ls = lines(text), out = [], i, p, m, st, seen = {};
+    var ls = lines(text), out = [], i, p, m, st, seen = {}, skipped = [];
     for (i = 0; i < ls.length; i++) {
       if (field === "links") {
         if (/:\s*$/.test(ls[i]) && !/https?:/i.test(ls[i])) continue;
         m = detectLink(ls[i]);
-        if (!m) return { ok: false, line: i + 1 };
-        var kk = m[1].toLowerCase() + " " + m[2].toLowerCase(), pk = "P " + m[1].toLowerCase();
-        if (seen[kk] || (m[3] && seen[pk])) return { ok: false, line: i + 1 };
-        seen[kk] = 1; if (m[3]) seen[pk] = 1;
-        out.push({ platform: m[1].toLowerCase(), url: m[2], is_primary: !!m[3] });
+        var kk = m && m[1] + " " + m[2].toLowerCase(), pk = m && "P " + m[1];
+        if (!m || seen[kk] || out.length >= 10) { skipped.push({ line: i + 1, text: ls[i].slice(0, 60) }); continue; }
+        seen[kk] = 1; var isP = !!m[3] && !seen[pk]; if (isP) seen[pk] = 1;
+        out.push({ platform: m[1], url: m[2], is_primary: isP });
       } else if (field === "members") {
         p = ls[i].split("|").map(trim); st = (p[4] || "aktif").toLowerCase();
         if (!p[0] || ["aktif", "keluar", "hiatus"].indexOf(st) < 0) return { ok: false, line: i + 1 };
@@ -56,6 +57,7 @@
         out.push({ judul: p });
       }
     }
+    if (field === "links" && skipped.length) return out.length ? { ok: true, arr: out, skipped: skipped } : { ok: false, line: skipped[0].line };
     return { ok: true, arr: out };
   }
   /* Daftar dari database -> teks baris (kebalikan parseList). */
@@ -111,11 +113,11 @@
       ok_report: "Laporanmu diterima. Terima kasih.", login: "Masuk", register: "Daftar", login_h: "Masuk untuk melanjutkan", login_p: "Edit, foto, dan laporan butuh akun GoWithDME. Kamu tetap bisa melihat halaman tanpa masuk.",
       email: "Email", pass: "Kata sandi (min. 8 karakter)", nick: "Nama panggilan", google: "Lanjut dengan Google", or: "atau", to_reg: "Belum punya akun? Daftar", to_login: "Sudah punya akun? Masuk",
       confirm: "Cek email-mu untuk konfirmasi, lalu masuk.", edit_h: "Usul perubahan", field: "Bagian yang diubah", new_val: "Isi baru", reason: "Alasan (opsional)", proof: "Link bukti (opsional, https://…)",
-      hint_links: "Satu baris satu link (https). Cukup tempel alamatnya, platform dikenali otomatis. Tambah kata “utama” untuk link utama. Platform: instagram, spotify, youtube, tiktok, x. Linktree dan situs lain belum didukung.", hint_members: "Satu baris satu anggota: nama | peran | tahun masuk | tahun keluar | status (aktif/keluar/hiatus).",
+      hint_links: "Satu baris satu link (https). Cukup tempel alamatnya, platform dikenali otomatis. Tambah kata “utama” untuk link utama. Platform: instagram, spotify, youtube, tiktok, x, linktree, atau situs lain (website). Baris yang tidak dikenal dilewati.", hint_members: "Satu baris satu anggota: nama | peran | tahun masuk | tahun keluar | status (aktif/keluar/hiatus).",
       hint_alias: "Satu baris satu nama: nama lain | keterangan (opsional).", hint_songs: "Satu baris satu judul, maksimal 5.", hint_replace: "Yang kamu kirim menggantikan seluruh daftar saat ini.",
       photo_h: "Tambah foto", file: "Berkas foto (JPG/PNG/WebP, maks 5 MB)", caption: "Keterangan (opsional)", credit_src: "Sumber / kredit fotografer", own: "Saya pemilik foto ini atau punya izin mengunggahnya.",
       report_h: "Laporkan", kind: "Jenis laporan", k_data_salah: "Data salah", k_foto_salah: "Foto salah", k_spam: "Spam", desc: "Penjelasan", report_hint: "Untuk mengubah alamat, status, atau tanda verifikasi artis, kirim laporan di sini.",
-      line_err: "Format baris {n} tidak sesuai.", drop_warn: "Usulan ini MENGHAPUS dari daftar:\n{x}\n\nKalau kamu hanya ingin menambah, batalkan, lalu biarkan baris lama tetap ada dan tambahkan baris baru di bawahnya. Lanjut kirim?", pick_file: "Pilih berkas foto dulu.", file_bad: "Berkas harus JPG, PNG, atau WebP, maksimal 5 MB.", need_own: "Centang pernyataan kepemilikan dulu.",
+      line_err: "Format baris {n} tidak sesuai.", skip_note: "[Otomatis] {n} baris dilewati karena tidak dikenal: {x}", skip_ok: "{n} baris dilewati karena tidak dikenal. Baris yang benar sudah masuk antrean.", drop_warn: "Usulan ini MENGHAPUS dari daftar:\n{x}\n\nKalau kamu hanya ingin menambah, batalkan, lalu biarkan baris lama tetap ada dan tambahkan baris baru di bawahnya. Lanjut kirim?", pick_file: "Pilih berkas foto dulu.", file_bad: "Berkas harus JPG, PNG, atau WebP, maksimal 5 MB.", need_own: "Centang pernyataan kepemilikan dulu.",
       e_umum: "Terjadi kesalahan. Coba lagi.", e_jaringan: "Koneksi bermasalah. Coba lagi.", e_izin: "Ditolak. Masuk dulu, lalu coba lagi.", e_login_salah: "Email atau kata sandi salah.", e_email_belum: "Email belum dikonfirmasi.", e_sudah_daftar: "Email sudah terdaftar. Silakan masuk.",
       e_duplikat: "Kamu sudah punya usulan menunggu untuk bagian ini.", e_tidak_ada_perubahan: "Isinya sama dengan yang sekarang.", e_terlalu_banyak_pengajuan: "Terlalu banyak usulan dalam satu jam. Coba lagi nanti.", e_terlalu_banyak_antrean: "Terlalu banyak foto menunggu. Tunggu admin memeriksanya.",
       e_terlalu_banyak_laporan: "Terlalu banyak laporan dalam satu jam. Coba lagi nanti.", e_link_tidak_valid: "Ada link yang tidak valid. Pakai https dan alamat resmi platformnya.", e_item_tidak_valid: "Ada baris yang kosong atau tidak lengkap.", e_json_invalid: "Format isian tidak valid.",
@@ -130,18 +132,28 @@
       ok_report: "Your report was received. Thank you.", login: "Log in", register: "Sign up", login_h: "Log in to continue", login_p: "Editing, photos and reports need a GoWithDME account. You can still browse without logging in.",
       email: "Email", pass: "Password (min. 8 characters)", nick: "Nickname", google: "Continue with Google", or: "or", to_reg: "No account? Sign up", to_login: "Have an account? Log in",
       confirm: "Check your email to confirm, then log in.", edit_h: "Suggest a change", field: "What to change", new_val: "New value", reason: "Reason (optional)", proof: "Proof link (optional, https://…)",
-      hint_links: "One link per line (https). Just paste the address; the platform is detected automatically. Add “primary” for the main link. Platforms: instagram, spotify, youtube, tiktok, x. Linktree and other sites are not supported.", hint_members: "One member per line: name | role | year joined | year left | status (aktif/keluar/hiatus).",
+      hint_links: "One link per line (https). Just paste the address; the platform is detected automatically. Add “primary” for the main link. Platforms: instagram, spotify, youtube, tiktok, x, linktree, or any other site (website). Unrecognised lines are skipped.", hint_members: "One member per line: name | role | year joined | year left | status (aktif/keluar/hiatus).",
       hint_alias: "One name per line: other name | note (optional).", hint_songs: "One title per line, up to 5.", hint_replace: "What you send replaces the whole current list.",
       photo_h: "Add a photo", file: "Photo file (JPG/PNG/WebP, max 5 MB)", caption: "Caption (optional)", credit_src: "Source / photographer credit", own: "I own this photo or have permission to upload it.",
       report_h: "Report", kind: "Report type", k_data_salah: "Wrong data", k_foto_salah: "Wrong photo", k_spam: "Spam", desc: "Details", report_hint: "To change an artist's address, status or verification mark, send a report here.",
-      line_err: "Line {n} has the wrong format.", drop_warn: "This proposal REMOVES from the list:\n{x}\n\nIf you only want to add, cancel, keep the old lines and add new lines below them. Send anyway?", pick_file: "Choose a photo file first.", file_bad: "File must be JPG, PNG or WebP, max 5 MB.", need_own: "Please tick the ownership statement.",
+      line_err: "Line {n} has the wrong format.", skip_note: "[Auto] {n} line(s) skipped as unrecognised: {x}", skip_ok: "{n} line(s) were skipped as unrecognised. The valid lines are in the queue.", drop_warn: "This proposal REMOVES from the list:\n{x}\n\nIf you only want to add, cancel, keep the old lines and add new lines below them. Send anyway?", pick_file: "Choose a photo file first.", file_bad: "File must be JPG, PNG or WebP, max 5 MB.", need_own: "Please tick the ownership statement.",
       e_umum: "Something went wrong. Try again.", e_jaringan: "Connection problem. Try again.", e_izin: "Not allowed. Log in first, then try again.", e_login_salah: "Wrong email or password.", e_email_belum: "Email not confirmed yet.", e_sudah_daftar: "Email already registered. Please log in.",
       e_duplikat: "You already have a pending suggestion for this part.", e_tidak_ada_perubahan: "That is the same as the current value.", e_terlalu_banyak_pengajuan: "Too many suggestions in one hour. Try again later.", e_terlalu_banyak_antrean: "Too many photos waiting. Wait for admin review.",
       e_terlalu_banyak_laporan: "Too many reports in one hour. Try again later.", e_link_tidak_valid: "A link is invalid. Use https and the platform's official address.", e_item_tidak_valid: "A line is empty or incomplete.", e_json_invalid: "Invalid input format.",
       e_terlalu_banyak_item: "Too many lines.", e_tahun_tidak_valid: "Year must be 4 digits between 1900 and 2100.", e_bio_terlalu_panjang: "Bio is limited to 500 characters.", e_teks_terlalu_panjang: "Text is too long.", e_nama_kosong: "Stage name cannot be empty.",
       e_path_bukan_milikmu: "Invalid file.", e_file_not_found: "File was not uploaded. Try again.", e_artist_not_found: "Artist not found.", e_file_ditolak: "File rejected. Use JPG, PNG or WebP up to 5 MB." }
   }[L];
-  var PL = { instagram: "Instagram", spotify: "Spotify", youtube: "YouTube", tiktok: "TikTok", x: "X" };
+  var PL = { instagram: "Instagram", spotify: "Spotify", youtube: "YouTube", tiktok: "TikTok", x: "X", linktree: "Linktree", website: "Website" };
+  /* Ikon garis SVG bawaan (tanpa berkas luar), 24x24, mewarisi warna teks. */
+  var IC = {
+    instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>',
+    youtube: '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>',
+    spotify: '<circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7.5-.7 10.5 1M7.5 12.8c3-.8 6-.5 8.5 1M8 16c2.5-.6 5-.4 7 .8"/>',
+    tiktok: '<path d="M14 3v11.2a3.8 3.8 0 1 1-3.8-3.8M14 3c.3 2.6 2.1 4.4 5 4.6"/>',
+    x: '<path d="M5 5l14 14M19 5L5 19"/>',
+    link: '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>'
+  };
+  function icon(plat) { return '<svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + (IC[plat] || IC.link) + "</svg>"; }
   function e(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   var P = null, SB = null, USER = null, PEND = null, BUSY = false, DLG = null, HIST = false, MINE = {};
   function why(x) { return T["e_" + errKey(x)] || T.e_umum; }
@@ -163,7 +175,7 @@
     }
     var ln = (a.artist_links || []).filter(function (x) { return /^https:\/\//i.test(x.url); }).sort(function (x, y) { return (y.is_primary ? 1 : 0) - (x.is_primary ? 1 : 0); });
     if (box && ln.length) {
-      box.innerHTML = ln.map(function (x) { return '<a class="bt' + (x.is_primary ? " pri" : "") + '" href="' + e(x.url) + '" target="_blank" rel="noopener noreferrer nofollow ugc">' + e(PL[x.platform] || x.platform) + "</a>"; }).join("");
+      box.innerHTML = ln.map(function (x) { var nm = PL[x.platform] || x.platform, ttl = x.platform === "website" ? nm + " · " + x.url.replace(/^https:\/\/(www\.)?/i, "").split(/[\/?#]/)[0] : nm; return '<a class="bt ic' + (x.is_primary ? " pri" : "") + '" href="' + e(x.url) + '" target="_blank" rel="noopener noreferrer nofollow ugc" aria-label="' + e(ttl) + '" title="' + e(ttl) + '">' + icon(x.platform) + "</a>"; }).join("");
       box.hidden = false;
     }
   }
@@ -313,12 +325,12 @@
     }
     if (!P || !USER) return;
     if (k === "edit") {
-      var field = el.field.value, val;
-      if (LISTS.indexOf(field) > -1) { var r = parseList(field, el.val.value); if (!r.ok) return say(T.line_err.replace("{n}", r.line), true); var gone = removedItems(field, cur0(field), r.arr); if (gone.length && !(typeof confirm === "function" && confirm(T.drop_warn.replace("{x}", gone.join("\n"))))) return; val = JSON.stringify(r.arr); } else val = trim(el.val.value);
-      var al = trim(el.alasan.value) || null, bk = trim(el.bukti.value) || null, old = MINE[field];
+      var field = el.field.value, val, skipN = 0, skipX = "";
+      if (LISTS.indexOf(field) > -1) { var r = parseList(field, el.val.value); if (!r.ok) return say(T.line_err.replace("{n}", r.line), true); skipN = (r.skipped || []).length; skipX = (r.skipped || []).slice(0, 3).map(function (z) { return z.line + ": " + z.text; }).join("; "); var gone = removedItems(field, cur0(field), r.arr); if (gone.length && !(typeof confirm === "function" && confirm(T.drop_warn.replace("{x}", gone.join("\n"))))) return; val = JSON.stringify(r.arr); } else val = trim(el.val.value);
+      var al = trim(el.alasan.value) || null; if (skipN) al = (T.skip_note.replace("{n}", skipN).replace("{x}", skipX) + (al ? " | " + al : "")).slice(0, 500); var  bk = trim(el.bukti.value) || null, old = MINE[field];
       busy(true); return (old ? SB.rpc("artist_replace_edit", { p_id: old.id, p_nilai: val, p_alasan: al, p_bukti: bk })
         : SB.from("artist_edits").insert({ artist_id: P.id, field: field, nilai_baru: val, alasan: al, bukti_link: bk }))
-        .then(function (r) { if (r.error) throw r.error; busy(false); show(doneView(T.ok_edit)); }).catch(function (x) { busy(false); say(why(x), true); });
+        .then(function (r) { if (r.error) throw r.error; busy(false); show(doneView(T.ok_edit + (skipN ? " " + T.skip_ok.replace("{n}", skipN) : ""))); }).catch(function (x) { busy(false); say(why(x), true); });
     }
     if (k === "report") {
       var kt = trim(el.ket.value); if (kt.length < 3) return say(T.e_umum, true);
