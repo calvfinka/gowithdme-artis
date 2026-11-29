@@ -11,7 +11,7 @@ src/                 sumber tampilan: artist-page.* (halaman artis), artists-ind
 tools/               gen_events.py (ambil data), build.py (bangun), cek_hasil.py (periksa), serve.py (uji lokal)
 data/events.json     event berline-up dari Supabase (diperbarui workflow)
 js/theme.js          tema terang/gelap       assets/favicon.svg
-supabase/            auto_sinkron_artis.sql (pemicu bangun ulang otomatis)
+supabase/            auto_sinkron_artis.sql (pemicu bangun ulang otomatis), patch_artis_apple_music.sql (platform Apple Music; jalankan SEBELUM js/artis-edit.js terbaru)
 .github/workflows/   sinkron.yml
 ```
 
@@ -30,6 +30,12 @@ python3 tools/serve.py 8000          # buka http://localhost:8000/id/
 npm test                             # uji logika status mendatang/berlangsung/selesai
 ```
 Variabel build: `GWM_SITE` (alamat situs ini), `GWM_MAIN` (situs utama, default https://gowithdme.com), `GWM_TODAY` (paksa tanggal, format YYYY-MM-DD), `GWM_VER` (versi `?v=`).
+
+## Tata letak halaman artis
+Urutan tetap, dari atas: [1] foto + nama + info profil (genre, asal, tahun aktif), [2] baris ikon link resmi (bulat, 1 baris, bisa digeser), [3] jadwal manggung (3 kartu ringkas Tanggal - Nama Event - Kota, sisanya di balik "Lihat Semua"), [4] biografi dan sisanya.
+Ikon: logo asli dari logo.dev (PNG 128), cadangan Simple Icons berwarna, lalu ikon tautan bawaan. Bila punya kunci publik logo.dev, isi `LOGO_TOKEN` di `js/artis-edit.js`.
+Parser link: hanya baris yang memuat `https://` yang dibaca; judul, `===`, dan label seperti "Instagram:" diabaikan; satu baris aneh tidak menggagalkan usulan.
+`js/artis-edit.js` harus sama persis dengan `js/artis-edit.js` di repo admin.
 
 ## Aturan yang harus dijaga
 - **Logika nama -> slug harus sama dengan repo utama.** `split_lineup`, `_akey`, `_aslug`, dan perulangan `ARTISTS` ada di `tools/build.py` di kedua repo. Halaman event di repo utama menaut ke `artis.gowithdme.com/<bahasa>/<slug>`; bila logikanya beda, tautan bisa mengarah ke halaman yang tidak ada. Ubah di satu repo, ubah juga di satunya.

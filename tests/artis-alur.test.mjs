@@ -29,12 +29,15 @@ test("admin (model): setujui = ganti seluruh daftar; Kembalikan = nilai lama pul
 
 import fs from "node:fs";
 const src = fs.readFileSync(new URL("../js/artis-edit.js", import.meta.url), "utf8");
-test("ikon: tujuh platform punya ikon SVG bawaan, tanpa berkas luar, tombol punya label aksesibilitas", () => {
-  const ic = src.slice(src.indexOf("var IC = {"), src.indexOf("function icon("));
-  for (const k of ["instagram", "youtube", "spotify", "tiktok", "x", "link"]) assert.match(ic, new RegExp("\\b" + k + ": '<"), k);
-  assert.match(src, /IC\[plat\] \|\| IC\.link/); /* linktree dan website memakai ikon Link */
-  assert.doesNotMatch(ic, /https?:|<img|<image|href=/);
-  assert.match(src, /aria-label="' \+ e\(ttl\)/);
+test("ikon: logo asli dari logo.dev (PNG 128), cadangan Simple Icons berwarna, lalu ikon tautan bawaan; tombol punya label aksesibilitas", () => {
+  for (const k of ["instagram.com", "youtube.com", "spotify.com", "tiktok.com", "x.com", "music.apple.com", "linktr.ee"]) assert.match(src, new RegExp('"' + k.replace(/\./g, "\\.") + '"'), k);
+  assert.match(src, /https:\/\/img\.logo\.dev\/" \+ host \+ "\?format=png&size=128/);
+  assert.match(src, /https:\/\/cdn\.simpleicons\.org\/" \+ b\[1\] \+ "\/" \+ b\[2\]/);
+  for (const [slug, warna] of [["instagram", "E4405F"], ["youtube", "FF0000"], ["spotify", "1DB954"], ["tiktok", "000000"], ["x", "000000"], ["applemusic", "FA243C"], ["linktree", "43E660"]])
+    assert.match(src, new RegExp('\\["[a-z.]+", "' + slug + '", "' + warna + '"\\]'), slug);
+  assert.match(src, /img\.onerror = function \(\) \{ k\+\+; if \(k < urls\.length\)/); /* rantai cadangan */
+  assert.match(src, /a\.setAttribute\("aria-label", ttl\)/);
+  assert.match(src, /referrerPolicy = "no-referrer"/);
 });
 test("ikon muncul hanya setelah ACC: halaman publik membaca artist_links, usulan ada di artist_edits", () => {
   assert.match(src, /a\.artist_links/); /* tampilan publik */
@@ -50,6 +53,8 @@ test("pengunjung: tempelan contoh Perunggu menghasilkan 3 link, usulan masuk ant
 });
 test("pengunjung: 1 baris tidak dikenal dilewati, sisanya tetap masuk dan peringatan dibuat", () => {
   const r = parseList("links", "https://instagram.com/perunggu_\nlink saya di bio\nhttps://linktr.ee/perunggu_");
-  assert.equal(r.ok, true); assert.equal(r.arr.length, 2); assert.deepEqual(r.skipped, [{ line: 2, text: "link saya di bio" }]);
+  assert.equal(r.ok, true); assert.equal(r.arr.length, 2); assert.equal(r.skipped, undefined); /* baris tanpa https:// diabaikan diam-diam */
+  const r2 = parseList("links", "https://instagram.com/perunggu_\nhttps://bit.ly/x\nhttps://linktr.ee/perunggu_");
+  assert.equal(r2.ok, true); assert.equal(r2.arr.length, 2); assert.deepEqual(r2.skipped, [{ line: 2, text: "https://bit.ly/x" }]);
   assert.match(src, /\[Otomatis\] \{n\} baris dilewati karena tidak dikenal/);
 });

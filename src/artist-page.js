@@ -1,7 +1,7 @@
 /* GoWithDME: halaman artis (/a/<nama>). Di-inline oleh tools/build.py ke setiap halaman artis (id dan en).
    Halaman dibangun statis, jadi status "mendatang / berlangsung / selesai" dihitung saat build dan bisa basi
    sampai sinkron berikutnya. Skrip ini menghitung ulang status memakai tanggal HARI INI di Jakarta (WIB):
-   menggeser event yang sudah lewat ke "Event sebelumnya", memperbarui hitung mundur, ringkasan, dan angka.
+   menggeser event yang sudah lewat ke "Event sebelumnya", memperbarui hitung mundur dan angka, lalu menampilkan 3 kartu pertama (sisanya di balik "Lihat Semua").
    Tanpa JavaScript halaman tetap lengkap (HTML dari build). */
 (function () {
   "use strict";
@@ -60,40 +60,46 @@
   var items = lis.map(function (li, i) { byEl[i] = li; return { i: i, s: li.dataset.s, e: li.dataset.e }; });
   var r = split(items, today);
 
-  function paint(li, st, s) {
-    li.setAttribute("data-st", st);
-    var b = li.querySelector(".bd");
-    if (b) { b.className = "bd st-" + st; b.textContent = label(st, s, today, L); }
-    var tx = li.querySelector(".tx");
-    if (tx) tx.hidden = st === "ended";
-  }
-  r.cur.forEach(function (x, k) {
-    var li = byEl[x.it.i]; paint(li, x.st, x.it.s);
-    li.classList.toggle("nx", k === 0);
-    up.appendChild(li);
-  });
-  r.past.forEach(function (x) {
-    var li = byEl[x.it.i]; paint(li, "ended", x.it.s);
-    li.classList.remove("nx");
-    pa.appendChild(li);
-  });
+  function paint(li, st) { li.setAttribute("data-st", st); }
+  r.cur.forEach(function (x) { var li = byEl[x.it.i]; paint(li, x.st); up.appendChild(li); });
+  r.past.forEach(function (x) { var li = byEl[x.it.i]; paint(li, "ended"); pa.appendChild(li); });
 
   function $(id) { return document.getElementById(id); }
   function show(id, on) { var el = $(id); if (el) el.hidden = !on; }
   show("sec-up", r.cur.length > 0);
   show("sec-pa", r.past.length > 0);
   show("noup", r.cur.length === 0);
-  var n1 = $("n-up"), n2 = $("n-pa");
+  var n1 = $("n-up"), n2 = $("n-pa"), n3 = $("st-up");
   if (n1) n1.textContent = r.cur.length;
   if (n2) n2.textContent = r.past.length;
+  if (n3) n3.textContent = r.cur.length;
 
-  var pill = $("pill"), lead = $("lead");
-  if (r.cur.length) {
-    var f = byEl[r.cur[0].it.i], st0 = r.cur[0].st;
-    if (pill) { pill.className = "pill st-" + st0; pill.textContent = label(st0, r.cur[0].it.s, today, L); }
-    if (lead) lead.textContent = d.lLead.replace("{t}", f.dataset.t).replace("{d}", f.dataset.fd);
-  } else {
-    if (pill) { pill.className = "pill st-none"; pill.textContent = d.lNone; }
-    if (lead) lead.textContent = d.lNone2;
+  /* Daftar manggung ringkas: tampil CAP kartu pertama, sisanya di balik tombol "Lihat Semua".
+     Tanpa JavaScript semua kartu tetap terlihat (HTML dari build). */
+  var CAP = 3;
+  function cap(list, btn) {
+    var kids = [].slice.call(list.children), n = kids.length;
+    kids.forEach(function (li, i) { if (i >= CAP) li.setAttribute("data-x", ""); else li.removeAttribute("data-x"); });
+    if (!btn) return;
+    if (n <= CAP) { list.classList.remove("cap", "open"); btn.hidden = true; return; }
+    var open = list.classList.contains("open");
+    list.classList.add("cap");
+    btn.hidden = false;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? d.lLess : d.lAll.replace("{n}", n);
+    if (!btn._on) {
+      btn._on = true;
+      btn.addEventListener("click", function () {
+        var o = list.classList.toggle("open");
+        btn.setAttribute("aria-expanded", o ? "true" : "false");
+        btn.textContent = o ? d.lLess : d.lAll.replace("{n}", list.children.length);
+      });
+    }
   }
+  cap(up, $("up-all")); cap(pa, $("pa-all"));
+
+  var pill = $("pill");
+  if (r.cur.length) {
+    if (pill) { pill.className = "pill st-" + r.cur[0].st; pill.textContent = label(r.cur[0].st, r.cur[0].it.s, today, L); }
+  } else if (pill) { pill.className = "pill st-none"; pill.textContent = d.lNone; }
 })();
