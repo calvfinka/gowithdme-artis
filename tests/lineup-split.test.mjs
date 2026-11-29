@@ -31,3 +31,8 @@ test("nama asli yang mirip pola aneh tidak dirusak", () => {
     ["510", "$AFA", "Mr. Jono & Joni", "BLOND:ISH", "HOPE!", "Yovie & Nuno"]);
   assert.deepEqual(split("Band {live} Special, Grup [XYZ]"), ["Band {live} Special", "Grup [XYZ]"]);
 });
+test("titik di depan nama dipertahankan (.Feast), titik sisa kalimat tetap dibuang", () => {
+  assert.deepEqual(split("Hindia, .Feast, dan .Feast"), ["Hindia", ".Feast", ".Feast"]);
+  assert.deepEqual(split('{Hindia,.Feast}'), ["Hindia", ".Feast"]);
+  assert.deepEqual(split("Tulus. , ..Raisa, . Kahitna, Enau."), ["Tulus", "Raisa", "Kahitna", "Enau"]);
+});

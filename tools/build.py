@@ -48,13 +48,18 @@ def rapikan_lineup(txt):
             else: xs[-1]+=c
         s=", ".join(x for x in (" ".join(v.split()) for v in xs) if x and x.upper()!="NULL")
     return re.sub(r"[ \t]*\[[ \t]*\d+(?:[ \t]*[,;][ \t]*\d+)*[ \t]*\]","",s)
+def _kupas(x,buang):
+    # buang tanda baca di tepi, KECUALI satu titik di depan huruf yang memang bagian nama (mis. .Feast)
+    y=x.strip(buang); i=x.find(y)
+    if y[:1].isalpha() and i>0 and x[i-1]=="." and (i==1 or x[i-2] in " \t\"'“”‘’"): y="."+y
+    return y
 def split_lineup(txt):
     txt=rapikan_lineup(txt)
     t=re.sub(r"\.\s*Day\s*\d+\s*\([^)]*\):\s*",", ",txt); t=re.sub(r"^\s*Day\s*\d+\s*\([^)]*\):\s*","",t)
     t=re.sub(r"\.\s+Dan masih.*$","",t,flags=re.I)
     out=[]
     for x in re.split(r"[,;\n•]",t):
-        x=re.sub(r"\([^)]*\)","",x).strip(" .\t\"'“”‘’"); x=re.sub(r"^Day\s*\d+\s*:\s*","",x,flags=re.I); x=re.sub(r"^(dan|and)\s+","",x,flags=re.I).strip(" .\"'")
+        x=_kupas(re.sub(r"\([^)]*\)","",x)," .\t\"'“”‘’"); x=re.sub(r"^Day\s*\d+\s*:\s*","",x,flags=re.I); x=_kupas(re.sub(r"^(dan|and)\s+","",x,flags=re.I)," .\"'")
         if re.fullmatch(r"day\s*\d+",x,re.I): continue
         if len(x)<2 or len(x)>60 or _PLACE.search(x): continue
         out.append(x)
