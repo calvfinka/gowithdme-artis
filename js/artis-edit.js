@@ -53,7 +53,7 @@
   function errKey(e) {
     var m = (e && e.message) || String(e || ""), c = e && e.code;
     var codes = ["tidak_ada_perubahan", "terlalu_banyak_pengajuan", "terlalu_banyak_antrean", "terlalu_banyak_laporan", "link_tidak_valid", "item_tidak_valid",
-      "json_invalid", "terlalu_banyak_item", "tahun_tidak_valid", "bio_terlalu_panjang", "teks_terlalu_panjang", "nama_kosong", "path_bukan_milikmu", "file_not_found", "artist_not_found"];
+      "json_invalid", "terlalu_banyak_item", "tahun_tidak_valid", "bio_terlalu_panjang", "teks_terlalu_panjang", "nama_kosong", "sudah_diproses", "path_bukan_milikmu", "file_not_found", "artist_not_found"];
     for (var i = 0; i < codes.length; i++) if (m.indexOf(codes[i]) > -1) return codes[i];
     if (c === "23505" || /duplicate key/i.test(m)) return "duplikat";
     if (/Invalid login credentials/i.test(m)) return "login_salah";
@@ -78,7 +78,7 @@
       st_aktif: "Aktif", st_hiatus: "Hiatus", st_bubar: "Bubar", now: "kini", links: "Link resmi", members: "Anggota", alias: "Nama lain", songs: "Lagu terpopuler", photos: "Foto", credit: "Kredit",
       l_nama_panggung: "Nama panggung", l_nama_asli: "Nama asli", l_genre: "Genre", l_kota_asal: "Kota asal", l_tahun_aktif_mulai: "Tahun aktif (mulai)", l_tahun_aktif_selesai: "Tahun aktif (selesai)",
       l_bio_singkat: "Bio singkat", l_label: "Label", l_links: "Link resmi", l_members: "Anggota", l_alias: "Nama lain", l_songs: "Lagu terpopuler", l_foto: "Foto", l_slug: "Alamat", l_verified: "Verifikasi", l_status: "Status",
-      close: "Tutup", cancel: "Batal", send: "Kirim usulan", sending: "Mengirim…", ok_title: "Terkirim", ok_edit: "Usulanmu masuk antrean dan tampil setelah disetujui admin.", ok_photo: "Fotomu masuk antrean dan tampil setelah disetujui admin.",
+      close: "Tutup", cancel: "Batal", mine: "Usulanmu untuk bagian ini masih menunggu. Ubah isinya lalu kirim untuk menggantinya.", drop: "Batalkan usulan", replace: "Ganti usulan", ok_drop: "Usulanmu sudah dibatalkan.", e_sudah_diproses: "Usulan ini sudah diproses admin. Muat ulang halaman.", send: "Kirim usulan", sending: "Mengirim…", ok_title: "Terkirim", ok_edit: "Usulanmu masuk antrean dan tampil setelah disetujui admin.", ok_photo: "Fotomu masuk antrean dan tampil setelah disetujui admin.",
       ok_report: "Laporanmu diterima. Terima kasih.", login: "Masuk", register: "Daftar", login_h: "Masuk untuk melanjutkan", login_p: "Edit, foto, dan laporan butuh akun GoWithDME. Kamu tetap bisa melihat halaman tanpa masuk.",
       email: "Email", pass: "Kata sandi (min. 8 karakter)", nick: "Nama panggilan", google: "Lanjut dengan Google", or: "atau", to_reg: "Belum punya akun? Daftar", to_login: "Sudah punya akun? Masuk",
       confirm: "Cek email-mu untuk konfirmasi, lalu masuk.", edit_h: "Usul perubahan", field: "Bagian yang diubah", new_val: "Isi baru", reason: "Alasan (opsional)", proof: "Link bukti (opsional, https://…)",
@@ -97,7 +97,7 @@
       st_aktif: "Active", st_hiatus: "On hiatus", st_bubar: "Disbanded", now: "present", links: "Official links", members: "Members", alias: "Also known as", songs: "Top songs", photos: "Photos", credit: "Credit",
       l_nama_panggung: "Stage name", l_nama_asli: "Real name", l_genre: "Genre", l_kota_asal: "Hometown", l_tahun_aktif_mulai: "Active since", l_tahun_aktif_selesai: "Active until",
       l_bio_singkat: "Short bio", l_label: "Label", l_links: "Official links", l_members: "Members", l_alias: "Also known as", l_songs: "Top songs", l_foto: "Photo", l_slug: "Address", l_verified: "Verification", l_status: "Status",
-      close: "Close", cancel: "Cancel", send: "Send suggestion", sending: "Sending…", ok_title: "Sent", ok_edit: "Your suggestion is queued and appears once an admin approves it.", ok_photo: "Your photo is queued and appears once an admin approves it.",
+      close: "Close", cancel: "Cancel", mine: "Your suggestion for this part is still pending. Edit it and send to replace it.", drop: "Withdraw suggestion", replace: "Replace suggestion", ok_drop: "Your suggestion was withdrawn.", e_sudah_diproses: "An admin already processed this suggestion. Reload the page.", send: "Send suggestion", sending: "Sending…", ok_title: "Sent", ok_edit: "Your suggestion is queued and appears once an admin approves it.", ok_photo: "Your photo is queued and appears once an admin approves it.",
       ok_report: "Your report was received. Thank you.", login: "Log in", register: "Sign up", login_h: "Log in to continue", login_p: "Editing, photos and reports need a GoWithDME account. You can still browse without logging in.",
       email: "Email", pass: "Password (min. 8 characters)", nick: "Nickname", google: "Continue with Google", or: "or", to_reg: "No account? Sign up", to_login: "Have an account? Log in",
       confirm: "Check your email to confirm, then log in.", edit_h: "Suggest a change", field: "What to change", new_val: "New value", reason: "Reason (optional)", proof: "Proof link (optional, https://…)",
@@ -114,7 +114,7 @@
   }[L];
   var PL = { instagram: "Instagram", spotify: "Spotify", youtube: "YouTube", tiktok: "TikTok", x: "X" };
   function e(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-  var P = null, SB = null, USER = null, PEND = null, BUSY = false, DLG = null, HIST = false;
+  var P = null, SB = null, USER = null, PEND = null, BUSY = false, DLG = null, HIST = false, MINE = {};
   function why(x) { return T["e_" + errKey(x)] || T.e_umum; }
   function pub(path) { return CFG.url + "/storage/v1/object/public/artist-photos/" + String(path).split("/").map(encodeURIComponent).join("/"); }
   function rest(q) { return fetch(CFG.url + "/rest/v1/" + q, { headers: { apikey: CFG.key, Accept: "application/json" } }).then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); }); }
@@ -208,14 +208,15 @@
     return P[field] == null ? "" : String(P[field]);
   }
   function editView(field) {
-    field = field || "bio_singkat"; var isL = LISTS.indexOf(field) > -1, v = cur(field), inp;
+    field = field || "bio_singkat"; var isL = LISTS.indexOf(field) > -1, my = MINE[field], v = cur(field), inp;
+    if (my) { v = my.nilai_baru || ""; if (isL) { try { v = toText(field, JSON.parse(v)); } catch (er) {} } }
     if (field === "bio_singkat") inp = '<textarea name="val" rows="5" maxlength="500">' + e(v) + "</textarea>";
     else if (isL) inp = '<textarea name="val" rows="7" spellcheck="false">' + e(v) + '</textarea><p class="meta">' + e(T["hint_" + field]) + " " + e(T.hint_replace) + "</p>";
     else if (field.indexOf("tahun") === 0) inp = '<input name="val" type="number" min="1900" max="2100" value="' + e(v) + '">';
     else inp = '<input name="val" maxlength="' + MAXLEN[field] + '" value="' + e(v) + '">';
-    return head(T.edit_h) + '<form data-f="edit" novalidate><label class="f">' + e(T.field) + '<select name="field">' + FIELDS.map(function (k) { return '<option value="' + k + '"' + (k === field ? " selected" : "") + ">" + e(T["l_" + k]) + "</option>"; }).join("") + "</select></label>" +
+    return head(T.edit_h) + '<form data-f="edit" novalidate>' + (my ? '<p class="gd-note">' + e(T.mine) + "</p>" : "") + '<label class="f">' + e(T.field) + '<select name="field">' + FIELDS.map(function (k) { return '<option value="' + k + '"' + (k === field ? " selected" : "") + ">" + e(T["l_" + k]) + "</option>"; }).join("") + "</select></label>" +
       '<label class="f">' + e(T.new_val) + inp + "</label>" +
-      '<label class="f">' + e(T.reason) + '<textarea name="alasan" rows="2" maxlength="500"></textarea></label><label class="f">' + e(T.proof) + '<input name="bukti" type="url" maxlength="300" inputmode="url"></label>' + foot(T.send) + "</form>";
+      '<label class="f">' + e(T.reason) + '<textarea name="alasan" rows="2" maxlength="500">' + e(my && my.alasan) + '</textarea></label><label class="f">' + e(T.proof) + '<input name="bukti" type="url" maxlength="300" inputmode="url" value="' + e(my && my.bukti_link) + '"></label>' + (my ? '<button type="button" class="lnk" data-act="drop">' + e(T.drop) + "</button>" : "") + foot(my ? T.replace : T.send) + "</form>";
   }
   function photoView() {
     return head(T.photo_h) + '<form data-f="photo" novalidate><label class="f">' + e(T.file) + '<input name="file" type="file" accept="image/jpeg,image/png,image/webp" required></label>' +
@@ -246,18 +247,30 @@
   function afterLogin() { var n = PEND; PEND = null; if (n) n(); else close(); }
   function uuid() { return window.crypto && crypto.randomUUID ? crypto.randomUUID() : "x" + Date.now().toString(36) + Math.random().toString(36).slice(2, 10); }
 
+  /* Usulan milik sendiri yang masih menunggu, per bagian. Gagal dimuat -> form biasa. */
+  function openEdit() {
+    var done = function () { show(editView()); };
+    MINE = {};
+    SB.from("artist_edits").select("id,field,nilai_baru,alasan,bukti_link").eq("artist_id", P.id).eq("status", "pending").eq("dibuat_oleh", USER.id)
+      .then(function (r) { (r.data || []).forEach(function (x) { MINE[x.field] = x; }); done(); }, done);
+  }
+
   function onClick(ev) {
     var b = ev.target.closest("[data-act]"); if (!b || BUSY) return; var a = b.dataset.act;
     if (a === "close") return close();
+    if (a === "drop") {
+      var my = MINE[b.form.elements.field.value]; if (!my) return;
+      busy(true); return SB.rpc("artist_cancel_edit", { p_id: my.id }).then(function (r) { if (r.error) throw r.error; busy(false); show(doneView(T.ok_drop)); }).catch(function (x) { busy(false); say(why(x), true); });
+    }
     if (a === "toreg") return show(loginView(true)); if (a === "tologin") return show(loginView(false));
     if (a === "google") { loadSb().then(function (sb) { return sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } }); }).then(function (r) { if (r && r.error) throw r.error; }).catch(function (x) { say(why(x), true); }); }
   }
   /* Ganti bagian yang diubah tanpa menghapus alasan dan link bukti yang sudah diketik. */
   function onChange(ev) {
     var t = ev.target; if (t.name !== "field" || t.form.dataset.f !== "edit") return;
-    var al = t.form.elements.alasan.value, bk = t.form.elements.bukti.value;
+    var al = t.form.elements.alasan.value, bk = t.form.elements.bukti.value, keep = !t.form.querySelector(".gd-note");
     show(editView(t.value));
-    var el = DLG.querySelector("form").elements; el.alasan.value = al; el.bukti.value = bk; el.field.focus();
+    var el = DLG.querySelector("form").elements; if (keep && !MINE[t.value]) { el.alasan.value = al; el.bukti.value = bk; } el.field.focus();
   }
   function onInput() {}
   function onSubmit(ev) {
@@ -272,7 +285,9 @@
     if (k === "edit") {
       var field = el.field.value, val;
       if (LISTS.indexOf(field) > -1) { var r = parseList(field, el.val.value); if (!r.ok) return say(T.line_err.replace("{n}", r.line), true); val = JSON.stringify(r.arr); } else val = trim(el.val.value);
-      busy(true); return SB.from("artist_edits").insert({ artist_id: P.id, field: field, nilai_baru: val, alasan: trim(el.alasan.value) || null, bukti_link: trim(el.bukti.value) || null })
+      var al = trim(el.alasan.value) || null, bk = trim(el.bukti.value) || null, old = MINE[field];
+      busy(true); return (old ? SB.rpc("artist_replace_edit", { p_id: old.id, p_nilai: val, p_alasan: al, p_bukti: bk })
+        : SB.from("artist_edits").insert({ artist_id: P.id, field: field, nilai_baru: val, alasan: al, bukti_link: bk }))
         .then(function (r) { if (r.error) throw r.error; busy(false); show(doneView(T.ok_edit)); }).catch(function (x) { busy(false); say(why(x), true); });
     }
     if (k === "report") {
@@ -294,7 +309,7 @@
   }
   SEC.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-act]"); if (!b) return; var a = b.dataset.act;
-    if (a === "edit") withUser(function () { show(editView()); });
+    if (a === "edit") withUser(openEdit);
     else if (a === "photo") withUser(function () { show(photoView()); });
     else if (a === "report") withUser(function () { show(reportView()); });
   });

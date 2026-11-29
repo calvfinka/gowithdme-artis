@@ -520,7 +520,7 @@ begin
     return jsonb_build_object('ok', true, 'status', 'rejected');
   end if;
 
-  if p_public_path is null or p_public_path !~ '^[A-Za-z0-9][A-Za-z0-9._/-]{0,298}$' or p_public_path like '%..%' then
+  if p_public_path is null or p_public_path !~ '^[A-Za-z0-9][A-Za-z0-9._/-]*$' or char_length(p_public_path) > 299 or p_public_path like '%..%' then
     raise exception 'path_tidak_valid'; end if;
   if not exists (select 1 from storage.objects where bucket_id = 'artist-photos' and name = p_public_path) then
     raise exception 'file_not_found'; end if;
@@ -686,3 +686,5 @@ comment on table public.artist_reports is 'schema_artis v2';
 --   5) Slug terisi semua dan unik (kedua angka harus sama dengan jumlah baris):
 --        select count(*), count(slug), count(distinct slug) from public.artists;
 -- ============================================================================
+
+-- Lanjutan: jalankan juga supabase/patch_artis_riwayat.sql setelah berkas ini.
