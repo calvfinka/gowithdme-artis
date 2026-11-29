@@ -195,14 +195,15 @@ def artist_page(l,a):
     chips+="".join(f'<span class="chip">{esc(c)}</span>' for c in top_c)+(f'<span class="chip">+{len(cities)-4}</span>' if len(cities)>4 else "")
     hue=sum(map(ord,a["slug"]))%360
     prof_h='<section class="sec" id="prof" hidden></section>'  # diisi js/artis-edit.js dari database (profil yang sudah disetujui)
-    hero=(f'<section class="hero"><div class="av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(nm))}</div>'
-          f'<div><p class="eyebrow">{esc(t["a_role"])}</p><h1>{esc(nm)}</h1></div>'
+    hero=(f'<section class="hero"><div class="av" id="av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(nm))}</div>'
+          f'<div class="who"><p class="eyebrow">{esc(t["a_role"])}</p><h1>{esc(nm)}</h1><p class="cred" id="hcred" hidden></p></div>'
           f'<span class="pill st-{stx}" id="pill">{esc(pill)}</span>'
+          f'<div class="hlinks" id="hlinks" hidden></div>'
           f'<p class="lead" id="lead">{esc(nx)}</p>'
           f'{f"<div class=meta>{chips}</div>" if chips else ""}</section>')
-    stats=(f'<dl class="stats"><div class="stat"><dd>{len(evs)}</dd><dt>{t["a_stat_total"]}</dt></div>'
-           f'<div class="stat"><dd id="st-up">{len(cur)}</dd><dt>{t["a_stat_up"]}</dt></div>'
-           f'<div class="stat"><dd>{len(cities)}</dd><dt>{t["a_stat_city"]}</dt></div></dl>')
+    stats=(f'<dl class="stats"><div><dd>{len(evs)}</dd> <dt>{t["a_stat_total"]}</dt></div>'
+           f'<div><dd id="st-up">{len(cur)}</dd> <dt>{t["a_stat_up"]}</dt></div>'
+           f'<div><dd>{len(cities)}</dd> <dt>{t["a_stat_city"]}</dt></div></dl>')
     withh=(f'<section class="sec"><h2>{t["a_with_h"]} {esc(nm)}</h2><div class="with">'+"".join(f'<a href="{esc(b["slug"])}">{esc(b["name"])} <small>{t["a_with_n"].format(n=n)}</small></a>' for b,n in comp)+'</div></section>') if comp else ""
     # ---- FAQ: hanya pertanyaan yang jawabannya benar-benar ada di data ----
     qa=[(t["a_qwhen"].format(a=nm),(t["a_f_live_a"].format(t=_atitle(l,nxe),d=fdate(l,_aend(nxe))) if (nxe and _ast(nxe)=="live") else (nx if cur else t["a_qnone"].format(a=nm))))]
@@ -239,7 +240,7 @@ def artist_page(l,a):
 {site_bar(l,f'<a class="lang" href="../{o}/{esc(a["slug"])}" hreflang="{o}" lang="{o}">{t["a_lang"]}</a>')}
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
 <main id="m" data-slug="{esc(a['slug'])}" {data}>
-{hero}{stats}{prof_h}{up_h}{noup}{pa_h}{withh}{faq}
+{hero}{stats}{up_h}{noup}{prof_h}{pa_h}{withh}{faq}
 <footer class="foot"><p>{t["note"]}</p><p>{t["a_upd"].format(d=fdate(l,_NOW))} · <a href="./">{t["a_all"]}</a></p></footer>
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """

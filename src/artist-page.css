@@ -35,12 +35,19 @@ main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 .pill.st-live{background:var(--acc);color:var(--aink)}
 .pill.st-none,.pill.st-ended{background:var(--hover);color:var(--mute)}
 
-/* ---- statistik ---- */
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center}
-.stat dt{font-size:12px;font-weight:600;color:var(--mute);order:2}
-.stat dd{font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
-.stat{display:flex;flex-direction:column;gap:2px}
+/* ---- statistik (satu baris) ---- */
+.stats{display:flex;flex-wrap:wrap;gap:4px 0;margin:-8px 4px;font-size:13px;color:var(--mute)}
+.stats div{display:flex;gap:4px}
+.stats div+div::before{content:"\00b7";margin:0 6px}
+.stats dd{font-weight:800;color:var(--ink)}
+
+/* ---- foto utama + link resmi di header ---- */
+.av{overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover;display:block}
+.av.has{width:96px;height:96px}
+.who{min-width:0}
+.cred{font-size:11px;color:var(--mute);margin-top:4px;overflow-wrap:anywhere}
+.hlinks{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
 
 /* ---- bagian ---- */
 .sec h2{font-size:18px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:baseline;gap:8px;margin-bottom:10px}

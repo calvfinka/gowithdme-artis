@@ -119,6 +119,26 @@
   function pub(path) { return CFG.url + "/storage/v1/object/public/artist-photos/" + String(path).split("/").map(encodeURIComponent).join("/"); }
   function rest(q) { return fetch(CFG.url + "/rest/v1/" + q, { headers: { apikey: CFG.key, Accept: "application/json" } }).then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); }); }
 
+  /* ---- header: foto utama dan link resmi. Tanpa foto atau gagal dimuat, inisial tetap tampil. ---- */
+  function heroFill(a, ph) {
+    var av = D.getElementById("av"), cr = D.getElementById("hcred"), box = D.getElementById("hlinks");
+    var main = ph.filter(function (p) { return p.is_main; })[0];
+    if (av && main) {
+      var img = new Image();
+      img.alt = main.caption || a.nama_panggung;
+      img.onload = function () {
+        av.textContent = ""; av.appendChild(img); av.classList.add("has"); av.removeAttribute("aria-hidden");
+        if (cr && main.sumber) { cr.textContent = T.photos + " · " + T.credit + ": " + main.sumber; cr.hidden = false; }
+      };
+      img.src = pub(main.storage_path);
+    }
+    var ln = (a.artist_links || []).filter(function (x) { return /^https:\/\//i.test(x.url); }).sort(function (x, y) { return (y.is_primary ? 1 : 0) - (x.is_primary ? 1 : 0); });
+    if (box && ln.length) {
+      box.innerHTML = ln.map(function (x) { return '<a class="bt' + (x.is_primary ? " pri" : "") + '" href="' + e(x.url) + '" target="_blank" rel="noopener noreferrer nofollow ugc">' + e(PL[x.platform] || x.platform) + "</a>"; }).join("");
+      box.hidden = false;
+    }
+  }
+
   /* ---- bagian Profil (data yang sudah disetujui) ---- */
   function renderProf() {
     var a = P, h = "", rows = [], ph = (a.artist_photos || []).slice().sort(function (x, y) { return (y.is_main ? 1 : 0) - (x.is_main ? 1 : 0) || String(x.created_at).localeCompare(y.created_at); });
@@ -127,17 +147,17 @@
     row(T.f_genre, e(a.genre)); row(T.f_kota_asal, e(a.kota_asal)); row(T.f_year, yrs); row(T.f_label, e(a.label)); row(T.f_nama_asli, e(a.nama_asli));
     row(T.f_status, a.status && a.status !== "aktif" ? e(T["st_" + a.status] || a.status) : "");
     var has = rows.length || a.bio_singkat || ph.length || (a.artist_links || []).length || (a.artist_members || []).length || (a.artist_alias || []).length || (a.artist_songs || []).length;
+    heroFill(a, ph);
+    ph = ph.filter(function (p) { return !p.is_main; });
     h += '<h2>' + e(T.prof) + (a.verified ? ' <em class="pf-v">✓ ' + e(T.verified) + "</em>" : "") + "</h2>";
     if (ph.length) {
-      h += '<div class="pf-ph">' + ph.slice(0, 7).map(function (p, i) {
-        return '<figure class="' + (i ? "" : "main") + '"><img src="' + e(pub(p.storage_path)) + '" alt="' + e(p.caption || a.nama_panggung) + '" loading="lazy" decoding="async"><figcaption>' + e(p.caption || "") + (p.sumber ? " <small>" + e(T.credit) + ": " + e(p.sumber) + "</small>" : "") + "</figcaption></figure>";
+      h += '<div class="pf-ph">' + ph.slice(0, 6).map(function (p) {
+        return '<figure><img src="' + e(pub(p.storage_path)) + '" alt="' + e(p.caption || a.nama_panggung) + '" loading="lazy" decoding="async"><figcaption>' + e(p.caption || "") + (p.sumber ? " <small>" + e(T.credit) + ": " + e(p.sumber) + "</small>" : "") + "</figcaption></figure>";
       }).join("") + "</div>";
     }
     if (has) {
       if (a.bio_singkat) h += '<p class="pf-bio">' + e(a.bio_singkat) + "</p>";
       if (rows.length) h += '<dl class="pf-dl">' + rows.join("") + "</dl>";
-      var ln = (a.artist_links || []).filter(function (x) { return /^https:\/\//i.test(x.url); }).sort(function (x, y) { return (y.is_primary ? 1 : 0) - (x.is_primary ? 1 : 0); });
-      if (ln.length) h += '<div class="pf-links">' + ln.map(function (x) { return '<a class="bt' + (x.is_primary ? " pri" : "") + '" href="' + e(x.url) + '" target="_blank" rel="noopener noreferrer nofollow ugc">' + e(PL[x.platform] || x.platform) + "</a>"; }).join("") + "</div>";
       if ((a.artist_members || []).length) h += "<h3>" + e(T.members) + '</h3><ul class="pf-ul">' + a.artist_members.map(function (m) {
         return "<li><b>" + e(m.nama) + "</b>" + (m.peran ? " · " + e(m.peran) : "") + ' <small>' + e((m.tahun_masuk || "?") + "–" + (m.tahun_keluar || T.now)) + (m.status && m.status !== "aktif" ? " · " + e(m.status) : "") + "</small></li>"; }).join("") + "</ul>";
       if ((a.artist_alias || []).length) h += "<h3>" + e(T.alias) + '</h3><ul class="pf-ul">' + a.artist_alias.map(function (x) { return "<li>" + e(x.nama_lain) + (x.keterangan ? " <small>" + e(x.keterangan) + "</small>" : "") + "</li>"; }).join("") + "</ul>";
