@@ -13,13 +13,28 @@
   function trim(s) { return String(s == null ? "" : s).trim(); }
   function lines(t) { return String(t == null ? "" : t).split(/\r?\n/).map(trim).filter(Boolean); }
   function yr(s) { s = trim(s); return /^\d{4}$/.test(s) ? +s : null; }
+  /* Satu baris link -> [_, platform, url, "utama"|undefined] atau null. Platform boleh ditulis, boleh dideteksi dari alamatnya. */
+  function detectLink(l) {
+    var u = /(https:\/\/\S+)/i.exec(l), url, rest, prim, tok, host, d, plat;
+    if (!u) return null;
+    url = u[1]; rest = l.replace(url, " ");
+    prim = /\b(utama|primary)\b/i.test(rest);
+    tok = ((rest.replace(/\b(utama|primary)\b/ig, "").match(/[A-Za-z]+/) || [""])[0]).toLowerCase();
+    if (tok === "twitter") tok = "x";
+    host = ((/^https:\/\/([^\/?#]+)/i.exec(url) || [])[1] || "").toLowerCase();
+    d = /(^|\.)(instagram\.com|instagr\.am)$/.test(host) ? "instagram" : /(^|\.)(spotify\.com|spotify\.link|spoti\.fi)$/.test(host) ? "spotify"
+      : /(^|\.)(youtube\.com|youtu\.be)$/.test(host) ? "youtube" : /(^|\.)tiktok\.com$/.test(host) ? "tiktok" : /(^|\.)(x\.com|twitter\.com)$/.test(host) ? "x" : "";
+    plat = PLAT.indexOf(tok) >= 0 ? tok : d;
+    return plat ? [null, plat, url, prim ? "utama" : undefined] : null;
+  }
   /* Teks baris -> daftar objek. Gagal -> {ok:false,line:n}. */
   function parseList(field, text) {
     var ls = lines(text), out = [], i, p, m, st, seen = {};
     for (i = 0; i < ls.length; i++) {
       if (field === "links") {
-        m = /^(\S+)\s+(https:\/\/\S+)(?:\s+(utama|primary))?$/i.exec(ls[i]);
-        if (!m || PLAT.indexOf(m[1].toLowerCase()) < 0) return { ok: false, line: i + 1 };
+        if (/:\s*$/.test(ls[i]) && !/https?:/i.test(ls[i])) continue;
+        m = detectLink(ls[i]);
+        if (!m) return { ok: false, line: i + 1 };
         var kk = m[1].toLowerCase() + " " + m[2].toLowerCase(), pk = "P " + m[1].toLowerCase();
         if (seen[kk] || (m[3] && seen[pk])) return { ok: false, line: i + 1 };
         seen[kk] = 1; if (m[3]) seen[pk] = 1;
@@ -87,7 +102,7 @@
       ok_report: "Laporanmu diterima. Terima kasih.", login: "Masuk", register: "Daftar", login_h: "Masuk untuk melanjutkan", login_p: "Edit, foto, dan laporan butuh akun GoWithDME. Kamu tetap bisa melihat halaman tanpa masuk.",
       email: "Email", pass: "Kata sandi (min. 8 karakter)", nick: "Nama panggilan", google: "Lanjut dengan Google", or: "atau", to_reg: "Belum punya akun? Daftar", to_login: "Sudah punya akun? Masuk",
       confirm: "Cek email-mu untuk konfirmasi, lalu masuk.", edit_h: "Usul perubahan", field: "Bagian yang diubah", new_val: "Isi baru", reason: "Alasan (opsional)", proof: "Link bukti (opsional, https://…)",
-      hint_links: "Satu baris satu link: platform + spasi + alamat (https). Tambah kata “utama” untuk link utama. Platform: instagram, spotify, youtube, tiktok, x.", hint_members: "Satu baris satu anggota: nama | peran | tahun masuk | tahun keluar | status (aktif/keluar/hiatus).",
+      hint_links: "Satu baris satu link (https). Cukup tempel alamatnya, platform dikenali otomatis. Tambah kata “utama” untuk link utama. Platform: instagram, spotify, youtube, tiktok, x. Linktree dan situs lain belum didukung.", hint_members: "Satu baris satu anggota: nama | peran | tahun masuk | tahun keluar | status (aktif/keluar/hiatus).",
       hint_alias: "Satu baris satu nama: nama lain | keterangan (opsional).", hint_songs: "Satu baris satu judul, maksimal 5.", hint_replace: "Yang kamu kirim menggantikan seluruh daftar saat ini.",
       photo_h: "Tambah foto", file: "Berkas foto (JPG/PNG/WebP, maks 5 MB)", caption: "Keterangan (opsional)", credit_src: "Sumber / kredit fotografer", own: "Saya pemilik foto ini atau punya izin mengunggahnya.",
       report_h: "Laporkan", kind: "Jenis laporan", k_data_salah: "Data salah", k_foto_salah: "Foto salah", k_spam: "Spam", desc: "Penjelasan", report_hint: "Untuk mengubah alamat, status, atau tanda verifikasi artis, kirim laporan di sini.",
@@ -106,7 +121,7 @@
       ok_report: "Your report was received. Thank you.", login: "Log in", register: "Sign up", login_h: "Log in to continue", login_p: "Editing, photos and reports need a GoWithDME account. You can still browse without logging in.",
       email: "Email", pass: "Password (min. 8 characters)", nick: "Nickname", google: "Continue with Google", or: "or", to_reg: "No account? Sign up", to_login: "Have an account? Log in",
       confirm: "Check your email to confirm, then log in.", edit_h: "Suggest a change", field: "What to change", new_val: "New value", reason: "Reason (optional)", proof: "Proof link (optional, https://…)",
-      hint_links: "One link per line: platform, space, address (https). Add “primary” for the main link. Platforms: instagram, spotify, youtube, tiktok, x.", hint_members: "One member per line: name | role | year joined | year left | status (aktif/keluar/hiatus).",
+      hint_links: "One link per line (https). Just paste the address; the platform is detected automatically. Add “primary” for the main link. Platforms: instagram, spotify, youtube, tiktok, x. Linktree and other sites are not supported.", hint_members: "One member per line: name | role | year joined | year left | status (aktif/keluar/hiatus).",
       hint_alias: "One name per line: other name | note (optional).", hint_songs: "One title per line, up to 5.", hint_replace: "What you send replaces the whole current list.",
       photo_h: "Add a photo", file: "Photo file (JPG/PNG/WebP, max 5 MB)", caption: "Caption (optional)", credit_src: "Source / photographer credit", own: "I own this photo or have permission to upload it.",
       report_h: "Report", kind: "Report type", k_data_salah: "Wrong data", k_foto_salah: "Wrong photo", k_spam: "Spam", desc: "Details", report_hint: "To change an artist's address, status or verification mark, send a report here.",

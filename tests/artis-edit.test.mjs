@@ -53,3 +53,13 @@ test("validasi ganda: link kembar, dua link utama, alias kembar, tahun keluar < 
   assert.deepEqual(parseList("members", "A | b | 2005 | 2001 | keluar"), { ok: false, line: 1 });
   assert.equal(parseList("members", "A | b | 2001 | 2001 | keluar").ok, true);
 });
+
+test("links: platform dikenali dari alamat, judul berakhiran titik dua dilewati, linktree ditolak", () => {
+  const r = parseList("links", "Instagram:\nhttps://instagram.com/perunggu_\nhttps://twitter.com/perunggu utama\nyoutube https://youtu.be/abc");
+  assert.deepEqual(r.arr, [
+    { platform: "instagram", url: "https://instagram.com/perunggu_", is_primary: false },
+    { platform: "x", url: "https://twitter.com/perunggu", is_primary: true },
+    { platform: "youtube", url: "https://youtu.be/abc", is_primary: false }]);
+  assert.deepEqual(parseList("links", "https://linktr.ee/perunggu_"), { ok: false, line: 1 });
+  assert.deepEqual(parseList("links", "https://open.spotify.com/artist/1\nhttps://open.spotify.com/artist/1"), { ok: false, line: 2 });
+});
