@@ -84,7 +84,16 @@
     if (/mime|not supported|too large|exceeded/i.test(m)) return "file_ditolak";
     return "umum";
   }
-  if (typeof globalThis !== "undefined") globalThis.GWM_Edit = { parseList: parseList, toText: toText, errKey: errKey };
+  /* Item daftar lama yang tidak ada lagi di daftar baru (untuk peringatan "ini menghapus"). */
+  function removedItems(field, oldRows, newArr) {
+    function key(x) {
+      var k = field === "links" ? x.platform + " " + x.url : field === "members" ? x.nama : field === "alias" ? x.nama_lain : x.judul;
+      return String(k || "").toLowerCase();
+    }
+    var have = {}; (newArr || []).forEach(function (x) { have[key(x)] = 1; });
+    return (oldRows || []).filter(function (x) { return !have[key(x)]; }).map(function (x) { return toText(field, [x]).replace(/ utama$/, ""); });
+  }
+  if (typeof globalThis !== "undefined") globalThis.GWM_Edit = { parseList: parseList, toText: toText, errKey: errKey, removedItems: removedItems };
 
   /* ---------- tampilan (hanya di browser, di halaman artis) ---------- */
   var D = typeof document !== "undefined" ? document : null;
@@ -106,7 +115,7 @@
       hint_alias: "Satu baris satu nama: nama lain | keterangan (opsional).", hint_songs: "Satu baris satu judul, maksimal 5.", hint_replace: "Yang kamu kirim menggantikan seluruh daftar saat ini.",
       photo_h: "Tambah foto", file: "Berkas foto (JPG/PNG/WebP, maks 5 MB)", caption: "Keterangan (opsional)", credit_src: "Sumber / kredit fotografer", own: "Saya pemilik foto ini atau punya izin mengunggahnya.",
       report_h: "Laporkan", kind: "Jenis laporan", k_data_salah: "Data salah", k_foto_salah: "Foto salah", k_spam: "Spam", desc: "Penjelasan", report_hint: "Untuk mengubah alamat, status, atau tanda verifikasi artis, kirim laporan di sini.",
-      line_err: "Format baris {n} tidak sesuai.", pick_file: "Pilih berkas foto dulu.", file_bad: "Berkas harus JPG, PNG, atau WebP, maksimal 5 MB.", need_own: "Centang pernyataan kepemilikan dulu.",
+      line_err: "Format baris {n} tidak sesuai.", drop_warn: "Usulan ini MENGHAPUS dari daftar:\n{x}\n\nKalau kamu hanya ingin menambah, batalkan, lalu biarkan baris lama tetap ada dan tambahkan baris baru di bawahnya. Lanjut kirim?", pick_file: "Pilih berkas foto dulu.", file_bad: "Berkas harus JPG, PNG, atau WebP, maksimal 5 MB.", need_own: "Centang pernyataan kepemilikan dulu.",
       e_umum: "Terjadi kesalahan. Coba lagi.", e_jaringan: "Koneksi bermasalah. Coba lagi.", e_izin: "Ditolak. Masuk dulu, lalu coba lagi.", e_login_salah: "Email atau kata sandi salah.", e_email_belum: "Email belum dikonfirmasi.", e_sudah_daftar: "Email sudah terdaftar. Silakan masuk.",
       e_duplikat: "Kamu sudah punya usulan menunggu untuk bagian ini.", e_tidak_ada_perubahan: "Isinya sama dengan yang sekarang.", e_terlalu_banyak_pengajuan: "Terlalu banyak usulan dalam satu jam. Coba lagi nanti.", e_terlalu_banyak_antrean: "Terlalu banyak foto menunggu. Tunggu admin memeriksanya.",
       e_terlalu_banyak_laporan: "Terlalu banyak laporan dalam satu jam. Coba lagi nanti.", e_link_tidak_valid: "Ada link yang tidak valid. Pakai https dan alamat resmi platformnya.", e_item_tidak_valid: "Ada baris yang kosong atau tidak lengkap.", e_json_invalid: "Format isian tidak valid.",
@@ -125,7 +134,7 @@
       hint_alias: "One name per line: other name | note (optional).", hint_songs: "One title per line, up to 5.", hint_replace: "What you send replaces the whole current list.",
       photo_h: "Add a photo", file: "Photo file (JPG/PNG/WebP, max 5 MB)", caption: "Caption (optional)", credit_src: "Source / photographer credit", own: "I own this photo or have permission to upload it.",
       report_h: "Report", kind: "Report type", k_data_salah: "Wrong data", k_foto_salah: "Wrong photo", k_spam: "Spam", desc: "Details", report_hint: "To change an artist's address, status or verification mark, send a report here.",
-      line_err: "Line {n} has the wrong format.", pick_file: "Choose a photo file first.", file_bad: "File must be JPG, PNG or WebP, max 5 MB.", need_own: "Please tick the ownership statement.",
+      line_err: "Line {n} has the wrong format.", drop_warn: "This proposal REMOVES from the list:\n{x}\n\nIf you only want to add, cancel, keep the old lines and add new lines below them. Send anyway?", pick_file: "Choose a photo file first.", file_bad: "File must be JPG, PNG or WebP, max 5 MB.", need_own: "Please tick the ownership statement.",
       e_umum: "Something went wrong. Try again.", e_jaringan: "Connection problem. Try again.", e_izin: "Not allowed. Log in first, then try again.", e_login_salah: "Wrong email or password.", e_email_belum: "Email not confirmed yet.", e_sudah_daftar: "Email already registered. Please log in.",
       e_duplikat: "You already have a pending suggestion for this part.", e_tidak_ada_perubahan: "That is the same as the current value.", e_terlalu_banyak_pengajuan: "Too many suggestions in one hour. Try again later.", e_terlalu_banyak_antrean: "Too many photos waiting. Wait for admin review.",
       e_terlalu_banyak_laporan: "Too many reports in one hour. Try again later.", e_link_tidak_valid: "A link is invalid. Use https and the platform's official address.", e_item_tidak_valid: "A line is empty or incomplete.", e_json_invalid: "Invalid input format.",
@@ -221,6 +230,7 @@
       foot(reg ? T.register : T.login) + '</form><div class="gd-or">' + e(T.or) + '</div><button class="bt gd-g" type="button" data-act="google">' + e(T.google) + '</button>' +
       '<p class="gd-sw"><button type="button" class="lnk" data-act="' + (reg ? "tologin" : "toreg") + '">' + e(reg ? T.to_login : T.to_reg) + "</button></p>";
   }
+  function cur0(field) { return !P ? [] : field === "links" ? P.artist_links : field === "members" ? P.artist_members : field === "alias" ? P.artist_alias : P.artist_songs; }
   function cur(field) {
     if (!P) return "";
     if (field === "links") return toText(field, P.artist_links); if (field === "members") return toText(field, P.artist_members);
@@ -304,7 +314,7 @@
     if (!P || !USER) return;
     if (k === "edit") {
       var field = el.field.value, val;
-      if (LISTS.indexOf(field) > -1) { var r = parseList(field, el.val.value); if (!r.ok) return say(T.line_err.replace("{n}", r.line), true); val = JSON.stringify(r.arr); } else val = trim(el.val.value);
+      if (LISTS.indexOf(field) > -1) { var r = parseList(field, el.val.value); if (!r.ok) return say(T.line_err.replace("{n}", r.line), true); var gone = removedItems(field, cur0(field), r.arr); if (gone.length && !(typeof confirm === "function" && confirm(T.drop_warn.replace("{x}", gone.join("\n"))))) return; val = JSON.stringify(r.arr); } else val = trim(el.val.value);
       var al = trim(el.alasan.value) || null, bk = trim(el.bukti.value) || null, old = MINE[field];
       busy(true); return (old ? SB.rpc("artist_replace_edit", { p_id: old.id, p_nilai: val, p_alasan: al, p_bukti: bk })
         : SB.from("artist_edits").insert({ artist_id: P.id, field: field, nilai_baru: val, alasan: al, bukti_link: bk }))
