@@ -36,11 +36,24 @@ def _akey(n): return re.sub(r"[^0-9a-z]+","",_ud.normalize("NFKD",n).encode("asc
 def _aslug(n):
     a=_ud.normalize("NFKD",n).encode("ascii","ignore").decode().lower()
     return re.sub(r"[^0-9a-z]+","-",a).strip("-")
+def rapikan_lineup(txt):
+    # Sebagian baris tersimpan sebagai literal array Postgres {A,"B C"} (sama dengan js/lineup-core.js di repo utama); [1] / [1, 2] = sisa catatan kaki.
+    s=(txt or "").strip()
+    if len(s)>1 and s[0]=="{" and s[-1]=="}":
+        xs=[""]; q=False; it=iter(s[1:-1])
+        for c in it:
+            if q and c=="\\": xs[-1]+=next(it,c)
+            elif c=='"': q=not q
+            elif c=="," and not q: xs.append("")
+            else: xs[-1]+=c
+        s=", ".join(x for x in (" ".join(v.split()) for v in xs) if x and x.upper()!="NULL")
+    return re.sub(r"[ \t]*\[[ \t]*\d+(?:[ \t]*[,;][ \t]*\d+)*[ \t]*\]","",s)
 def split_lineup(txt):
+    txt=rapikan_lineup(txt)
     t=re.sub(r"\.\s*Day\s*\d+\s*\([^)]*\):\s*",", ",txt); t=re.sub(r"^\s*Day\s*\d+\s*\([^)]*\):\s*","",t)
     t=re.sub(r"\.\s+Dan masih.*$","",t,flags=re.I)
     out=[]
-    for x in re.split(r"[,;\n]",t):
+    for x in re.split(r"[,;\n•]",t):
         x=re.sub(r"\([^)]*\)","",x).strip(" .\t\"'“”‘’"); x=re.sub(r"^Day\s*\d+\s*:\s*","",x,flags=re.I); x=re.sub(r"^(dan|and)\s+","",x,flags=re.I).strip(" .\"'")
         if re.fullmatch(r"day\s*\d+",x,re.I): continue
         if len(x)<2 or len(x)>60 or _PLACE.search(x): continue
@@ -49,6 +62,7 @@ def split_lineup(txt):
 ARTISTS={}   # key -> {"names":Counter,"events":[e..],"slug":...}
 import collections as _col
 for _e in EV:
+    if _e.get("lineup"): _e["lineup"]=rapikan_lineup(_e["lineup"])   # tampilan, FAQ, dan JSON-LD ikut bersih
     seen=set()
     for _n in split_lineup(_e.get("lineup") or ""):
         k=_akey(_n)
