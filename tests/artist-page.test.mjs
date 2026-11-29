@@ -39,3 +39,18 @@ test("split: mendatang menaik, selesai menurun, event berlangsung ikut daftar me
   assert.deepEqual(r.cur.map(x => x.st), ["live", "up", "up"]);
   assert.deepEqual(r.past.map(x => x.it.s), ["2026-10-01", "2026-09-01"]);
 });
+test("Lihat Semua: tombol hanya muncul bila ada 2 kartu atau lebih yang tersembunyi (4 kartu tampil semua)", async () => {
+  const { readFileSync } = await import("node:fs");
+  const js = readFileSync(new URL("../src/artist-page.js", import.meta.url), "utf8");
+  const mulai = js.indexOf("var CAP = 3;"), blok = js.slice(mulai, js.indexOf("cap(up,", mulai));
+  const cap = new Function("d", blok + "return cap;")({ lAll: "Lihat Semua ({n})", lLess: "Tutup" });
+  for (const [n, tersembunyi] of [[3, false], [4, false], [5, true], [8, true]]) {
+    const kelas = new Set();
+    const list = { children: Array.from({ length: n }, () => ({ setAttribute() {}, removeAttribute() {} })),
+      classList: { add: c => kelas.add(c), remove: (...c) => c.forEach(x => kelas.delete(x)), contains: c => kelas.has(c) } };
+    const btn = { hidden: true, setAttribute() {}, addEventListener() {} };
+    cap(list, btn);
+    assert.equal(kelas.has("cap"), tersembunyi, `${n} kartu`);
+    assert.equal(btn.hidden, !tersembunyi, `tombol ${n} kartu`);
+  }
+});

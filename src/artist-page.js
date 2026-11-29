@@ -81,7 +81,7 @@
     var kids = [].slice.call(list.children), n = kids.length;
     kids.forEach(function (li, i) { if (i >= CAP) li.setAttribute("data-x", ""); else li.removeAttribute("data-x"); });
     if (!btn) return;
-    if (n <= CAP) { list.classList.remove("cap", "open"); btn.hidden = true; return; }
+    if (n <= CAP + 1) { list.classList.remove("cap", "open"); btn.hidden = true; return; }   // cuma 1 yang tersisa: tampilkan saja
     var open = list.classList.contains("open");
     list.classList.add("cap");
     btn.hidden = false;
