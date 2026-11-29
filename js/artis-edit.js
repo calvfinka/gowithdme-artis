@@ -1,0 +1,282 @@
+/* GoWithDME Direktori Artis: profil dari database + usul edit, foto, dan laporan oleh publik (supabase/schema_artis.sql).
+   Halaman artis tetap statis dan lengkap tanpa skrip ini. Skrip ini hanya MENAMBAH bagian "Profil".
+   Membaca: anon (hanya data yang sudah disetujui admin). Menulis: wajib login, selalu masuk antrean (tidak langsung tayang).
+   Inti murni (parseList, toText, errKey) diuji di tests/artis-edit.test.mjs. */
+(function () {
+  "use strict";
+  var CFG = { url: "https://jhqkylnqvhrljpaknjcg.supabase.co", key: "sb_publishable_WEpourxfk4IKga2XyxKucQ_hkmxuJnY" };
+  var PLAT = ["instagram", "spotify", "youtube", "tiktok", "x"], LISTS = ["links", "members", "alias", "songs"];
+  var FIELDS = ["bio_singkat", "genre", "kota_asal", "label", "nama_asli", "nama_panggung", "tahun_aktif_mulai", "tahun_aktif_selesai", "links", "members", "alias", "songs"];
+  var MAXLEN = { nama_panggung: 80, nama_asli: 120, genre: 80, kota_asal: 80, label: 80, bio_singkat: 500 };
+
+  /* ---------- inti murni ---------- */
+  function trim(s) { return String(s == null ? "" : s).trim(); }
+  function lines(t) { return String(t == null ? "" : t).split(/\r?\n/).map(trim).filter(Boolean); }
+  function yr(s) { s = trim(s); return /^\d{4}$/.test(s) ? +s : null; }
+  /* Teks baris -> daftar objek. Gagal -> {ok:false,line:n}. */
+  function parseList(field, text) {
+    var ls = lines(text), out = [], i, p, m, st;
+    for (i = 0; i < ls.length; i++) {
+      if (field === "links") {
+        m = /^(\S+)\s+(https:\/\/\S+)(?:\s+(utama|primary))?$/i.exec(ls[i]);
+        if (!m || PLAT.indexOf(m[1].toLowerCase()) < 0) return { ok: false, line: i + 1 };
+        out.push({ platform: m[1].toLowerCase(), url: m[2], is_primary: !!m[3] });
+      } else if (field === "members") {
+        p = ls[i].split("|").map(trim); st = (p[4] || "aktif").toLowerCase();
+        if (!p[0] || ["aktif", "keluar", "hiatus"].indexOf(st) < 0) return { ok: false, line: i + 1 };
+        if ((p[2] && yr(p[2]) === null) || (p[3] && yr(p[3]) === null)) return { ok: false, line: i + 1 };
+        out.push({ nama: p[0], peran: p[1] || null, tahun_masuk: p[2] ? yr(p[2]) : null, tahun_keluar: p[3] ? yr(p[3]) : null, status: st });
+      } else if (field === "alias") {
+        p = ls[i].split("|").map(trim);
+        if (!p[0]) return { ok: false, line: i + 1 };
+        out.push({ nama_lain: p[0], keterangan: p[1] || null });
+      } else {
+        p = ls[i].replace(/^\d+[.)]\s*/, "");
+        if (!p) return { ok: false, line: i + 1 };
+        out.push({ judul: p });
+      }
+    }
+    return { ok: true, arr: out };
+  }
+  /* Daftar dari database -> teks baris (kebalikan parseList). */
+  function toText(field, rows) {
+    rows = (rows || []).slice();
+    if (field === "songs") rows.sort(function (a, b) { return a.urutan - b.urutan; });
+    return rows.map(function (x) {
+      if (field === "links") return x.platform + " " + x.url + (x.is_primary ? " utama" : "");
+      if (field === "members") return [x.nama, x.peran || "", x.tahun_masuk || "", x.tahun_keluar || "", x.status || "aktif"].join(" | ");
+      if (field === "alias") return x.nama_lain + (x.keterangan ? " | " + x.keterangan : "");
+      return x.judul;
+    }).join("\n");
+  }
+  /* Pesan error database/Auth -> kunci pesan. */
+  function errKey(e) {
+    var m = (e && e.message) || String(e || ""), c = e && e.code;
+    var codes = ["tidak_ada_perubahan", "terlalu_banyak_pengajuan", "terlalu_banyak_antrean", "terlalu_banyak_laporan", "link_tidak_valid", "item_tidak_valid",
+      "json_invalid", "terlalu_banyak_item", "tahun_tidak_valid", "bio_terlalu_panjang", "teks_terlalu_panjang", "nama_kosong", "path_bukan_milikmu", "file_not_found", "artist_not_found"];
+    for (var i = 0; i < codes.length; i++) if (m.indexOf(codes[i]) > -1) return codes[i];
+    if (c === "23505" || /duplicate key/i.test(m)) return "duplikat";
+    if (/Invalid login credentials/i.test(m)) return "login_salah";
+    if (/Email not confirmed/i.test(m)) return "email_belum";
+    if (/already registered|already been registered/i.test(m)) return "sudah_daftar";
+    if (/row-level security|42501|permission denied|JWT/i.test(m)) return "izin";
+    if (/Failed to fetch|NetworkError|cdn/i.test(m)) return "jaringan";
+    if (/mime|not supported|too large|exceeded/i.test(m)) return "file_ditolak";
+    return "umum";
+  }
+  if (typeof globalThis !== "undefined") globalThis.GWM_Edit = { parseList: parseList, toText: toText, errKey: errKey };
+
+  /* ---------- tampilan (hanya di browser, di halaman artis) ---------- */
+  var D = typeof document !== "undefined" ? document : null;
+  if (!D) return;
+  var M = D.getElementById("m"), SEC = D.getElementById("prof");
+  if (!M || !SEC || !M.dataset.slug) return;
+  var L = /^en/i.test(D.documentElement.lang) ? "en" : "id", SLUG = M.dataset.slug;
+  var T = {
+    id: { prof: "Profil", edit: "Edit profil", photo: "Tambah foto", report: "Laporkan", hist: "Riwayat perubahan", hist_none: "Belum ada perubahan.", hist_err: "Riwayat gagal dimuat.",
+      empty: "Profil artis ini belum diisi. Bantu lengkapi.", verified: "Terverifikasi", f_genre: "Genre", f_kota_asal: "Kota asal", f_year: "Tahun aktif", f_label: "Label", f_nama_asli: "Nama asli", f_status: "Status",
+      st_aktif: "Aktif", st_hiatus: "Hiatus", st_bubar: "Bubar", now: "kini", links: "Link resmi", members: "Anggota", alias: "Nama lain", songs: "Lagu terpopuler", photos: "Foto", credit: "Kredit",
+      l_nama_panggung: "Nama panggung", l_nama_asli: "Nama asli", l_genre: "Genre", l_kota_asal: "Kota asal", l_tahun_aktif_mulai: "Tahun aktif (mulai)", l_tahun_aktif_selesai: "Tahun aktif (selesai)",
+      l_bio_singkat: "Bio singkat", l_label: "Label", l_links: "Link resmi", l_members: "Anggota", l_alias: "Nama lain", l_songs: "Lagu terpopuler", l_foto: "Foto", l_slug: "Alamat", l_verified: "Verifikasi", l_status: "Status",
+      close: "Tutup", cancel: "Batal", send: "Kirim usulan", sending: "Mengirim…", ok_title: "Terkirim", ok_edit: "Usulanmu masuk antrean dan tampil setelah disetujui admin.", ok_photo: "Fotomu masuk antrean dan tampil setelah disetujui admin.",
+      ok_report: "Laporanmu diterima. Terima kasih.", login: "Masuk", register: "Daftar", login_h: "Masuk untuk melanjutkan", login_p: "Edit, foto, dan laporan butuh akun GoWithDME. Kamu tetap bisa melihat halaman tanpa masuk.",
+      email: "Email", pass: "Kata sandi (min. 8 karakter)", nick: "Nama panggilan", google: "Lanjut dengan Google", or: "atau", to_reg: "Belum punya akun? Daftar", to_login: "Sudah punya akun? Masuk",
+      confirm: "Cek email-mu untuk konfirmasi, lalu masuk.", edit_h: "Usul perubahan", field: "Bagian yang diubah", new_val: "Isi baru", reason: "Alasan (opsional)", proof: "Link bukti (opsional, https://…)",
+      hint_links: "Satu baris satu link: platform + spasi + alamat (https). Tambah kata “utama” untuk link utama. Platform: instagram, spotify, youtube, tiktok, x.", hint_members: "Satu baris satu anggota: nama | peran | tahun masuk | tahun keluar | status (aktif/keluar/hiatus).",
+      hint_alias: "Satu baris satu nama: nama lain | keterangan (opsional).", hint_songs: "Satu baris satu judul, maksimal 5.", hint_replace: "Yang kamu kirim menggantikan seluruh daftar saat ini.",
+      photo_h: "Tambah foto", file: "Berkas foto (JPG/PNG/WebP, maks 5 MB)", caption: "Keterangan (opsional)", credit_src: "Sumber / kredit fotografer", own: "Saya pemilik foto ini atau punya izin mengunggahnya.",
+      report_h: "Laporkan", kind: "Jenis laporan", k_data_salah: "Data salah", k_foto_salah: "Foto salah", k_spam: "Spam", desc: "Penjelasan", report_hint: "Untuk mengubah alamat, status, atau tanda verifikasi artis, kirim laporan di sini.",
+      line_err: "Format baris {n} tidak sesuai.", pick_file: "Pilih berkas foto dulu.", file_bad: "Berkas harus JPG, PNG, atau WebP, maksimal 5 MB.", need_own: "Centang pernyataan kepemilikan dulu.",
+      e_umum: "Terjadi kesalahan. Coba lagi.", e_jaringan: "Koneksi bermasalah. Coba lagi.", e_izin: "Ditolak. Masuk dulu, lalu coba lagi.", e_login_salah: "Email atau kata sandi salah.", e_email_belum: "Email belum dikonfirmasi.", e_sudah_daftar: "Email sudah terdaftar. Silakan masuk.",
+      e_duplikat: "Kamu sudah punya usulan menunggu untuk bagian ini.", e_tidak_ada_perubahan: "Isinya sama dengan yang sekarang.", e_terlalu_banyak_pengajuan: "Terlalu banyak usulan dalam satu jam. Coba lagi nanti.", e_terlalu_banyak_antrean: "Terlalu banyak foto menunggu. Tunggu admin memeriksanya.",
+      e_terlalu_banyak_laporan: "Terlalu banyak laporan dalam satu jam. Coba lagi nanti.", e_link_tidak_valid: "Ada link yang tidak valid. Pakai https dan alamat resmi platformnya.", e_item_tidak_valid: "Ada baris yang kosong atau tidak lengkap.", e_json_invalid: "Format isian tidak valid.",
+      e_terlalu_banyak_item: "Terlalu banyak baris.", e_tahun_tidak_valid: "Tahun harus 4 digit antara 1900 dan 2100.", e_bio_terlalu_panjang: "Bio maksimal 500 karakter.", e_teks_terlalu_panjang: "Teks terlalu panjang.", e_nama_kosong: "Nama panggung tidak boleh kosong.",
+      e_path_bukan_milikmu: "Berkas tidak valid.", e_file_not_found: "Berkas belum terunggah. Coba lagi.", e_artist_not_found: "Artis tidak ditemukan.", e_file_ditolak: "Berkas ditolak. Pakai JPG, PNG, atau WebP maksimal 5 MB." },
+    en: { prof: "Profile", edit: "Edit profile", photo: "Add photo", report: "Report", hist: "Change history", hist_none: "No changes yet.", hist_err: "Could not load history.",
+      empty: "This artist's profile is empty. Help complete it.", verified: "Verified", f_genre: "Genre", f_kota_asal: "Hometown", f_year: "Active years", f_label: "Label", f_nama_asli: "Real name", f_status: "Status",
+      st_aktif: "Active", st_hiatus: "On hiatus", st_bubar: "Disbanded", now: "present", links: "Official links", members: "Members", alias: "Also known as", songs: "Top songs", photos: "Photos", credit: "Credit",
+      l_nama_panggung: "Stage name", l_nama_asli: "Real name", l_genre: "Genre", l_kota_asal: "Hometown", l_tahun_aktif_mulai: "Active since", l_tahun_aktif_selesai: "Active until",
+      l_bio_singkat: "Short bio", l_label: "Label", l_links: "Official links", l_members: "Members", l_alias: "Also known as", l_songs: "Top songs", l_foto: "Photo", l_slug: "Address", l_verified: "Verification", l_status: "Status",
+      close: "Close", cancel: "Cancel", send: "Send suggestion", sending: "Sending…", ok_title: "Sent", ok_edit: "Your suggestion is queued and appears once an admin approves it.", ok_photo: "Your photo is queued and appears once an admin approves it.",
+      ok_report: "Your report was received. Thank you.", login: "Log in", register: "Sign up", login_h: "Log in to continue", login_p: "Editing, photos and reports need a GoWithDME account. You can still browse without logging in.",
+      email: "Email", pass: "Password (min. 8 characters)", nick: "Nickname", google: "Continue with Google", or: "or", to_reg: "No account? Sign up", to_login: "Have an account? Log in",
+      confirm: "Check your email to confirm, then log in.", edit_h: "Suggest a change", field: "What to change", new_val: "New value", reason: "Reason (optional)", proof: "Proof link (optional, https://…)",
+      hint_links: "One link per line: platform, space, address (https). Add “primary” for the main link. Platforms: instagram, spotify, youtube, tiktok, x.", hint_members: "One member per line: name | role | year joined | year left | status (aktif/keluar/hiatus).",
+      hint_alias: "One name per line: other name | note (optional).", hint_songs: "One title per line, up to 5.", hint_replace: "What you send replaces the whole current list.",
+      photo_h: "Add a photo", file: "Photo file (JPG/PNG/WebP, max 5 MB)", caption: "Caption (optional)", credit_src: "Source / photographer credit", own: "I own this photo or have permission to upload it.",
+      report_h: "Report", kind: "Report type", k_data_salah: "Wrong data", k_foto_salah: "Wrong photo", k_spam: "Spam", desc: "Details", report_hint: "To change an artist's address, status or verification mark, send a report here.",
+      line_err: "Line {n} has the wrong format.", pick_file: "Choose a photo file first.", file_bad: "File must be JPG, PNG or WebP, max 5 MB.", need_own: "Please tick the ownership statement.",
+      e_umum: "Something went wrong. Try again.", e_jaringan: "Connection problem. Try again.", e_izin: "Not allowed. Log in first, then try again.", e_login_salah: "Wrong email or password.", e_email_belum: "Email not confirmed yet.", e_sudah_daftar: "Email already registered. Please log in.",
+      e_duplikat: "You already have a pending suggestion for this part.", e_tidak_ada_perubahan: "That is the same as the current value.", e_terlalu_banyak_pengajuan: "Too many suggestions in one hour. Try again later.", e_terlalu_banyak_antrean: "Too many photos waiting. Wait for admin review.",
+      e_terlalu_banyak_laporan: "Too many reports in one hour. Try again later.", e_link_tidak_valid: "A link is invalid. Use https and the platform's official address.", e_item_tidak_valid: "A line is empty or incomplete.", e_json_invalid: "Invalid input format.",
+      e_terlalu_banyak_item: "Too many lines.", e_tahun_tidak_valid: "Year must be 4 digits between 1900 and 2100.", e_bio_terlalu_panjang: "Bio is limited to 500 characters.", e_teks_terlalu_panjang: "Text is too long.", e_nama_kosong: "Stage name cannot be empty.",
+      e_path_bukan_milikmu: "Invalid file.", e_file_not_found: "File was not uploaded. Try again.", e_artist_not_found: "Artist not found.", e_file_ditolak: "File rejected. Use JPG, PNG or WebP up to 5 MB." }
+  }[L];
+  var PL = { instagram: "Instagram", spotify: "Spotify", youtube: "YouTube", tiktok: "TikTok", x: "X" };
+  function e(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  var P = null, SB = null, USER = null, PEND = null, BUSY = false, DLG = null, HIST = false;
+  function why(x) { return T["e_" + errKey(x)] || T.e_umum; }
+  function pub(path) { return CFG.url + "/storage/v1/object/public/artist-photos/" + String(path).split("/").map(encodeURIComponent).join("/"); }
+  function rest(q) { return fetch(CFG.url + "/rest/v1/" + q, { headers: { apikey: CFG.key, Accept: "application/json" } }).then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); }); }
+
+  /* ---- bagian Profil (data yang sudah disetujui) ---- */
+  function renderProf() {
+    var a = P, h = "", rows = [], ph = (a.artist_photos || []).slice().sort(function (x, y) { return (y.is_main ? 1 : 0) - (x.is_main ? 1 : 0) || String(x.created_at).localeCompare(y.created_at); });
+    function row(k, v) { if (v) rows.push("<div><dt>" + e(k) + "</dt><dd>" + v + "</dd></div>"); }
+    var yrs = a.tahun_aktif_mulai || a.tahun_aktif_selesai ? e((a.tahun_aktif_mulai || "?") + "–" + (a.tahun_aktif_selesai || T.now)) : "";
+    row(T.f_genre, e(a.genre)); row(T.f_kota_asal, e(a.kota_asal)); row(T.f_year, yrs); row(T.f_label, e(a.label)); row(T.f_nama_asli, e(a.nama_asli));
+    row(T.f_status, a.status && a.status !== "aktif" ? e(T["st_" + a.status] || a.status) : "");
+    var has = rows.length || a.bio_singkat || ph.length || (a.artist_links || []).length || (a.artist_members || []).length || (a.artist_alias || []).length || (a.artist_songs || []).length;
+    h += '<h2>' + e(T.prof) + (a.verified ? ' <em class="pf-v">✓ ' + e(T.verified) + "</em>" : "") + "</h2>";
+    if (ph.length) {
+      h += '<div class="pf-ph">' + ph.slice(0, 7).map(function (p, i) {
+        return '<figure class="' + (i ? "" : "main") + '"><img src="' + e(pub(p.storage_path)) + '" alt="' + e(p.caption || a.nama_panggung) + '" loading="lazy" decoding="async"><figcaption>' + e(p.caption || "") + (p.sumber ? " <small>" + e(T.credit) + ": " + e(p.sumber) + "</small>" : "") + "</figcaption></figure>";
+      }).join("") + "</div>";
+    }
+    if (has) {
+      if (a.bio_singkat) h += '<p class="pf-bio">' + e(a.bio_singkat) + "</p>";
+      if (rows.length) h += '<dl class="pf-dl">' + rows.join("") + "</dl>";
+      var ln = (a.artist_links || []).filter(function (x) { return /^https:\/\//i.test(x.url); }).sort(function (x, y) { return (y.is_primary ? 1 : 0) - (x.is_primary ? 1 : 0); });
+      if (ln.length) h += '<div class="pf-links">' + ln.map(function (x) { return '<a class="bt' + (x.is_primary ? " pri" : "") + '" href="' + e(x.url) + '" target="_blank" rel="noopener noreferrer nofollow ugc">' + e(PL[x.platform] || x.platform) + "</a>"; }).join("") + "</div>";
+      if ((a.artist_members || []).length) h += "<h3>" + e(T.members) + '</h3><ul class="pf-ul">' + a.artist_members.map(function (m) {
+        return "<li><b>" + e(m.nama) + "</b>" + (m.peran ? " · " + e(m.peran) : "") + ' <small>' + e((m.tahun_masuk || "?") + "–" + (m.tahun_keluar || T.now)) + (m.status && m.status !== "aktif" ? " · " + e(m.status) : "") + "</small></li>"; }).join("") + "</ul>";
+      if ((a.artist_alias || []).length) h += "<h3>" + e(T.alias) + '</h3><ul class="pf-ul">' + a.artist_alias.map(function (x) { return "<li>" + e(x.nama_lain) + (x.keterangan ? " <small>" + e(x.keterangan) + "</small>" : "") + "</li>"; }).join("") + "</ul>";
+      if ((a.artist_songs || []).length) h += "<h3>" + e(T.songs) + '</h3><ol class="pf-ul">' + a.artist_songs.slice().sort(function (x, y) { return x.urutan - y.urutan; }).map(function (x) { return "<li>" + e(x.judul) + "</li>"; }).join("") + "</ol>";
+    } else h += '<p class="pf-bio meta">' + e(T.empty) + "</p>";
+    h += '<div class="pf-act"><button class="bt pri" type="button" data-act="edit">' + e(T.edit) + '</button><button class="bt" type="button" data-act="photo">' + e(T.photo) + '</button><button class="bt" type="button" data-act="report">' + e(T.report) + "</button></div>";
+    h += '<details class="more pf-hist" id="pfHist"><summary>' + e(T.hist) + '</summary><div id="pfHistBody"></div></details>';
+    SEC.innerHTML = h; SEC.hidden = false;
+  }
+  function histLine(x) {
+    var f = x.field, lbl = T["l_" + f] || f;
+    function sh(v) { if (v == null || v === "") return "–"; var s = String(v); if (LISTS.indexOf(f) > -1) { try { s = JSON.parse(s).length + " item"; } catch (er) {} } return s.length > 90 ? s.slice(0, 90) + "…" : s; }
+    var dt = ""; try { dt = new Date(x.created_at).toLocaleDateString(L === "en" ? "en-GB" : "id-ID", { timeZone: "Asia/Jakarta", day: "numeric", month: "short", year: "numeric" }); } catch (er) {}
+    return "<li><b>" + e(lbl) + "</b> · " + e(sh(x.nilai_lama)) + " → " + e(sh(x.nilai_baru)) + "<br><small>" + e([dt, x.edited_by_nama, x.alasan].filter(Boolean).join(" · ")) + "</small></li>";
+  }
+  function loadHist() {
+    if (HIST || !P) return; HIST = true; var b = D.getElementById("pfHistBody"); b.textContent = "…";
+    rest("artist_history?artist_id=eq." + P.id + "&select=field,nilai_lama,nilai_baru,edited_by_nama,alasan,created_at&order=created_at.desc&limit=20")
+      .then(function (r) { b.innerHTML = r.length ? '<ul class="pf-ul">' + r.map(histLine).join("") + "</ul>" : '<p class="meta">' + e(T.hist_none) + "</p>"; })
+      .catch(function () { HIST = false; b.textContent = T.hist_err; });
+  }
+
+  /* ---- dialog ---- */
+  function dlg() {
+    if (!DLG) { DLG = D.createElement("dialog"); DLG.className = "gd"; D.body.appendChild(DLG);
+      DLG.addEventListener("click", onClick); DLG.addEventListener("submit", onSubmit); DLG.addEventListener("change", onChange); DLG.addEventListener("input", onInput); }
+    return DLG;
+  }
+  function show(html) { var d = dlg(); d.innerHTML = html; if (!d.open) d.showModal(); }
+  function close() { if (DLG && DLG.open) DLG.close(); }
+  function say(t, bad) { var m = DLG && DLG.querySelector(".gd-msg"); if (m) { m.textContent = t || ""; m.className = "gd-msg" + (bad ? " bad" : ""); } }
+  function busy(on, label) { BUSY = on; var b = DLG && DLG.querySelector('button[type="submit"]'); if (b) { b.disabled = on; if (label) b.textContent = on ? T.sending : label; } }
+  function head(t) { return '<div class="gd-hd"><h3>' + e(t) + '</h3><button type="button" class="gd-x" data-act="close" aria-label="' + e(T.close) + '">×</button></div>'; }
+  function foot(label) { return '<p class="gd-msg" role="status"></p><div class="gd-row"><button class="bt" type="button" data-act="close">' + e(T.cancel) + '</button><button class="bt pri" type="submit">' + e(label) + "</button></div>"; }
+  function doneView(msg) { return head(T.ok_title) + "<p>" + e(msg) + '</p><div class="gd-row"><button class="bt pri" type="button" data-act="close">' + e(T.close) + "</button></div>"; }
+  function loginView(reg) {
+    return head(T.login_h) + '<p class="meta">' + e(T.login_p) + '</p><form data-f="' + (reg ? "register" : "login") + '" novalidate>' +
+      (reg ? '<label class="f">' + e(T.nick) + '<input name="nick" maxlength="30" required autocomplete="nickname"></label>' : "") +
+      '<label class="f">' + e(T.email) + '<input name="email" type="email" required autocomplete="email"></label>' +
+      '<label class="f">' + e(T.pass) + '<input name="pass" type="password" minlength="8" required autocomplete="' + (reg ? "new-password" : "current-password") + '"></label>' +
+      foot(reg ? T.register : T.login) + '</form><div class="gd-or">' + e(T.or) + '</div><button class="bt gd-g" type="button" data-act="google">' + e(T.google) + '</button>' +
+      '<p class="gd-sw"><button type="button" class="lnk" data-act="' + (reg ? "tologin" : "toreg") + '">' + e(reg ? T.to_login : T.to_reg) + "</button></p>";
+  }
+  function cur(field) {
+    if (!P) return "";
+    if (field === "links") return toText(field, P.artist_links); if (field === "members") return toText(field, P.artist_members);
+    if (field === "alias") return toText(field, P.artist_alias); if (field === "songs") return toText(field, P.artist_songs);
+    return P[field] == null ? "" : String(P[field]);
+  }
+  function editView(field) {
+    field = field || "bio_singkat"; var isL = LISTS.indexOf(field) > -1, v = cur(field), inp;
+    if (field === "bio_singkat") inp = '<textarea name="val" rows="5" maxlength="500">' + e(v) + "</textarea>";
+    else if (isL) inp = '<textarea name="val" rows="7" spellcheck="false">' + e(v) + '</textarea><p class="meta">' + e(T["hint_" + field]) + " " + e(T.hint_replace) + "</p>";
+    else if (field.indexOf("tahun") === 0) inp = '<input name="val" type="number" min="1900" max="2100" value="' + e(v) + '">';
+    else inp = '<input name="val" maxlength="' + MAXLEN[field] + '" value="' + e(v) + '">';
+    return head(T.edit_h) + '<form data-f="edit" novalidate><label class="f">' + e(T.field) + '<select name="field">' + FIELDS.map(function (k) { return '<option value="' + k + '"' + (k === field ? " selected" : "") + ">" + e(T["l_" + k]) + "</option>"; }).join("") + "</select></label>" +
+      '<label class="f">' + e(T.new_val) + inp + "</label>" +
+      '<label class="f">' + e(T.reason) + '<textarea name="alasan" rows="2" maxlength="500"></textarea></label><label class="f">' + e(T.proof) + '<input name="bukti" type="url" maxlength="300" inputmode="url"></label>' + foot(T.send) + "</form>";
+  }
+  function photoView() {
+    return head(T.photo_h) + '<form data-f="photo" novalidate><label class="f">' + e(T.file) + '<input name="file" type="file" accept="image/jpeg,image/png,image/webp" required></label>' +
+      '<label class="f">' + e(T.caption) + '<input name="caption" maxlength="200"></label><label class="f">' + e(T.credit_src) + '<input name="sumber" maxlength="200"></label>' +
+      '<label class="gd-chk"><input name="own" type="checkbox"> ' + e(T.own) + "</label>" + foot(T.send) + "</form>";
+  }
+  function reportView() {
+    return head(T.report_h) + '<form data-f="report" novalidate><p class="meta">' + e(T.report_hint) + '</p><label class="f">' + e(T.kind) + '<select name="jenis">' +
+      ["data_salah", "foto_salah", "spam"].map(function (k) { return '<option value="' + k + '">' + e(T["k_" + k]) + "</option>"; }).join("") + '</select></label><label class="f">' + e(T.desc) + '<textarea name="ket" rows="4" maxlength="1000" required></textarea></label>' + foot(T.send) + "</form>";
+  }
+
+  /* ---- Supabase (dimuat hanya saat dibutuhkan) ---- */
+  function loadSb() {
+    if (SB) return Promise.resolve(SB);
+    return new Promise(function (res, rej) {
+      function ok() { SB = window.supabase.createClient(CFG.url, CFG.key); res(SB); }
+      if (window.supabase && window.supabase.createClient) return ok();
+      var s = D.createElement("script"); s.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js";
+      s.onload = ok; s.onerror = function () { rej(new Error("cdn")); }; D.head.appendChild(s);
+    });
+  }
+  function withUser(next) {
+    loadSb().then(function (sb) { return sb.auth.getSession(); }).then(function (r) {
+      var s = r.data && r.data.session;
+      if (s) { USER = s.user; next(); } else { PEND = next; show(loginView(false)); }
+    }).catch(function (x) { show(head(T.prof) + "<p>" + e(why(x)) + "</p>"); });
+  }
+  function afterLogin() { var n = PEND; PEND = null; if (n) n(); else close(); }
+  function uuid() { return window.crypto && crypto.randomUUID ? crypto.randomUUID() : "x" + Date.now().toString(36) + Math.random().toString(36).slice(2, 10); }
+
+  function onClick(ev) {
+    var b = ev.target.closest("[data-act]"); if (!b || BUSY) return; var a = b.dataset.act;
+    if (a === "close") return close();
+    if (a === "toreg") return show(loginView(true)); if (a === "tologin") return show(loginView(false));
+    if (a === "google") { loadSb().then(function (sb) { return sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } }); }).then(function (r) { if (r && r.error) throw r.error; }).catch(function (x) { say(why(x), true); }); }
+  }
+  function onChange(ev) { if (ev.target.name === "field" && ev.target.form.dataset.f === "edit") show(editView(ev.target.value)); }
+  function onInput() {}
+  function onSubmit(ev) {
+    ev.preventDefault(); if (BUSY) return; var f = ev.target, k = f.dataset.f, el = f.elements;
+    if (k === "login" || k === "register") {
+      var em = trim(el.email.value), pw = el.pass.value; if (!em || pw.length < 8 || (k === "register" && !trim(el.nick.value))) return say(T.e_umum, true);
+      busy(true); var p = k === "login" ? SB.auth.signInWithPassword({ email: em, password: pw }) : SB.auth.signUp({ email: em, password: pw, options: { data: { nickname: trim(el.nick.value) }, emailRedirectTo: location.origin + location.pathname } });
+      return p.then(function (r) { if (r.error) throw r.error; if (!r.data.session) { busy(false); return say(T.confirm); } USER = r.data.user; busy(false); afterLogin(); })
+        .catch(function (x) { busy(false); say(why(x), true); });
+    }
+    if (!P || !USER) return;
+    if (k === "edit") {
+      var field = el.field.value, val;
+      if (LISTS.indexOf(field) > -1) { var r = parseList(field, el.val.value); if (!r.ok) return say(T.line_err.replace("{n}", r.line), true); val = JSON.stringify(r.arr); } else val = trim(el.val.value);
+      busy(true); return SB.from("artist_edits").insert({ artist_id: P.id, field: field, nilai_baru: val, alasan: trim(el.alasan.value) || null, bukti_link: trim(el.bukti.value) || null })
+        .then(function (r) { if (r.error) throw r.error; busy(false); show(doneView(T.ok_edit)); }).catch(function (x) { busy(false); say(why(x), true); });
+    }
+    if (k === "report") {
+      var kt = trim(el.ket.value); if (kt.length < 3) return say(T.e_umum, true);
+      busy(true); return SB.from("artist_reports").insert({ artist_id: P.id, jenis: el.jenis.value, keterangan: kt })
+        .then(function (r) { if (r.error) throw r.error; busy(false); show(doneView(T.ok_report)); }).catch(function (x) { busy(false); say(why(x), true); });
+    }
+    if (k === "photo") {
+      var file = el.file.files && el.file.files[0];
+      if (!file) return say(T.pick_file, true);
+      if (["image/jpeg", "image/png", "image/webp"].indexOf(file.type) < 0 || !file.size || file.size > 5242880) return say(T.file_bad, true);
+      if (!el.own.checked) return say(T.need_own, true);
+      var ext = file.type === "image/png" ? "png" : file.type === "image/webp" ? "webp" : "jpg", path = USER.id + "/" + uuid() + "." + ext;
+      busy(true); return SB.storage.from("artist-photos-queue").upload(path, file, { contentType: file.type, upsert: false }).then(function (r) { if (r.error) throw r.error;
+        return SB.from("artist_photo_queue").insert({ artist_id: P.id, storage_path_private: path, caption: trim(el.caption.value) || null, sumber: trim(el.sumber.value) || null }).then(function (q) {
+          if (q.error) { SB.storage.from("artist-photos-queue").remove([path]).then(function () {}, function () {}); throw q.error; } }); })
+        .then(function () { busy(false); show(doneView(T.ok_photo)); }).catch(function (x) { busy(false); say(why(x), true); });
+    }
+  }
+  SEC.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-act]"); if (!b) return; var a = b.dataset.act;
+    if (a === "edit") withUser(function () { show(editView()); });
+    else if (a === "photo") withUser(function () { show(photoView()); });
+    else if (a === "report") withUser(function () { show(reportView()); });
+  });
+  SEC.addEventListener("toggle", function (ev) { if (ev.target.id === "pfHist" && ev.target.open) loadHist(); }, true);
+
+  /* ---- mulai ---- */
+  var SEL = "id,slug,nama_panggung,nama_asli,genre,kota_asal,tahun_aktif_mulai,tahun_aktif_selesai,bio_singkat,label,verified,status," +
+    "artist_links(platform,url,is_primary),artist_members(nama,peran,tahun_masuk,tahun_keluar,status),artist_alias(nama_lain,keterangan),artist_songs(urutan,judul),artist_photos(storage_path,caption,sumber,is_main,created_at)";
+  rest("artists?slug=eq." + encodeURIComponent(SLUG) + "&select=" + encodeURIComponent(SEL)).then(function (r) { if (r && r[0]) { P = r[0]; renderProf(); } }).catch(function () {});
+  if (/[?&#](code|access_token)=/.test(location.href)) loadSb().then(function (sb) { return sb.auth.getSession(); }).then(function () { try { history.replaceState(null, "", location.pathname); } catch (er) {} }, function () {});
+})();

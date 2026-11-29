@@ -1,0 +1,46 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+await import("../js/artis-edit.js");
+const { parseList, toText, errKey } = globalThis.GWM_Edit;
+
+test("links: platform + https, kata 'utama' menandai link utama", () => {
+  const r = parseList("links", "instagram https://instagram.com/slank utama\nSpotify https://open.spotify.com/artist/1");
+  assert.deepEqual(r, { ok: true, arr: [
+    { platform: "instagram", url: "https://instagram.com/slank", is_primary: true },
+    { platform: "spotify", url: "https://open.spotify.com/artist/1", is_primary: false }] });
+});
+test("links: platform tak dikenal, http biasa, atau tanpa alamat ditolak dengan nomor baris", () => {
+  assert.deepEqual(parseList("links", "instagram https://a.com/x\nfacebook https://fb.com/x"), { ok: false, line: 2 });
+  assert.deepEqual(parseList("links", "instagram http://instagram.com/x"), { ok: false, line: 1 });
+  assert.deepEqual(parseList("links", "instagram"), { ok: false, line: 1 });
+});
+test("members: nama | peran | masuk | keluar | status", () => {
+  const r = parseList("members", "Kaka | Vokal | 1996 | | aktif\nBimbim");
+  assert.deepEqual(r.arr, [
+    { nama: "Kaka", peran: "Vokal", tahun_masuk: 1996, tahun_keluar: null, status: "aktif" },
+    { nama: "Bimbim", peran: null, tahun_masuk: null, tahun_keluar: null, status: "aktif" }]);
+  assert.equal(parseList("members", "A | b | 19x6").ok, false);
+  assert.equal(parseList("members", "A | b | 2000 | 2001 | meninggal").ok, false);
+  assert.equal(parseList("members", " | b").ok, false);
+});
+test("alias dan songs: baris kosong dilewati, nomor di depan lagu dibuang", () => {
+  assert.deepEqual(parseList("alias", "\nSlankers | fans\n\nSLANK").arr, [{ nama_lain: "Slankers", keterangan: "fans" }, { nama_lain: "SLANK", keterangan: null }]);
+  assert.deepEqual(parseList("songs", "1. Terlalu Manis\n2) Kamu Harus Pulang").arr, [{ judul: "Terlalu Manis" }, { judul: "Kamu Harus Pulang" }]);
+  assert.deepEqual(parseList("songs", "").arr, []);
+});
+test("toText adalah kebalikan parseList", () => {
+  const rows = [{ nama: "Kaka", peran: "Vokal", tahun_masuk: 1996, tahun_keluar: null, status: "aktif" }];
+  assert.deepEqual(parseList("members", toText("members", rows)).arr, rows);
+  const l = [{ platform: "x", url: "https://x.com/a", is_primary: true }];
+  assert.deepEqual(parseList("links", toText("links", l)).arr, l);
+  assert.equal(toText("songs", [{ urutan: 2, judul: "B" }, { urutan: 1, judul: "A" }]), "A\nB");
+});
+test("errKey: kode dari trigger, duplikat, login, dan jaringan", () => {
+  assert.equal(errKey({ message: "tidak_ada_perubahan" }), "tidak_ada_perubahan");
+  assert.equal(errKey({ message: "link_tidak_valid" }), "link_tidak_valid");
+  assert.equal(errKey({ code: "23505", message: "duplicate key value" }), "duplikat");
+  assert.equal(errKey({ message: "Invalid login credentials" }), "login_salah");
+  assert.equal(errKey({ message: 'new row violates row-level security policy for table "artist_edits"' }), "izin");
+  assert.equal(errKey(new Error("Failed to fetch")), "jaringan");
+  assert.equal(errKey({ message: "aneh" }), "umum");
+});

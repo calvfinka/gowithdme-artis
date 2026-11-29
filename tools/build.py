@@ -194,6 +194,7 @@ def artist_page(l,a):
     top_c=[c for c,_ in cities.most_common(4)]
     chips+="".join(f'<span class="chip">{esc(c)}</span>' for c in top_c)+(f'<span class="chip">+{len(cities)-4}</span>' if len(cities)>4 else "")
     hue=sum(map(ord,a["slug"]))%360
+    prof_h='<section class="sec" id="prof" hidden></section>'  # diisi js/artis-edit.js dari database (profil yang sudah disetujui)
     hero=(f'<section class="hero"><div class="av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(nm))}</div>'
           f'<div><p class="eyebrow">{esc(t["a_role"])}</p><h1>{esc(nm)}</h1></div>'
           f'<span class="pill st-{stx}" id="pill">{esc(pill)}</span>'
@@ -233,13 +234,14 @@ def artist_page(l,a):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
+<link rel="stylesheet" href="../css/artis-edit.css?v={VER}">
 <style>{ART_CSS}{HDR_CSS}</style>{ldj(ld)}{ldj(bc)}{ldj(fld)}</head><body>
 {site_bar(l,f'<a class="lang" href="../{o}/{esc(a["slug"])}" hreflang="{o}" lang="{o}">{t["a_lang"]}</a>')}
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
-<main id="m" {data}>
-{hero}{stats}{up_h}{noup}{pa_h}{withh}{faq}
+<main id="m" data-slug="{esc(a['slug'])}" {data}>
+{hero}{stats}{prof_h}{up_h}{noup}{pa_h}{withh}{faq}
 <footer class="foot"><p>{t["note"]}</p><p>{t["a_upd"].format(d=fdate(l,_NOW))} · <a href="./">{t["a_all"]}</a></p></footer>
-</main><script>{ART_JS}</script></body></html>
+</main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
 # ---- indeks artis (/<bahasa>/): grid kartu + cari, filter huruf, urutan. CSS/JS ada di src/artists-index.css dan .js, di-inline ke halaman ini saja (CSS global tidak tersentuh) ----
 TX["id"].update({"a_count1":"{n} event","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Artis Trending","a_trend_d":"Nama yang paling sering muncul di line-up.","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
