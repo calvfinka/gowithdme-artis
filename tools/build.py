@@ -234,8 +234,8 @@ def artist_page(l,a):
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
 # ---- indeks artis (/<bahasa>/): grid kartu + cari, filter huruf, urutan. CSS/JS ada di src/artists-index.css dan .js, di-inline ke halaman ini saja (CSS global tidak tersentuh) ----
-TX["id"].update({"a_count1":"{n} event","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Artis Trending","a_trend_d":"Nama yang paling sering muncul di line-up.","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
-TX["en"].update({"a_count1":"{n} event","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Trending Artists","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
+TX["id"].update({"a_count1":"{n} event","a_more":"Tampilkan {n} lagi","a_showing":"Menampilkan {a} dari {b}","a_has_up":"Ada jadwal","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Artis Trending","a_trend_d":"Nama yang paling sering muncul di line-up.","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
+TX["en"].update({"a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Trending Artists","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
 def _read_src(n): return open(f"{ROOT}/src/{n}",encoding="utf-8").read().strip()
 LOGO_MARK='<svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mk-bg" width="32" height="32" rx="7.5"/><path class="mk-g" d="M23.35 11.75A8.5 8.5 0 1 0 24.5 16"/><path class="mk-b" d="M16.5 16H24.5"/></svg>'
 LOGO_WORD='<span class="w">GoWith<b>DME</b></span>'
@@ -244,6 +244,7 @@ def site_bar(l,right=""): return f'<header class="gb"><div class="gb-in"><a clas
 def _aletter(n):
     m=re.search(r"[A-Z0-9]",_ud.normalize("NFKD",n).encode("ascii","ignore").decode().upper())
     return m.group() if m and m.group().isalpha() else "#"
+def _hasup(a): return any((x.get("end_date") or x["event_date"])[:10]>=_NOW for x in a["events"])
 def _axcard(l,a,rank=0,dup=False):
     # rank>0: kartu Trending (besar). dup: salinan Trending di grid utama (disembunyikan CSS saat tampilan awal).
     t=TX[l]; n=len(a["events"]); nm=esc(a["name"]); sl=esc(a["slug"])
@@ -261,7 +262,12 @@ def _axcard(l,a,rank=0,dup=False):
         av=f'<span class="ax-av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(a["name"]))}</span>'
         return f'<li class="ax-t" data-slug="{sl}"><div class="ax-top"><span class="ax-rk">#{rank}</span>{k}</div><div class="ax-id">{av}{name}</div>{evs}{btn}</li>'
     k=f'<p class="ax-k">{(t["a_count1"] if n==1 else t["a_count"]).format(n=n)}</p>'
-    return f'<li class="ax-c" data-l="{_aletter(a["name"])}"{" data-t" if dup else ""}>{name}{k}{evs}{btn}</li>'
+    # kartu daftar dipadatkan: hanya event terdekat (teks biasa); seluruh kartu menaut ke halaman artis lewat tautan nama
+    if up:
+        x=up[0]; c=(esc(x["city"])+", ") if x.get("city") else ""
+        nx=f'<p class="ax-nx"><span class="ax-nt">{esc(_atitle(l,x))}</span><span>{c}<time datetime="{esc(x["event_date"][:10])}">{esc(fdate(l,x["event_date"]))}</time></span></p>'
+    else: nx=f'<p class="ax-nx ax-no">{t["a_noup"]}</p>'
+    return f'<li class="ax-c" data-l="{_aletter(a["name"])}"{" data-u" if up else ""}{" data-t" if dup else ""}>{name}{k}{nx}</li>'
 def _sbcfg():
     # URL + kunci anon Supabase dibaca dari js/artis-edit.js (satu-satunya sumber). Hanya kunci publik; gagal baca -> tanpa foto, indeks tetap jalan.
     try:
@@ -270,7 +276,7 @@ def _sbcfg():
     except OSError: return ("","")
 def artist_index(l):
     o="en" if l=="id" else "id"; t=TX[l]; u=f"{BASE}/{l}/"; sbu,sbk=_sbcfg()
-    items=sorted(ARTISTS.values(),key=lambda a:(-len(a["events"]),a["name"].lower()))
+    items=sorted(ARTISTS.values(),key=lambda a:(-len(a["events"]),not _hasup(a),a["name"].lower()))  # jumlah event sama -> yang punya jadwal mendatang lebih dulu
     letters=sorted({_aletter(a["name"]) for a in items},key=lambda c:(c!="#",c))
     trend="".join(_axcard(l,a,i+1) for i,a in enumerate(items[:3]))
     cards="".join(_axcard(l,a,0,i<3) for i,a in enumerate(items))
@@ -284,15 +290,16 @@ def artist_index(l):
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
 <style>{_read_src("artists-index.css")}{HDR_CSS}</style><noscript><style>.ax-tools{{display:none}}</style></noscript></head>
-<body>{site_bar(l)}<div class="ax ax-def" id="ax" data-sb="{esc(sbu)}" data-k="{esc(sbk)}" data-f1="{esc(t["a_found1"])}" data-fn="{esc(t["a_foundn"])}">
+<body>{site_bar(l)}<div class="ax ax-def" id="ax" data-sb="{esc(sbu)}" data-k="{esc(sbk)}" data-f1="{esc(t["a_found1"])}" data-fn="{esc(t["a_foundn"])}" data-more="{esc(t["a_more"])}" data-showing="{esc(t["a_showing"])}">
 <h1>{t["a_index_t"]}</h1><p class="ax-intro">{t["a_intro"].format(n=len(items))}</p>
 <div class="ax-tools"><div class="ax-row">
 <label class="ax-search"><span class="ax-sr">{t["a_search_l"]}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="ax-q" type="search" placeholder="{esc(t["a_search"])}" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
-<div class="ax-sort" role="group" aria-label="{t["a_sort"]}"><button type="button" data-s="e" aria-pressed="true">{t["a_sort_e"]}</button><button type="button" data-s="a" aria-pressed="false">{t["a_sort_a"]}</button></div>
+<div class="ax-opts"><div class="ax-sort" role="group" aria-label="{t["a_sort"]}"><button type="button" data-s="e" aria-pressed="true">{t["a_sort_e"]}</button><button type="button" data-s="a" aria-pressed="false">{t["a_sort_a"]}</button></div><button type="button" class="ax-tg" id="ax-up" aria-pressed="false">{t["a_has_up"]}</button></div>
 </div><div class="ax-az" role="group" aria-label="{t["a_letter"]}">{chips}</div></div>
 <section class="ax-trend" aria-labelledby="ax-th"><div class="ax-h"><h2 id="ax-th">{t["a_trend_h"]}</h2><p>{t["a_trend_d"]}</p></div><ul class="ax-tr">{trend}</ul></section>
 <section aria-labelledby="ax-ah"><div class="ax-h"><h2 id="ax-ah">{t["a_all"]}</h2><p id="ax-count" aria-live="polite">{t["a_foundn"].format(n=len(items)-3)}</p></div>
 <ul class="ax-grid">{cards}</ul>
+<div class="ax-foot" id="ax-foot" hidden><p id="ax-info" aria-live="polite"></p><button type="button" id="ax-more"></button></div>
 <div class="ax-empty" id="ax-empty" hidden><p>{t["a_empty"]}</p><button type="button" id="ax-reset">{t["a_reset"]}</button></div></section>
 </div><script>{_read_src("artists-index.js")}</script></body></html>
 """
