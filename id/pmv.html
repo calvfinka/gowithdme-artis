@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script src="../js/theme.js?v=202611290346"></script>
-<link rel="stylesheet" href="../css/artis-edit.css?v=202611290346">
+<script src="../js/theme.js?v=202611290431"></script>
+<link rel="stylesheet" href="../css/artis-edit.css?v=202611290431">
 <style>/* GoWithDME: halaman artis (/a/<nama>). Di-inline oleh tools/build.py ke halaman artis saja.
    Token warna sama dengan css/style.css; tema mengikuti js/theme.js (data-theme), dengan cadangan prefers-color-scheme. */
 :root{--bg:#F5F5F7;--card:#FFFFFF;--ink:#1D1D1F;--mute:#6E6E73;--faint:#A1A1A6;--line:#E5E5EA;--hover:#EDEDF0;--sel:#E3EFE9;--brand:#0E5A46;--bink:#FFFFFF;--acc:#E4501A;--aink:#FFFFFF;--f:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light}
@@ -32,70 +32,69 @@ ul{list-style:none}
 
 main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 
-/* ---- hero ---- */
-.hero{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
-.av{width:72px;height:72px;border-radius:20px;display:grid;place-items:center;background:hsl(var(--h,160) 42% 30%);color:#fff;font-weight:800;font-size:26px;letter-spacing:-.02em}
+/* ---- [1] hero: foto + nama + info profil ---- */
+.hero{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:auto 1fr;gap:14px 16px;align-items:center}
+.av{width:72px;height:72px;border-radius:20px;display:grid;place-items:center;background:hsl(var(--h,160) 42% 30%);color:#fff;font-weight:800;font-size:26px;letter-spacing:-.02em;overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover;display:block}
+.av.has{width:96px;height:96px}
+.who{min-width:0}
 .eyebrow{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
-.hero h1{margin-top:2px;font-size:clamp(26px,6.5vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.1;overflow-wrap:anywhere}
-.lead{grid-column:1/-1;color:var(--mute);font-size:15px}
-.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.chip{font-size:12px;font-weight:600;color:var(--mute);background:var(--hover);border-radius:999px;padding:4px 10px}
-.pill{font-size:12px;font-weight:800;border-radius:999px;padding:5px 11px;white-space:nowrap}
+.hero h1{margin-top:2px;font-size:clamp(24px,6.2vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1;overflow-wrap:anywhere}
+.hinfo{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{font-size:12px;font-weight:700;color:var(--ink);background:var(--hover);border-radius:999px;padding:4px 10px}
+.chip small{font-size:11px;font-weight:600;color:var(--mute);margin-right:2px}
+.chip.vf{background:var(--sel);color:var(--brand)}
+.cred{font-size:11px;color:var(--mute);margin-top:4px;overflow-wrap:anywhere}
+.pill{font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap;margin-left:auto}
 .pill.st-up{background:var(--sel);color:var(--brand)}
 .pill.st-live{background:var(--acc);color:var(--aink)}
 .pill.st-none,.pill.st-ended{background:var(--hover);color:var(--mute)}
 
+/* ---- [2] baris ikon link resmi: bulat, logo asli berwarna, satu baris bisa digeser ke samping ---- */
+.hlinks{grid-column:1/-1;display:flex;flex-wrap:nowrap;gap:10px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 3px;margin:-4px -3px}
+.hlinks::-webkit-scrollbar{display:none}
+.lg{position:relative;flex:none;display:block;width:32px;height:32px;border-radius:50%}
+.lg::after{content:"";position:absolute;inset:-5px}
+.lg img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.lg img.fb{object-fit:contain;padding:6px}
+.lg.pri img{box-shadow:0 0 0 2px var(--brand)}
+.lg.gen{display:grid;place-items:center;background:var(--hover);color:var(--mute);box-shadow:0 0 0 1px var(--line)}
+.lg.gen.pri{box-shadow:0 0 0 2px var(--brand)}
+.lg:hover img,.lg:hover.gen{filter:brightness(.95)}
+
 /* ---- statistik (satu baris) ---- */
-.stats{display:flex;flex-wrap:wrap;gap:4px 0;margin:-8px 4px;font-size:13px;color:var(--mute)}
+.stats{display:flex;flex-wrap:wrap;gap:4px 0;margin:0 4px;font-size:13px;color:var(--mute)}
 .stats div{display:flex;gap:4px}
 .stats div+div::before{content:"\00b7";margin:0 6px}
 .stats dd{font-weight:800;color:var(--ink)}
 
-/* ---- foto utama + link resmi di header ---- */
-.av{overflow:hidden}
-.av img{width:100%;height:100%;object-fit:cover;display:block}
-.av.has{width:96px;height:96px}
-.who{min-width:0}
-.cred{font-size:11px;color:var(--mute);margin-top:4px;overflow-wrap:anywhere}
-.hlinks{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
-
 /* ---- bagian ---- */
-.sec h2{font-size:18px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.sec h2{font-size:18px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .sec h2 em{font-style:normal;font-size:13px;font-weight:700;color:var(--mute)}
 .noup{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:16px;color:var(--mute)}
 
-/* ---- kartu event ---- */
-.evl{display:grid;gap:10px}
-.ev{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;grid-template-columns:72px 1fr;gap:12px}
-.ev .th{display:block;width:72px;height:96px;border-radius:10px;overflow:hidden;background:var(--hover)}
-.ev .th img{width:100%;height:100%;object-fit:cover;display:block}
-.ev .th.dt{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--sel);color:var(--brand);font-weight:800;line-height:1.1}
-.ev .th.dt b{font-size:24px}.ev .th.dt i{font-style:normal;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
-.bo{min-width:0;display:flex;flex-direction:column;gap:4px}
-.ln{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.bd{font-size:11px;font-weight:800;border-radius:999px;padding:3px 9px}
-.bd.st-up{background:var(--sel);color:var(--brand)}
-.bd.st-live{background:var(--acc);color:var(--aink)}
-.bd.st-ended{background:var(--hover);color:var(--mute)}
-.ct{font-size:12px;font-weight:600;color:var(--mute)}
-.ev h3{font-size:16px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
-.ev h3 a:hover{color:var(--brand);text-decoration:underline}
-.mt,.pr{font-size:13px;color:var(--mute)}
-.pr{font-weight:600;color:var(--ink)}
-.ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+/* ---- [3] kartu event minimalis: Tanggal - Nama Event - Kota ---- */
+.evl{display:grid;gap:8px}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.ev:hover{border-color:var(--brand)}
+.evc{display:grid;grid-template-columns:60px 1fr;gap:12px;align-items:center;padding:8px 12px 8px 8px;min-height:64px}
+.ev .dt{display:flex;flex-direction:column;align-items:center;justify-content:center;width:60px;height:48px;border-radius:9px;background:var(--sel);color:var(--brand);line-height:1.1;font-weight:800;white-space:nowrap}
+.ev .dt b{font-size:17px}
+.ev .dt i{font-style:normal;font-size:10px;font-weight:700}
+.ev[data-st="live"] .dt{background:var(--acc);color:var(--aink)}
+.ev[data-st="ended"]{opacity:.8}
+.ev .bo{min-width:0;display:flex;flex-direction:column;gap:2px}
+.ev .ttl{font-size:14.5px;font-weight:700;line-height:1.3;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.ev .ct{display:flex;align-items:center;gap:4px;font-size:12.5px;color:var(--mute);min-width:0}
+.ev .ct svg{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* tombol Lihat Semua: kartu ke-4 dan seterusnya disembunyikan oleh JS (class cap) sampai dibuka */
+.cap>li[data-x]{display:none}
+.cap.open>li[data-x]{display:block}
 .bt{font-size:13px;font-weight:700;border-radius:9px;padding:8px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .bt:hover{background:var(--hover)}
 .bt.pri{background:var(--brand);border-color:var(--brand);color:var(--bink)}
-.bt.ic{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0}
-.bt.ic svg{display:block}
 .bt.pri:hover{filter:brightness(1.08);background:var(--brand)}
-.ev[data-st="ended"]{opacity:.85}
-.ev[data-st="ended"] .ac{display:none}
-/* event terdekat: ditonjolkan */
-.ev.nx{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset;grid-template-columns:108px 1fr}
-.ev.nx .th{width:108px;height:144px}
-.ev.nx h3{font-size:18px}
-.ev.nx::before{content:attr(data-nx);grid-column:1/-1;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin-bottom:-4px}
+.evall{display:block;width:100%;margin-top:8px;padding:10px 14px;text-align:center;color:var(--brand)}
 
 details.more>summary{cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:var(--brand);padding:6px 0}
 details.more>summary::-webkit-details-marker{display:none}
@@ -123,12 +122,13 @@ details.more .evl{margin-top:8px}
 .foot a{color:var(--brand);font-weight:600}
 
 @media(min-width:640px){
-  .hero{grid-template-columns:auto 1fr auto;padding:24px}
-  .lead,.meta{grid-column:1/-1}
+  .hero{padding:20px 24px;gap:16px 20px}
   .av{width:84px;height:84px;font-size:30px}
+  .av.has{width:104px;height:104px}
+  .lg{width:36px;height:36px}
+  .evc{padding:10px 14px 10px 10px}
 }
-@media(max-width:380px){.ev.nx{grid-template-columns:84px 1fr}.ev.nx .th{width:84px;height:112px}}
-@media(prefers-reduced-motion:no-preference){.bt,.with a,.lang{transition:background .15s,border-color .15s,color .15s}}/* Bilah atas GoWithDME: logo persis situs utama (kotak hijau, G putih, garis oranye, DME oranye). Di-inline ke halaman artis dan indeks. */
+@media(prefers-reduced-motion:no-preference){.bt,.with a,.lang,.ev{transition:background .15s,border-color .15s,color .15s}}/* Bilah atas GoWithDME: logo persis situs utama (kotak hijau, G putih, garis oranye, DME oranye). Di-inline ke halaman artis dan indeks. */
 .gb{position:sticky;top:0;z-index:30;background:var(--card,var(--bg));border-bottom:1px solid var(--line);padding:env(safe-area-inset-top,0px) 16px 0;--gbo:#E4501A}
 :root[data-theme="dark"] .gb{--gbo:#FF6A33}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gb{--gbo:#FF6A33}}
@@ -141,13 +141,13 @@ details.more .evl{margin-top:8px}
 @media (max-width:420px){.gb .logo .w{display:none}}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PerformingGroup", "name": "PMV", "url": "https://artis.gowithdme.com/id/pmv", "inLanguage": "id", "event": [{"@type": "Event", "name": "FISTERIA 2026: Constellar Altair Path of Ascendance", "description": "FISTERIA 2026: Constellar Altair Path of Ascendance berlangsung di Graha Cakrawala, Malang, 20 Nov 2026. Line-up: Nadin Amizah, Enau, FSTVLST, Soda Crew, PMV, Laisos, Operet.Nusantara, Jiwardhana Arutala.", "startDate": "2026-11-20", "endDate": "2026-11-20", "url": "https://gowithdme.com/id/e/fisteria-2026-malang", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Graha Cakrawala, Malang", "address": {"@type": "PostalAddress", "addressLocality": "Malang", "addressCountry": "ID"}}, "performer": [{"@type": "PerformingGroup", "name": "Nadin Amizah"}, {"@type": "PerformingGroup", "name": "Enau"}, {"@type": "PerformingGroup", "name": "FSTVLST"}, {"@type": "PerformingGroup", "name": "Soda Crew"}, {"@type": "PerformingGroup", "name": "PMV"}, {"@type": "PerformingGroup", "name": "Laisos"}, {"@type": "PerformingGroup", "name": "Operet.Nusantara"}, {"@type": "PerformingGroup", "name": "Jiwardhana Arutala"}], "offers": {"@type": "Offer", "url": "https://infokonser.id/konser/fisteria-2026-constellar-altair-path-of-ascendance", "priceCurrency": "IDR"}, "image": ["https://infokonser.id/storage/uploads/media/2026/11/01M6RZ172T5MGJNKYQRESVJQS5/800w.webp"]}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GoWithDME", "item": "https://gowithdme.com/id/"}, {"@type": "ListItem", "position": 2, "name": "Semua artis", "item": "https://artis.gowithdme.com/id/"}, {"@type": "ListItem", "position": 3, "name": "PMV", "item": "https://artis.gowithdme.com/id/pmv"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kapan PMV konser?", "acceptedAnswer": {"@type": "Answer", "text": "Belum ada jadwal PMV yang akan datang di GoWithDME. Halaman ini diperbarui saat ada event baru."}}, {"@type": "Question", "name": "Berapa kali PMV tampil di GoWithDME?", "acceptedAnswer": {"@type": "Answer", "text": "PMV tercatat di 1 event: 0 mendatang dan 1 sudah selesai."}}, {"@type": "Question", "name": "Siapa saja yang satu line-up dengan PMV?", "acceptedAnswer": {"@type": "Answer", "text": "Nama yang paling sering tampil di event yang sama: Enau, FSTVLST, Jiwardhana Arutala, Laisos, Nadin Amizah."}}]}</script></head><body>
 <header class="gb"><div class="gb-in"><a class="logo" href="https://gowithdme.com/id/" aria-label="GoWithDME"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mk-bg" width="32" height="32" rx="7.5"/><path class="mk-g" d="M23.35 11.75A8.5 8.5 0 1 0 24.5 16"/><path class="mk-b" d="M16.5 16H24.5"/></svg><span class="w">GoWith<b>DME</b></span></a><span class="sp"></span><a class="lang" href="../en/pmv" hreflang="en" lang="en">English</a></div></header>
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">Semua artis</a><span aria-hidden="true">›</span><span aria-current="page">PMV</span></nav></div>
-<main id="m" data-slug="pmv" data-l-ended="selesai" data-l-live="Sedang berlangsung" data-l-today="Hari ini" data-l-tmrw="Besok" data-l-in="H-{n}" data-l-none="Belum ada jadwal" data-l-lead="Event terdekat: {t} pada {d}." data-l-none2="Belum ada jadwal mendatang.">
-<section class="hero"><div class="av" id="av" style="--h:339" aria-hidden="true">PM</div><div class="who"><p class="eyebrow">Artis &amp; pengisi acara</p><h1>PMV</h1><p class="cred" id="hcred" hidden></p></div><span class="pill st-none" id="pill">Belum ada jadwal</span><div class="hlinks" id="hlinks" hidden></div><p class="lead" id="lead">Belum ada jadwal mendatang.</p><div class=meta><span class="chip">Konser</span><span class="chip">Malang</span></div></section><dl class="stats"><div><dd>1</dd> <dt>Total event</dt></div><div><dd id="st-up">0</dd> <dt>Mendatang</dt></div><div><dd>1</dd> <dt>Kota</dt></div></dl><section class="sec" id="sec-up" hidden><h2>Jadwal mendatang <em id="n-up">0</em></h2><ul class="evl" id="up"></ul></section><p class="noup" id="noup">Belum ada jadwal PMV yang akan datang di GoWithDME. Halaman ini diperbarui saat ada event baru.</p><section class="sec" id="prof" hidden></section><section class="sec" id="sec-pa"><details class="more" open><summary>Event sebelumnya <em id="n-pa">1</em></summary><ul class="evl" id="pa"><li class="ev" data-s="2026-11-20" data-e="2026-11-20" data-t="FISTERIA 2026: Constellar Altair Path of Ascendance" data-fd="20 Nov 2026" data-st="ended" data-nx="Penampilan berikutnya"><a class="th" href="https://gowithdme.com/id/e/fisteria-2026-malang" tabindex="-1" aria-hidden="true"><img src="https://infokonser.id/storage/uploads/media/2026/11/01M6RZ172T5MGJNKYQRESVJQS5/800w.webp" alt="" loading="lazy" decoding="async" width="108" height="144" onerror="this.parentNode.className='th dt';this.parentNode.innerHTML='<b>20</b><i>Nov</i>'"></a><div class="bo"><div class="ln"><span class="bd st-ended">selesai</span><span class=ct>Konser</span></div><h3><a href="https://gowithdme.com/id/e/fisteria-2026-malang">FISTERIA 2026: Constellar Altair Path of Ascendance</a></h3><p class="mt"><time datetime="2026-11-20">20 Nov 2026</time> · Graha Cakrawala, Malang</p><div class="ac"><a class="bt pri" href="https://gowithdme.com/id/e/fisteria-2026-malang">Lihat detail</a><a class="bt tx" href="https://infokonser.id/konser/fisteria-2026-constellar-altair-path-of-ascendance" rel="noopener nofollow" target="_blank" hidden>Tiket &amp; info resmi</a></div></div></li></ul></details></section><section class="sec"><h2>Sering satu line-up dengan PMV</h2><div class="with"><a href="enau">Enau <small>1× bersama</small></a><a href="fstvlst">FSTVLST <small>1× bersama</small></a><a href="jiwardhana-arutala">Jiwardhana Arutala <small>1× bersama</small></a><a href="laisos">Laisos <small>1× bersama</small></a><a href="nadin-amizah">Nadin Amizah <small>1× bersama</small></a><a href="operet-nusantara">Operet.Nusantara <small>1× bersama</small></a><a href="soda-crew">Soda Crew <small>1× bersama</small></a></div></section><section class="sec"><h2>Pertanyaan umum</h2><div class="faq"><details open><summary>Kapan PMV konser?</summary><p>Belum ada jadwal PMV yang akan datang di GoWithDME. Halaman ini diperbarui saat ada event baru.</p></details><details><summary>Berapa kali PMV tampil di GoWithDME?</summary><p>PMV tercatat di 1 event: 0 mendatang dan 1 sudah selesai.</p></details><details><summary>Siapa saja yang satu line-up dengan PMV?</summary><p>Nama yang paling sering tampil di event yang sama: Enau, FSTVLST, Jiwardhana Arutala, Laisos, Nadin Amizah.</p></details></div></section>
+<main id="m" data-slug="pmv" data-l-ended="selesai" data-l-live="Sedang berlangsung" data-l-today="Hari ini" data-l-tmrw="Besok" data-l-in="H-{n}" data-l-none="Belum ada jadwal" data-l-lead="Event terdekat: {t} pada {d}." data-l-none2="Belum ada jadwal mendatang." data-l-all="Lihat Semua ({n})" data-l-less="Sembunyikan">
+<section class="hero"><div class="av" id="av" style="--h:339" aria-hidden="true">PM</div><div class="who"><p class="eyebrow">Artis &amp; pengisi acara</p><h1>PMV</h1><div class="hinfo" id="hinfo" hidden></div><p class="cred" id="hcred" hidden></p></div><div class="hlinks" id="hlinks" role="list" hidden></div></section><section class="sec" id="sec-up" hidden><h2>Jadwal mendatang <em id="n-up">0</em><span class="pill st-none" id="pill">Belum ada jadwal</span></h2><ul class="evl" id="up"></ul><button type="button" class="bt evall" id="up-all" aria-expanded="false" hidden>Lihat Semua (0)</button></section><p class="noup" id="noup">Belum ada jadwal PMV yang akan datang di GoWithDME. Halaman ini diperbarui saat ada event baru.</p><section class="sec" id="sec-pa"><details class="more" open><summary>Event sebelumnya <em id="n-pa">1</em></summary><ul class="evl" id="pa"><li class="ev" data-s="2026-11-20" data-e="2026-11-20" data-t="FISTERIA 2026: Constellar Altair Path of Ascendance" data-fd="20 Nov 2026" data-st="ended"><a class="evc" href="https://gowithdme.com/id/e/fisteria-2026-malang"><time class="dt" datetime="2026-11-20" title="20 Nov 2026"><b>20</b><i>Nov 2026</i></time><span class="bo"><strong class="ttl">FISTERIA 2026: Constellar Altair Path of Ascendance</strong><span class="ct"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Malang</span></span></a></li></ul><button type="button" class="bt evall" id="pa-all" aria-expanded="false" hidden>Lihat Semua (1)</button></details></section><section class="sec" id="prof" hidden></section><dl class="stats"><div><dd>1</dd> <dt>Total event</dt></div><div><dd id="st-up">0</dd> <dt>Mendatang</dt></div><div><dd>1</dd> <dt>Kota</dt></div></dl><section class="sec"><h2>Sering satu line-up dengan PMV</h2><div class="with"><a href="enau">Enau <small>1× bersama</small></a><a href="fstvlst">FSTVLST <small>1× bersama</small></a><a href="jiwardhana-arutala">Jiwardhana Arutala <small>1× bersama</small></a><a href="laisos">Laisos <small>1× bersama</small></a><a href="nadin-amizah">Nadin Amizah <small>1× bersama</small></a><a href="operet-nusantara">Operet.Nusantara <small>1× bersama</small></a><a href="soda-crew">Soda Crew <small>1× bersama</small></a></div></section><section class="sec"><h2>Pertanyaan umum</h2><div class="faq"><details open><summary>Kapan PMV konser?</summary><p>Belum ada jadwal PMV yang akan datang di GoWithDME. Halaman ini diperbarui saat ada event baru.</p></details><details><summary>Berapa kali PMV tampil di GoWithDME?</summary><p>PMV tercatat di 1 event: 0 mendatang dan 1 sudah selesai.</p></details><details><summary>Siapa saja yang satu line-up dengan PMV?</summary><p>Nama yang paling sering tampil di event yang sama: Enau, FSTVLST, Jiwardhana Arutala, Laisos, Nadin Amizah.</p></details></div></section>
 <footer class="foot"><p>Cek ulang jadwal dan harga di kanal resmi penyelenggara sebelum membeli tiket.</p><p>Data diperbarui 29 Nov 2026 (WIB) · <a href="./">Semua artis</a></p></footer>
 </main><script>/* GoWithDME: halaman artis (/a/<nama>). Di-inline oleh tools/build.py ke setiap halaman artis (id dan en).
    Halaman dibangun statis, jadi status "mendatang / berlangsung / selesai" dihitung saat build dan bisa basi
    sampai sinkron berikutnya. Skrip ini menghitung ulang status memakai tanggal HARI INI di Jakarta (WIB):
-   menggeser event yang sudah lewat ke "Event sebelumnya", memperbarui hitung mundur, ringkasan, dan angka.
+   menggeser event yang sudah lewat ke "Event sebelumnya", memperbarui hitung mundur dan angka, lalu menampilkan 3 kartu pertama (sisanya di balik "Lihat Semua").
    Tanpa JavaScript halaman tetap lengkap (HTML dari build). */
 (function () {
   "use strict";
@@ -206,40 +206,46 @@ details.more .evl{margin-top:8px}
   var items = lis.map(function (li, i) { byEl[i] = li; return { i: i, s: li.dataset.s, e: li.dataset.e }; });
   var r = split(items, today);
 
-  function paint(li, st, s) {
-    li.setAttribute("data-st", st);
-    var b = li.querySelector(".bd");
-    if (b) { b.className = "bd st-" + st; b.textContent = label(st, s, today, L); }
-    var tx = li.querySelector(".tx");
-    if (tx) tx.hidden = st === "ended";
-  }
-  r.cur.forEach(function (x, k) {
-    var li = byEl[x.it.i]; paint(li, x.st, x.it.s);
-    li.classList.toggle("nx", k === 0);
-    up.appendChild(li);
-  });
-  r.past.forEach(function (x) {
-    var li = byEl[x.it.i]; paint(li, "ended", x.it.s);
-    li.classList.remove("nx");
-    pa.appendChild(li);
-  });
+  function paint(li, st) { li.setAttribute("data-st", st); }
+  r.cur.forEach(function (x) { var li = byEl[x.it.i]; paint(li, x.st); up.appendChild(li); });
+  r.past.forEach(function (x) { var li = byEl[x.it.i]; paint(li, "ended"); pa.appendChild(li); });
 
   function $(id) { return document.getElementById(id); }
   function show(id, on) { var el = $(id); if (el) el.hidden = !on; }
   show("sec-up", r.cur.length > 0);
   show("sec-pa", r.past.length > 0);
   show("noup", r.cur.length === 0);
-  var n1 = $("n-up"), n2 = $("n-pa");
+  var n1 = $("n-up"), n2 = $("n-pa"), n3 = $("st-up");
   if (n1) n1.textContent = r.cur.length;
   if (n2) n2.textContent = r.past.length;
+  if (n3) n3.textContent = r.cur.length;
 
-  var pill = $("pill"), lead = $("lead");
-  if (r.cur.length) {
-    var f = byEl[r.cur[0].it.i], st0 = r.cur[0].st;
-    if (pill) { pill.className = "pill st-" + st0; pill.textContent = label(st0, r.cur[0].it.s, today, L); }
-    if (lead) lead.textContent = d.lLead.replace("{t}", f.dataset.t).replace("{d}", f.dataset.fd);
-  } else {
-    if (pill) { pill.className = "pill st-none"; pill.textContent = d.lNone; }
-    if (lead) lead.textContent = d.lNone2;
+  /* Daftar manggung ringkas: tampil CAP kartu pertama, sisanya di balik tombol "Lihat Semua".
+     Tanpa JavaScript semua kartu tetap terlihat (HTML dari build). */
+  var CAP = 3;
+  function cap(list, btn) {
+    var kids = [].slice.call(list.children), n = kids.length;
+    kids.forEach(function (li, i) { if (i >= CAP) li.setAttribute("data-x", ""); else li.removeAttribute("data-x"); });
+    if (!btn) return;
+    if (n <= CAP) { list.classList.remove("cap", "open"); btn.hidden = true; return; }
+    var open = list.classList.contains("open");
+    list.classList.add("cap");
+    btn.hidden = false;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? d.lLess : d.lAll.replace("{n}", n);
+    if (!btn._on) {
+      btn._on = true;
+      btn.addEventListener("click", function () {
+        var o = list.classList.toggle("open");
+        btn.setAttribute("aria-expanded", o ? "true" : "false");
+        btn.textContent = o ? d.lLess : d.lAll.replace("{n}", list.children.length);
+      });
+    }
   }
-})();</script><script src="../js/artis-edit.js?v=202611290346" defer></script></body></html>
+  cap(up, $("up-all")); cap(pa, $("pa-all"));
+
+  var pill = $("pill");
+  if (r.cur.length) {
+    if (pill) { pill.className = "pill st-" + r.cur[0].st; pill.textContent = label(r.cur[0].st, r.cur[0].it.s, today, L); }
+  } else if (pill) { pill.className = "pill st-none"; pill.textContent = d.lNone; }
+})();</script><script src="../js/artis-edit.js?v=202611290431" defer></script></body></html>
