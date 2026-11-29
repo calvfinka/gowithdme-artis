@@ -130,7 +130,7 @@
       hint_alias: "Satu baris satu nama: nama lain | keterangan (opsional).", hint_songs: "Satu baris satu judul, maksimal 5.", hint_replace: "Yang kamu kirim menggantikan seluruh daftar saat ini.",
       photo_h: "Tambah foto", file: "Berkas foto (JPG/PNG/WebP, maks 5 MB)", caption: "Keterangan (opsional)", credit_src: "Sumber / kredit fotografer", own: "Saya pemilik foto ini atau punya izin mengunggahnya.",
       report_h: "Laporkan", kind: "Jenis laporan", k_data_salah: "Data salah", k_foto_salah: "Foto salah", k_spam: "Spam", desc: "Penjelasan", report_hint: "Untuk mengubah alamat, status, atau tanda verifikasi artis, kirim laporan di sini.",
-      line_err: "Format baris {n} tidak sesuai.", skip_note: "[Otomatis] {n} baris dilewati karena tidak dikenal: {x}", skip_ok: "{n} baris dilewati karena tidak dikenal. Baris yang benar sudah masuk antrean.", drop_warn: "Usulan ini MENGHAPUS dari daftar:\n{x}\n\nKalau kamu hanya ingin menambah, batalkan, lalu biarkan baris lama tetap ada dan tambahkan baris baru di bawahnya. Lanjut kirim?", pick_file: "Pilih berkas foto dulu.", file_bad: "Berkas harus JPG, PNG, atau WebP, maksimal 5 MB.", need_own: "Centang pernyataan kepemilikan dulu.",
+      line_err: "Format baris {n} tidak sesuai.", skip_note: "[Otomatis] {n} baris dilewati karena tidak dikenal: {x}", skip_ok: "{n} baris dilewati karena tidak dikenal. Baris yang benar sudah masuk antrean.", pv_h: "Pratinjau: yang akan terbaca", pv_ok: "{n} link terbaca", pv_none: "Belum ada link yang terbaca. Pastikan ada alamat yang diawali https://", pv_skip: "Dilewati (baris {n}): {x}", drop_warn: "Usulan ini MENGHAPUS dari daftar:\n{x}\n\nKalau kamu hanya ingin menambah, batalkan, lalu biarkan baris lama tetap ada dan tambahkan baris baru di bawahnya. Lanjut kirim?", pick_file: "Pilih berkas foto dulu.", file_bad: "Berkas harus JPG, PNG, atau WebP, maksimal 5 MB.", need_own: "Centang pernyataan kepemilikan dulu.",
       e_umum: "Terjadi kesalahan. Coba lagi.", e_jaringan: "Koneksi bermasalah. Coba lagi.", e_izin: "Ditolak. Masuk dulu, lalu coba lagi.", e_login_salah: "Email atau kata sandi salah.", e_email_belum: "Email belum dikonfirmasi.", e_sudah_daftar: "Email sudah terdaftar. Silakan masuk.",
       e_duplikat: "Kamu sudah punya usulan menunggu untuk bagian ini.", e_tidak_ada_perubahan: "Isinya sama dengan yang sekarang.", e_terlalu_banyak_pengajuan: "Terlalu banyak usulan dalam satu jam. Coba lagi nanti.", e_terlalu_banyak_antrean: "Terlalu banyak foto menunggu. Tunggu admin memeriksanya.",
       e_terlalu_banyak_laporan: "Terlalu banyak laporan dalam satu jam. Coba lagi nanti.", e_link_tidak_valid: "Ada link yang tidak valid. Pakai https dan alamat resmi platformnya.", e_item_tidak_valid: "Ada baris yang kosong atau tidak lengkap.", e_json_invalid: "Format isian tidak valid.",
@@ -149,7 +149,7 @@
       hint_alias: "One name per line: other name | note (optional).", hint_songs: "One title per line, up to 5.", hint_replace: "What you send replaces the whole current list.",
       photo_h: "Add a photo", file: "Photo file (JPG/PNG/WebP, max 5 MB)", caption: "Caption (optional)", credit_src: "Source / photographer credit", own: "I own this photo or have permission to upload it.",
       report_h: "Report", kind: "Report type", k_data_salah: "Wrong data", k_foto_salah: "Wrong photo", k_spam: "Spam", desc: "Details", report_hint: "To change an artist's address, status or verification mark, send a report here.",
-      line_err: "Line {n} has the wrong format.", skip_note: "[Auto] {n} line(s) skipped as unrecognised: {x}", skip_ok: "{n} line(s) were skipped as unrecognised. The valid lines are in the queue.", drop_warn: "This proposal REMOVES from the list:\n{x}\n\nIf you only want to add, cancel, keep the old lines and add new lines below them. Send anyway?", pick_file: "Choose a photo file first.", file_bad: "File must be JPG, PNG or WebP, max 5 MB.", need_own: "Please tick the ownership statement.",
+      line_err: "Line {n} has the wrong format.", skip_note: "[Auto] {n} line(s) skipped as unrecognised: {x}", skip_ok: "{n} line(s) were skipped as unrecognised. The valid lines are in the queue.", pv_h: "Preview: what will be read", pv_ok: "{n} link(s) recognised", pv_none: "No link recognised yet. Make sure there is an address starting with https://", pv_skip: "Skipped (line {n}): {x}", drop_warn: "This proposal REMOVES from the list:\n{x}\n\nIf you only want to add, cancel, keep the old lines and add new lines below them. Send anyway?", pick_file: "Choose a photo file first.", file_bad: "File must be JPG, PNG or WebP, max 5 MB.", need_own: "Please tick the ownership statement.",
       e_umum: "Something went wrong. Try again.", e_jaringan: "Connection problem. Try again.", e_izin: "Not allowed. Log in first, then try again.", e_login_salah: "Wrong email or password.", e_email_belum: "Email not confirmed yet.", e_sudah_daftar: "Email already registered. Please log in.",
       e_duplikat: "You already have a pending suggestion for this part.", e_tidak_ada_perubahan: "That is the same as the current value.", e_terlalu_banyak_pengajuan: "Too many suggestions in one hour. Try again later.", e_terlalu_banyak_antrean: "Too many photos waiting. Wait for admin review.",
       e_terlalu_banyak_laporan: "Too many reports in one hour. Try again later.", e_link_tidak_valid: "A link is invalid. Use https and the platform's official address.", e_item_tidak_valid: "A line is empty or incomplete.", e_json_invalid: "Invalid input format.",
@@ -265,7 +265,7 @@
       DLG.addEventListener("click", onClick); DLG.addEventListener("submit", onSubmit); DLG.addEventListener("change", onChange); DLG.addEventListener("input", onInput); }
     return DLG;
   }
-  function show(html) { var d = dlg(); d.innerHTML = html; if (!d.open) d.showModal(); }
+  function show(html) { var d = dlg(); d.innerHTML = html; if (!d.open) d.showModal(); pvRender(); }
   function close() { if (DLG && DLG.open) DLG.close(); }
   function say(t, bad) { var m = DLG && DLG.querySelector(".gd-msg"); if (m) { m.textContent = t || ""; m.className = "gd-msg" + (bad ? " bad" : ""); } }
   function busy(on, label) { BUSY = on; var b = DLG && DLG.querySelector('button[type="submit"]'); if (b) { b.disabled = on; if (label) b.textContent = on ? T.sending : label; } }
@@ -291,7 +291,7 @@
     field = field || "bio_singkat"; var isL = LISTS.indexOf(field) > -1, my = MINE[field], v = cur(field), inp;
     if (my) { v = my.nilai_baru || ""; if (isL) { try { v = toText(field, JSON.parse(v)); } catch (er) {} } }
     if (field === "bio_singkat") inp = '<textarea name="val" rows="5" maxlength="500">' + e(v) + "</textarea>";
-    else if (isL) inp = '<textarea name="val" rows="7" spellcheck="false">' + e(v) + '</textarea><p class="meta">' + e(T["hint_" + field]) + " " + e(T.hint_replace) + "</p>";
+    else if (isL) inp = '<textarea name="val" rows="7" spellcheck="false">' + e(v) + '</textarea><p class="meta">' + e(T["hint_" + field]) + " " + e(T.hint_replace) + "</p>" + (field === "links" ? '<div class="gd-pv" id="gdPv" aria-live="polite"></div>' : "");
     else if (field.indexOf("tahun") === 0) inp = '<input name="val" type="number" min="1900" max="2100" value="' + e(v) + '">';
     else inp = '<input name="val" maxlength="' + MAXLEN[field] + '" value="' + e(v) + '">';
     return head(T.edit_h) + '<form data-f="edit" novalidate>' + (my ? '<p class="gd-note">' + e(T.mine) + "</p>" : "") + '<label class="f">' + e(T.field) + '<select name="field">' + FIELDS.map(function (k) { return '<option value="' + k + '"' + (k === field ? " selected" : "") + ">" + e(T["l_" + k]) + "</option>"; }).join("") + "</select></label>" +
@@ -352,7 +352,21 @@
     show(editView(t.value));
     var el = DLG.querySelector("form").elements; if (keep && !MINE[t.value]) { el.alasan.value = al; el.bukti.value = bk; } el.field.focus();
   }
-  function onInput() {}
+  /* Pratinjau link: memakai parseList yang sama dengan saat kirim, jadi yang terlihat di sini = yang akan terbaca. */
+  function pvRender() {
+    var box = DLG && DLG.querySelector("#gdPv"), f = box && box.closest("form"), txt, r, h;
+    if (!box || !f || f.elements.field.value !== "links") return;
+    txt = f.elements.val.value; if (!trim(txt)) { box.innerHTML = ""; return; }
+    r = parseList("links", txt);
+    if (!r.ok) { box.innerHTML = '<p class="pv-n">' + e(T.pv_none) + "</p>"; return; }
+    h = '<p class="pv-h">' + e(T.pv_ok.replace("{n}", r.arr.length)) + "</p><ul>" + r.arr.map(function (x) {
+      var host = ((/^https:\/\/([^\/?#]+)/i.exec(x.url) || [])[1] || "").replace(/^www\./i, "");
+      return "<li><b>" + e(PL[x.platform] || x.platform) + (x.is_primary ? " ★" : "") + "</b> " + e(host) + "</li>";
+    }).join("") + "</ul>";
+    if (r.skipped && r.skipped.length) h += '<p class="pv-w">' + r.skipped.slice(0, 5).map(function (z) { return e(T.pv_skip.replace("{n}", z.line).replace("{x}", z.text)); }).join("<br>") + "</p>";
+    box.innerHTML = h;
+  }
+  function onInput(ev) { if (ev && ev.target && ev.target.name === "val") pvRender(); }
   function onSubmit(ev) {
     ev.preventDefault(); if (BUSY) return; var f = ev.target, k = f.dataset.f, el = f.elements;
     if (k === "login" || k === "register") {

@@ -58,3 +58,22 @@ test("pengunjung: 1 baris tidak dikenal dilewati, sisanya tetap masuk dan pering
   assert.equal(r2.ok, true); assert.equal(r2.arr.length, 2); assert.deepEqual(r2.skipped, [{ line: 2, text: "https://bit.ly/x" }]);
   assert.match(src, /\[Otomatis\] \{n\} baris dilewati karena tidak dikenal/);
 });
+
+test("pratinjau link di dialog: dua bahasa, wadah #gdPv, dan render memakai parseList yang sama", async () => {
+  for (const k of ["pv_h", "pv_ok", "pv_none", "pv_skip"]) assert.equal((src.match(new RegExp("\\b" + k + ": ", "g")) || []).length, 2, k); /* id + en */
+  assert.match(src, /id="gdPv" aria-live="polite"/);
+  assert.match(src, /onInput\(ev\) \{ if \(ev && ev\.target && ev\.target\.name === "val"\) pvRender\(\)/);
+  assert.match(src, /d\.showModal\(\); pvRender\(\);/);
+  /* jalankan pvRender sungguhan dengan DOM tiruan */
+  const a = src.indexOf("function pvRender()"), b = src.indexOf("function onInput(ev)");
+  const body = src.slice(a, b);
+  const { parseList } = globalThis.GWM_Edit;
+  const mk = (txt, field = "links") => { const box = { innerHTML: "x", closest: () => ({ elements: { field: { value: field }, val: { value: txt } } }) }; return box; };
+  const run = (box) => new Function("DLG", "e", "trim", "parseList", "T", "PL", body + "; return pvRender;")({ querySelector: () => box }, s => String(s).replace(/</g, "&lt;"), s => String(s).trim(), parseList,
+    { pv_ok: "{n} ok", pv_none: "kosong", pv_skip: "lewat {n}: {x}" }, { instagram: "Instagram", applemusic: "Apple Music", website: "Website" })();
+  let box = mk("=== LINK ===\nhttps://instagram.com/perunggu_ utama\nhttps://music.apple.com/id/artist/perunggu/1\nhttps://bit.ly/x"); run(box);
+  assert.match(box.innerHTML, /2 ok/); assert.match(box.innerHTML, /Instagram ★/); assert.match(box.innerHTML, /Apple Music/); assert.match(box.innerHTML, /lewat 4: https:\/\/bit\.ly\/x/);
+  box = mk("link di bio saja"); run(box); assert.match(box.innerHTML, /kosong/);
+  box = mk("   "); run(box); assert.equal(box.innerHTML, "");
+  box = mk("https://instagram.com/a", "genre"); run(box); assert.equal(box.innerHTML, "x"); /* bukan bagian links: tidak disentuh */
+});
