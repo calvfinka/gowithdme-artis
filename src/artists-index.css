@@ -82,14 +82,8 @@ h1,h2,h3,p,ul{margin:0}
 @media (min-width:1000px){.ax-n{font-size:17px}}
 .ax-n a:hover{text-decoration:underline;text-underline-offset:3px}
 .ax-k{align-self:flex-start;margin-top:6px;padding:2px 8px;border-radius:999px;background:var(--sel);color:var(--brand);font-size:11.5px;font-weight:700}
-.ax-nx{margin-top:8px;display:grid;gap:1px;font-size:12px;color:var(--mute);line-height:1.3}
-.ax-nt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:var(--ink);font-weight:600}
-.ax-no{color:var(--faint);font-weight:600}
+.ax-no{margin-top:8px;color:var(--faint);font-size:12px;font-weight:600}
 .ax-ev{flex:1;list-style:none;padding:0;margin:12px 0 14px;display:grid;gap:10px;align-content:start}
-.ax-ev li{padding-left:10px;border-left:2px solid var(--brand)}
-.ax-ev li a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:13px;font-weight:600;line-height:1.3}
-.ax-ev li a:hover{text-decoration:underline;text-underline-offset:2px}
-.ax-ev span{display:block;margin-top:2px;color:var(--mute);font-size:12px}
 .ax-b{display:flex;align-items:center;justify-content:center;min-height:40px;border:1px solid var(--brand);border-radius:var(--r-ctl);
   color:var(--brand);font-size:13px;font-weight:700;transition:background-color .15s,color .15s}
 @media (hover:hover){.ax-b:hover{background:var(--brand);color:var(--brand-ink)}}
@@ -115,8 +109,6 @@ h1,h2,h3,p,ul{margin:0}
   .ax-tr>li:not(:first-child) .ax-n{font-size:clamp(19px,5.6vw,24px)}
 }
 @media (min-width:640px){.ax-av{width:60px;height:60px;border-radius:18px;font-size:22px}}
-.ax-t .ax-ev li{border-left-color:var(--tline)}
-.ax-t .ax-ev span,.ax-t .ax-no{color:var(--tmute)}
 .ax-t .ax-b{border-color:var(--tbtn);background:var(--tbtn);color:var(--tbtni)}
 @media (hover:hover){.ax-t .ax-b:hover{filter:brightness(.93);background:var(--tbtn);color:var(--tbtni)}}
 .ax-t :focus-visible{outline-color:var(--tink)}
@@ -133,3 +125,18 @@ h1,h2,h3,p,ul{margin:0}
 .ax-foot p{color:var(--mute);font-size:13px;font-weight:600}
 .ax-foot button{min-height:44px;padding:0 22px;border:1px solid var(--brand);border-radius:var(--r-ctl);background:transparent;color:var(--brand);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 @media (hover:hover){.ax-foot button:hover{background:var(--brand);color:var(--brand-ink)}}
+
+/* ---- baris event = komponen event-row.css (tanggal | nama | kota), sama dengan halaman artis ---- */
+.ax-nx.ev{margin-top:8px;background:transparent;border:0;border-radius:0}
+.ax-nx .evc{padding:0;min-height:0}
+.ax-t .ax-ev{margin:12px 0 14px}
+.ax-t .ev{background:transparent;border-color:var(--tline)}
+.ax-t .ev .dt{background:var(--tchip);color:var(--tink)}
+.ax-t .ev .ct,.ax-t .ax-no{color:var(--tmute)}
+@media (hover:hover){.ax-t .ev:hover{border-color:var(--tink)}}
+/* HP: kartu Trending #2/#3 selebar setengah layar -> hanya event terdekat, tanpa kotak bersarang (kartu tetap pendek). Semua event tetap ada di HTML; tombol menuju halaman artis. */
+@media (max-width:639px){
+  .ax-tr>li:not(:first-child) .ax-ev li:nth-child(n+2){display:none}
+  .ax-tr>li:not(:first-child) .ev{border:0;background:none}
+  .ax-tr>li:not(:first-child) .evc{padding:0}
+}

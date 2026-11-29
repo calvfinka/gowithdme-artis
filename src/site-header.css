@@ -9,3 +9,13 @@
 .gb .mk-bg{fill:var(--brand)}.gb .mk-g{fill:none;stroke:var(--brand-ink,#fff);stroke-width:4;stroke-linecap:round}.gb .mk-b{fill:none;stroke:#E4501A;stroke-width:4;stroke-linecap:round}
 .gb .logo .w b{color:var(--gbo);font-weight:inherit}
 @media (max-width:420px){.gb .logo .w{display:none}}
+/* kontrol kanan: bahasa + tema, ukuran & gaya sama dengan situs utama (.lang, .ico-btn) */
+.gb .right{display:flex;align-items:center;gap:8px}
+.gb .lang{display:inline-flex;align-items:center;min-height:32px;color:var(--mute);font-weight:700;font-size:12px;padding:6px 8px;border-radius:7px}
+.gb .lang:hover{background:var(--hover);color:var(--ink)}
+.gb .ico-btn{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;cursor:pointer;color:var(--mute);padding:0;font:inherit}
+.gb .ico-btn:hover{background:var(--hover);color:var(--ink)}
+.gb .ico-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.gb .ico-btn .t-sun{display:none}
+:root[data-theme="dark"] .gb .ico-btn .t-sun{display:block}
+:root[data-theme="dark"] .gb .ico-btn .t-moon{display:none}

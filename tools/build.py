@@ -179,8 +179,10 @@ def artist_page(l,a):
     def cards(xs): return "".join(card(x,i) for i,x in enumerate(xs))
     # kedua daftar selalu ada di HTML (JS memindahkan kartu di antaranya); yang kosong disembunyikan
     all_btn=lambda i,n: f'<button type="button" class="bt evall" id="{i}" aria-expanded="false" hidden>{esc(t["a_all_ev"].format(n=n))}</button>'
+    cta=(f'<a class="cta" href="{MAIN}/{l}/event?e={esc(nxe["slug"])}&amp;teman=1"><span>{esc(t["a_cta_teman"].format(a=nm))}</span>'
+         '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>') if (cur and nxe) else ""
     up_h=(f'<section class="sec" id="sec-up"{"" if cur else " hidden"}><h2>{t["a_up"]} <em id="n-up">{len(cur)}</em><span class="pill st-{_ast(nxe) if nxe else "none"}" id="pill">{esc(_alabel(l,_ast(nxe),nxe) if nxe else t["a_nosched"])}</span></h2>'
-          f'<ul class="evl" id="up">{cards(cur)}</ul>{all_btn("up-all",len(cur))}</section>')
+          f'<ul class="evl" id="up">{cards(cur)}</ul>{all_btn("up-all",len(cur))}{cta}</section>')
     noup=f'<p class="noup" id="noup"{" hidden" if cur else ""}>{esc(t["a_qnone"].format(a=nm))}</p>'
     pa_h=(f'<section class="sec" id="sec-pa"{"" if pa else " hidden"}><details class="more"{" open" if not cur else ""}><summary>{t["a_past"]} <em id="n-pa">{len(pa)}</em></summary>'
           f'<ul class="evl" id="pa">{cards(pa)}</ul>{all_btn("pa-all",len(pa))}</details></section>')
@@ -225,8 +227,8 @@ def artist_page(l,a):
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
 <link rel="stylesheet" href="../css/artis-edit.css?v={VER}">
-<style>{ART_CSS}{HDR_CSS}</style>{ldj(ld)}{ldj(bc)}{ldj(fld)}</head><body>
-{site_bar(l,f'<a class="lang" href="../{o}/{esc(a["slug"])}" hreflang="{o}" lang="{o}">{t["a_lang"]}</a>')}
+<style>{ART_CSS}{EV_CSS}{HDR_CSS}</style>{ldj(ld)}{ldj(bc)}{ldj(fld)}</head><body>
+{site_bar(l,f'../{o}/{esc(a["slug"])}')}
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
 <main id="m" data-slug="{esc(a['slug'])}" {data}>
 {hero}{up_h}{noup}{pa_h}{prof_h}{stats}{withh}{faq}
@@ -234,13 +236,18 @@ def artist_page(l,a):
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
 # ---- indeks artis (/<bahasa>/): grid kartu + cari, filter huruf, urutan. CSS/JS ada di src/artists-index.css dan .js, di-inline ke halaman ini saja (CSS global tidak tersentuh) ----
-TX["id"].update({"a_count1":"{n} event","a_more":"Tampilkan {n} lagi","a_showing":"Menampilkan {a} dari {b}","a_has_up":"Ada jadwal","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Artis Trending","a_trend_d":"Nama yang paling sering muncul di line-up.","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
-TX["en"].update({"a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Trending Artists","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
+TX["id"].update({"a_theme":"Ganti tema terang/gelap","a_cta_teman":"Cari teman nonton {a}","a_count1":"{n} event","a_more":"Tampilkan {n} lagi","a_showing":"Menampilkan {a} dari {b}","a_has_up":"Ada jadwal","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Artis Trending","a_trend_d":"Nama yang paling sering muncul di line-up.","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
+TX["en"].update({"a_theme":"Switch light/dark theme","a_cta_teman":"Find a buddy for {a}","a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Trending Artists","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
 def _read_src(n): return open(f"{ROOT}/src/{n}",encoding="utf-8").read().strip()
 LOGO_MARK='<svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mk-bg" width="32" height="32" rx="7.5"/><path class="mk-g" d="M23.35 11.75A8.5 8.5 0 1 0 24.5 16"/><path class="mk-b" d="M16.5 16H24.5"/></svg>'
 LOGO_WORD='<span class="w">GoWith<b>DME</b></span>'
-def site_bar(l,right=""): return f'<header class="gb"><div class="gb-in"><a class="logo" href="{MAIN}/{l}/" aria-label="GoWithDME">{LOGO_MARK}{LOGO_WORD}</a><span class="sp"></span>{right}</div></header>'
+THEME_BTN='<button type="button" class="ico-btn" id="theme" aria-label="{lb}" title="{lb}"><svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>'
+def site_bar(l,lang_href=""):
+    t=TX[l]; o="en" if l=="id" else "id"
+    lg=f'<a class="lang" href="{lang_href}" hreflang="{o}" lang="{o}" aria-label="{esc(t["a_lang"])}">{o.upper()}</a>' if lang_href else ""
+    return f'<header class="gb"><div class="gb-in"><a class="logo" href="{MAIN}/{l}/" aria-label="GoWithDME">{LOGO_MARK}{LOGO_WORD}</a><span class="sp"></span><div class="right">{lg}{THEME_BTN.format(lb=esc(t["a_theme"]))}</div></div></header>'
 
+_PIN='<span class="ct"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>{c}</span>'
 def _aletter(n):
     m=re.search(r"[A-Z0-9]",_ud.normalize("NFKD",n).encode("ascii","ignore").decode().upper())
     return m.group() if m and m.group().isalpha() else "#"
@@ -250,10 +257,12 @@ def _axcard(l,a,rank=0,dup=False):
     t=TX[l]; n=len(a["events"]); nm=esc(a["name"]); sl=esc(a["slug"])
     up=sorted([x for x in a["events"] if (x.get("end_date") or x["event_date"])[:10]>=_NOW],key=lambda x:x["event_date"])[:2]
     def row(x):
-        tt=x.get("title_en") if l=="en" and x.get("title_en") else x["title"]
-        c=(esc(x["city"])+", ") if x.get("city") else ""
-        return f'<li><a href="{MAIN}/{l}/e/{esc(x["slug"])}">{esc(tt)}</a><span>{c}<time datetime="{esc(x["event_date"][:10])}">{esc(fdate(l,x["event_date"]))}</time></span></li>'
-    evs=f'<ul class="ax-ev">{"".join(map(row,up))}</ul>' if up else f'<p class="ax-ev ax-no">{t["a_noup"]}</p>'
+        tt=_atitle(l,x); sd=x["event_date"][:10]; ed=_aend(x); d1=int(sd[8:10]); mo=MON[l][int(sd[5:7])-1]
+        big=f"{d1}–{int(ed[8:10])}" if (ed!=sd and ed[:7]==sd[:7]) else str(d1)
+        pin=_PIN.format(c=esc(x["city"].strip())) if (x.get("city") or "").strip() else ""
+        return (f'<li class="ev" data-st="{_ast(x)}"><a class="evc" href="{MAIN}/{l}/e/{esc(x["slug"])}"><time class="dt" datetime="{sd}" title="{esc(_arange(l,x))}"><b>{big}</b><i>{mo} {sd[:4]}</i></time>'
+                f'<span class="bo"><strong class="ttl">{esc(tt)}</strong>{pin}</span></a></li>')
+    evs=f'<ul class="ax-ev evl">{"".join(map(row,up))}</ul>' if up else f'<p class="ax-ev ax-no">{t["a_noup"]}</p>'
     btn=f'<a class="ax-b" href="{sl}" aria-label="{esc(t["a_view_l"].format(a=a["name"]))}">{t["a_view"]}</a>'
     name=f'<h3 class="ax-n"><a href="{sl}">{nm}</a></h3>'
     if rank:
@@ -264,8 +273,11 @@ def _axcard(l,a,rank=0,dup=False):
     k=f'<p class="ax-k">{(t["a_count1"] if n==1 else t["a_count"]).format(n=n)}</p>'
     # kartu daftar dipadatkan: hanya event terdekat (teks biasa); seluruh kartu menaut ke halaman artis lewat tautan nama
     if up:
-        x=up[0]; c=(esc(x["city"])+", ") if x.get("city") else ""
-        nx=f'<p class="ax-nx"><span class="ax-nt">{esc(_atitle(l,x))}</span><span>{c}<time datetime="{esc(x["event_date"][:10])}">{esc(fdate(l,x["event_date"]))}</time></span></p>'
+        x=up[0]; sd=x["event_date"][:10]; ed=_aend(x); d1=int(sd[8:10]); mo=MON[l][int(sd[5:7])-1]
+        big=f"{d1}–{int(ed[8:10])}" if (ed!=sd and ed[:7]==sd[:7]) else str(d1)
+        pin=_PIN.format(c=esc(x["city"].strip())) if (x.get("city") or "").strip() else ""
+        nx=(f'<div class="ev ax-nx" data-st="{_ast(x)}"><div class="evc"><time class="dt" datetime="{sd}"><b>{big}</b><i>{mo} {sd[:4]}</i></time>'
+            f'<span class="bo"><strong class="ttl">{esc(_atitle(l,x))}</strong>{pin}</span></div></div>')
     else: nx=f'<p class="ax-nx ax-no">{t["a_noup"]}</p>'
     return f'<li class="ax-c" data-l="{_aletter(a["name"])}"{" data-u" if up else ""}{" data-t" if dup else ""}>{name}{k}{nx}</li>'
 def _sbcfg():
@@ -289,8 +301,8 @@ def artist_index(l):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
-<style>{_read_src("artists-index.css")}{HDR_CSS}</style><noscript><style>.ax-tools{{display:none}}</style></noscript></head>
-<body>{site_bar(l)}<div class="ax ax-def" id="ax" data-sb="{esc(sbu)}" data-k="{esc(sbk)}" data-f1="{esc(t["a_found1"])}" data-fn="{esc(t["a_foundn"])}" data-more="{esc(t["a_more"])}" data-showing="{esc(t["a_showing"])}">
+<style>{_read_src("artists-index.css")}{EV_CSS}{HDR_CSS}</style><noscript><style>.ax-tools{{display:none}}</style></noscript></head>
+<body>{site_bar(l,f'../{o}/')}<div class="ax ax-def" id="ax" data-sb="{esc(sbu)}" data-k="{esc(sbk)}" data-f1="{esc(t["a_found1"])}" data-fn="{esc(t["a_foundn"])}" data-more="{esc(t["a_more"])}" data-showing="{esc(t["a_showing"])}">
 <h1>{t["a_index_t"]}</h1><p class="ax-intro">{t["a_intro"].format(n=len(items))}</p>
 <div class="ax-tools"><div class="ax-row">
 <label class="ax-search"><span class="ax-sr">{t["a_search_l"]}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="ax-q" type="search" placeholder="{esc(t["a_search"])}" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
@@ -304,7 +316,7 @@ def artist_index(l):
 </div><script>{_read_src("artists-index.js")}</script></body></html>
 """
 assert "index" not in _used,"ada artis bernama 'Index': slugnya bentrok dengan index.html. Ganti nama di data event atau beri pengecualian di kedua repo."
-HDR_CSS=_read_src("site-header.css"); ART_CSS=_read_src("artist-page.css"); ART_JS=_read_src("artist-page.js")
+HDR_CSS=_read_src("site-header.css"); EV_CSS=_read_src("event-row.css"); ART_CSS=_read_src("artist-page.css"); ART_JS=_read_src("artist-page.js")
 
 # ---- tulis halaman ----
 def _w(p,s):

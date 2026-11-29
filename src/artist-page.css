@@ -22,8 +22,6 @@ ul{list-style:none}
 .crumb a{color:var(--brand)}
 .crumb a:hover{text-decoration:underline}
 .crumb span[aria-current]{color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46vw}
-.lang{flex:none;font-size:12px;font-weight:700;color:var(--mute);border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 10px}
-.lang:hover{color:var(--ink);background:var(--hover)}
 
 main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 
@@ -69,19 +67,6 @@ main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 .noup{background:var(--card);border:1px dashed var(--line);border-radius:var(--r-card);padding:16px;color:var(--mute)}
 
 /* ---- [3] kartu event minimalis: Tanggal - Nama Event - Kota ---- */
-.evl{display:grid;gap:8px}
-.ev{background:var(--bg);border:1px solid var(--bd);border-radius:12px}
-.ev:hover{border-color:var(--brand)}
-.evc{display:grid;grid-template-columns:60px 1fr;gap:12px;align-items:center;padding:8px 12px 8px 8px;min-height:64px}
-.ev .dt{display:flex;flex-direction:column;align-items:center;justify-content:center;width:60px;height:48px;border-radius:9px;background:var(--sel);color:var(--brand);line-height:1.1;font-weight:800;white-space:nowrap}
-.ev .dt b{font-size:17px}
-.ev .dt i{font-style:normal;font-size:10px;font-weight:700}
-.ev[data-st="live"] .dt{background:var(--accent);color:var(--accent-ink)}
-.ev[data-st="ended"]{opacity:.8}
-.ev .bo{min-width:0;display:flex;flex-direction:column;gap:2px}
-.ev .ttl{font-size:14.5px;font-weight:700;line-height:1.3;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
-.ev .ct{display:flex;align-items:center;gap:4px;font-size:12.5px;color:var(--mute);min-width:0}
-.ev .ct svg{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 /* tombol Lihat Semua: kartu ke-4 dan seterusnya disembunyikan oleh JS (class cap) sampai dibuka */
 .cap>li[data-x]{display:none}
 .cap.open>li[data-x]{display:block}
@@ -89,7 +74,6 @@ main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 .bt:hover{background:var(--hover)}
 .bt.pri{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
 .bt.pri:hover{filter:brightness(1.08);background:var(--brand)}
-.evall{display:block;width:100%;margin-top:8px;padding:10px 14px;text-align:center;color:var(--brand)}
 
 details.more>summary{cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:var(--brand);padding:6px 0}
 details.more>summary::-webkit-details-marker{display:none}
@@ -121,6 +105,10 @@ details.more .evl{margin-top:8px}
   .av{width:84px;height:84px;font-size:30px}
   .av.has{width:104px;height:104px}
   .lg{width:36px;height:36px}
-  .evc{padding:10px 14px 10px 10px}
 }
-@media(prefers-reduced-motion:no-preference){.bt,.with a,.lang,.ev{transition:background .15s,border-color .15s,color .15s}}
+@media(prefers-reduced-motion:no-preference){.bt,.with a{transition:background .15s,border-color .15s,color .15s}}
+.evall{display:block;width:100%;margin-top:8px;padding:10px 14px;text-align:center;color:var(--brand)}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:12px 14px;border:1px solid var(--bd);border-radius:var(--r-card);background:var(--sel);color:var(--brand);font-weight:700;font-size:13.5px}
+.cta span{min-width:0;overflow-wrap:anywhere}
+.cta svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(hover:hover){.cta:hover{border-color:var(--brand)}}

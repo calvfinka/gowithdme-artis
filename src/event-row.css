@@ -1,0 +1,22 @@
+/* GoWithDME: komponen baris event (tanggal | nama | kota). Dipakai halaman artis DAN indeks/Trending, di-inline oleh tools/build.py.
+   Lebar wadah >=220px: tanggal di kiri, nama + kota di kanan. Wadah sempit (kartu setengah layar di HP): tanggal jadi chip kecil di atas nama. */
+.evl{display:grid;gap:8px}
+.ev{background:var(--bg);border:1px solid var(--bd);border-radius:12px}
+.ev:hover{border-color:var(--brand)}
+.evc{display:grid;grid-template-columns:60px 1fr;gap:12px;align-items:center;padding:8px 12px 8px 8px;min-height:64px}
+.ev .dt{display:flex;flex-direction:column;align-items:center;justify-content:center;width:60px;height:48px;border-radius:9px;background:var(--sel);color:var(--brand);line-height:1.1;font-weight:800;white-space:nowrap}
+.ev .dt b{font-size:17px}
+.ev .dt i{font-style:normal;font-size:10px;font-weight:700}
+.ev[data-st="live"] .dt{background:var(--accent);color:var(--accent-ink)}
+.ev[data-st="ended"]{opacity:.8}
+.ev .bo{min-width:0;display:flex;flex-direction:column;gap:2px}
+.ev .ttl{font-size:14.5px;font-weight:700;line-height:1.3;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.ev .ct{display:flex;align-items:center;gap:4px;font-size:12.5px;color:var(--mute);min-width:0}
+.ev .ct svg{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ev{container-type:inline-size;transition:border-color .15s}
+@media(min-width:640px){.evc{padding:10px 14px 10px 10px}}
+@container (max-width:219px){
+  .evc{grid-template-columns:minmax(0,1fr);gap:6px;padding:8px 10px;min-height:0;align-items:start}
+  .ev .dt{flex-direction:row;gap:4px;width:auto;height:auto;padding:2px 8px;justify-self:start;border-radius:999px}
+  .ev .dt b{font-size:12px}.ev .dt i{font-size:11px;font-weight:700}
+}
