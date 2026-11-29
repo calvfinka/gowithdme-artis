@@ -44,3 +44,12 @@ test("errKey: kode dari trigger, duplikat, login, dan jaringan", () => {
   assert.equal(errKey(new Error("Failed to fetch")), "jaringan");
   assert.equal(errKey({ message: "aneh" }), "umum");
 });
+
+test("validasi ganda: link kembar, dua link utama, alias kembar, tahun keluar < masuk ditolak dengan nomor baris", () => {
+  assert.deepEqual(parseList("links", "instagram https://instagram.com/a\ninstagram https://INSTAGRAM.com/A"), { ok: false, line: 2 });
+  assert.deepEqual(parseList("links", "instagram https://instagram.com/a utama\ninstagram https://instagram.com/b utama"), { ok: false, line: 2 });
+  assert.equal(parseList("links", "instagram https://instagram.com/a utama\nspotify https://open.spotify.com/artist/1 utama").ok, true);
+  assert.deepEqual(parseList("alias", "Slank\nslank"), { ok: false, line: 2 });
+  assert.deepEqual(parseList("members", "A | b | 2005 | 2001 | keluar"), { ok: false, line: 1 });
+  assert.equal(parseList("members", "A | b | 2001 | 2001 | keluar").ok, true);
+});

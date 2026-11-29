@@ -15,20 +15,25 @@
   function yr(s) { s = trim(s); return /^\d{4}$/.test(s) ? +s : null; }
   /* Teks baris -> daftar objek. Gagal -> {ok:false,line:n}. */
   function parseList(field, text) {
-    var ls = lines(text), out = [], i, p, m, st;
+    var ls = lines(text), out = [], i, p, m, st, seen = {};
     for (i = 0; i < ls.length; i++) {
       if (field === "links") {
         m = /^(\S+)\s+(https:\/\/\S+)(?:\s+(utama|primary))?$/i.exec(ls[i]);
         if (!m || PLAT.indexOf(m[1].toLowerCase()) < 0) return { ok: false, line: i + 1 };
+        var kk = m[1].toLowerCase() + " " + m[2].toLowerCase(), pk = "P " + m[1].toLowerCase();
+        if (seen[kk] || (m[3] && seen[pk])) return { ok: false, line: i + 1 };
+        seen[kk] = 1; if (m[3]) seen[pk] = 1;
         out.push({ platform: m[1].toLowerCase(), url: m[2], is_primary: !!m[3] });
       } else if (field === "members") {
         p = ls[i].split("|").map(trim); st = (p[4] || "aktif").toLowerCase();
         if (!p[0] || ["aktif", "keluar", "hiatus"].indexOf(st) < 0) return { ok: false, line: i + 1 };
         if ((p[2] && yr(p[2]) === null) || (p[3] && yr(p[3]) === null)) return { ok: false, line: i + 1 };
+        if (p[2] && p[3] && yr(p[3]) < yr(p[2])) return { ok: false, line: i + 1 };
         out.push({ nama: p[0], peran: p[1] || null, tahun_masuk: p[2] ? yr(p[2]) : null, tahun_keluar: p[3] ? yr(p[3]) : null, status: st });
       } else if (field === "alias") {
         p = ls[i].split("|").map(trim);
-        if (!p[0]) return { ok: false, line: i + 1 };
+        if (!p[0] || seen[p[0].toLowerCase()]) return { ok: false, line: i + 1 };
+        seen[p[0].toLowerCase()] = 1;
         out.push({ nama_lain: p[0], keterangan: p[1] || null });
       } else {
         p = ls[i].replace(/^\d+[.)]\s*/, "");

@@ -687,6 +687,4 @@ comment on table public.artist_reports is 'schema_artis v2';
 --        select count(*), count(slug), count(distinct slug) from public.artists;
 -- ============================================================================
 
-
-
 -- Lanjutan: jalankan juga supabase/patch_artis_riwayat.sql, lalu supabase/patch_artis_validasi.sql setelah berkas ini.
