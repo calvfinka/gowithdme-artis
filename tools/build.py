@@ -257,11 +257,19 @@ def _axcard(l,a,rank=0,dup=False):
     name=f'<h3 class="ax-n"><a href="{sl}">{nm}</a></h3>'
     if rank:
         k=f'<p class="ax-k"><b>{n}</b> {t["a_count"].format(n="").strip()}</p>'
-        return f'<li class="ax-t"><div class="ax-top"><span class="ax-rk">#{rank}</span>{k}</div>{name}{evs}{btn}</li>'
+        hue=sum(map(ord,a["slug"]))%360  # warna inisial sama dengan avatar di halaman artis
+        av=f'<span class="ax-av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(a["name"]))}</span>'
+        return f'<li class="ax-t" data-slug="{sl}"><div class="ax-top"><span class="ax-rk">#{rank}</span>{k}</div><div class="ax-id">{av}{name}</div>{evs}{btn}</li>'
     k=f'<p class="ax-k">{(t["a_count1"] if n==1 else t["a_count"]).format(n=n)}</p>'
     return f'<li class="ax-c" data-l="{_aletter(a["name"])}"{" data-t" if dup else ""}>{name}{k}{evs}{btn}</li>'
+def _sbcfg():
+    # URL + kunci anon Supabase dibaca dari js/artis-edit.js (satu-satunya sumber). Hanya kunci publik; gagal baca -> tanpa foto, indeks tetap jalan.
+    try:
+        m=re.search(r'var CFG = \{ url: "([^"]+)", key: "([^"]+)"',open(os.path.join(ROOT,"js","artis-edit.js"),encoding="utf-8").read())
+        return (m.group(1),m.group(2)) if m else ("","")
+    except OSError: return ("","")
 def artist_index(l):
-    o="en" if l=="id" else "id"; t=TX[l]; u=f"{BASE}/{l}/"
+    o="en" if l=="id" else "id"; t=TX[l]; u=f"{BASE}/{l}/"; sbu,sbk=_sbcfg()
     items=sorted(ARTISTS.values(),key=lambda a:(-len(a["events"]),a["name"].lower()))
     letters=sorted({_aletter(a["name"]) for a in items},key=lambda c:(c!="#",c))
     trend="".join(_axcard(l,a,i+1) for i,a in enumerate(items[:3]))
@@ -276,7 +284,7 @@ def artist_index(l):
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
 <style>{_read_src("artists-index.css")}{HDR_CSS}</style><noscript><style>.ax-tools{{display:none}}</style></noscript></head>
-<body>{site_bar(l)}<div class="ax ax-def" id="ax" data-f1="{esc(t["a_found1"])}" data-fn="{esc(t["a_foundn"])}">
+<body>{site_bar(l)}<div class="ax ax-def" id="ax" data-sb="{esc(sbu)}" data-k="{esc(sbk)}" data-f1="{esc(t["a_found1"])}" data-fn="{esc(t["a_foundn"])}">
 <h1>{t["a_index_t"]}</h1><p class="ax-intro">{t["a_intro"].format(n=len(items))}</p>
 <div class="ax-tools"><div class="ax-row">
 <label class="ax-search"><span class="ax-sr">{t["a_search_l"]}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="ax-q" type="search" placeholder="{esc(t["a_search"])}" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>

@@ -50,4 +50,30 @@
     press(root.querySelector(".ax-az"),"data-l",""); press(root.querySelector(".ax-sort"),"data-s","e");
     order(); apply(); q.focus();
   });
+  /* Foto 3 artis Trending. Inisial sudah ada di HTML; foto hanya menggantikan bila artis punya foto utama yang sudah disetujui.
+     Satu permintaan untuk ketiganya, disimpan 10 menit di sessionStorage. Gagal apa pun = inisial tetap tampil. */
+  (function(){
+    var sb=root.getAttribute("data-sb"), key=root.getAttribute("data-k"), cards=[].slice.call(root.querySelectorAll(".ax-t[data-slug]"));
+    if(!sb||!key||!cards.length||!window.fetch) return;
+    var slugs=cards.map(function(c){return c.getAttribute("data-slug")}), CK="gwm-ax-foto", map=null;
+    function put(){
+      cards.forEach(function(c){
+        var path=map&&map[c.getAttribute("data-slug")], av=c.querySelector(".ax-av"); if(!path||!av) return;
+        var img=new Image(); img.alt=""; img.decoding="async"; img.referrerPolicy="no-referrer";
+        img.onload=function(){av.appendChild(img); requestAnimationFrame(function(){img.className="in"})};
+        img.src=sb+"/storage/v1/object/public/artist-photos/"+String(path).split("/").map(encodeURIComponent).join("/");
+      });
+    }
+    try{var c0=JSON.parse(sessionStorage.getItem(CK)||"null"); if(c0&&c0.k===slugs.join(",")&&Date.now()-c0.t<6e5){map=c0.m; put(); return}}catch(e){}
+    fetch(sb+"/rest/v1/artists?slug=in.("+slugs.map(encodeURIComponent).join(",")+")&select="+encodeURIComponent("slug,artist_photos(storage_path,is_main)"),
+      {headers:{apikey:key,Accept:"application/json"}})
+      .then(function(r){if(!r.ok) throw 0; return r.json()})
+      .then(function(rows){
+        map={}; (rows||[]).forEach(function(a){
+          var m=(a.artist_photos||[]).filter(function(p){return p.is_main})[0]; if(m) map[a.slug]=m.storage_path;
+        });
+        try{sessionStorage.setItem(CK,JSON.stringify({t:Date.now(),k:slugs.join(","),m:map}))}catch(e){}
+        put();
+      }).catch(function(){});
+  })();
 })();
