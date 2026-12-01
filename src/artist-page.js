@@ -102,4 +102,17 @@
   if (r.cur.length) {
     if (pill) { pill.className = "pill st-" + r.cur[0].st; pill.textContent = label(r.cur[0].st, r.cur[0].it.s, today, L); }
   } else if (pill) { pill.className = "pill st-none"; pill.textContent = d.lNone; }
+  /* Tombol Bagikan: Web Share bila ada (HP), kalau tidak salin tautan. Tersembunyi bila tidak didukung. */
+  var sh = $("share");
+  if (sh && (navigator.share || (navigator.clipboard && navigator.clipboard.writeText))) {
+    sh.hidden = false;
+    sh.addEventListener("click", function () {
+      var url = location.href.split("#")[0];
+      if (navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
+      navigator.clipboard.writeText(url).then(function () {
+        var tx = sh.lastChild, old = tx.textContent; tx.textContent = sh.dataset.copied;
+        setTimeout(function () { tx.textContent = old; }, 1800);
+      }).catch(function () {});
+    });
+  }
 })();

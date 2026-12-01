@@ -83,6 +83,8 @@ for k,a in sorted(ARTISTS.items()):
 # ---- halaman artis: status event dihitung dari tanggal hari ini (WIB), bukan tanggal mesin build; JS (src/artist-page.js) menghitung ulang saat dibuka ----
 TX["id"].update({"a_live":"Sedang berlangsung","a_today":"Hari ini","a_tmrw":"Besok","a_in":"H-{n}","a_nosched":"Belum ada jadwal","a_role":"Artis & pengisi acara","a_stat_total":"Total event","a_stat_up":"Mendatang","a_stat_city":"Kota","a_nx":"Penampilan berikutnya","a_ticket":"Tiket & info resmi","a_detail":"Lihat detail","a_pastn":"Event sebelumnya","a_with_h":"Sering satu line-up dengan","a_with_n":"{n}× bersama","a_faq_h":"Pertanyaan umum","a_upd":"Data diperbarui {d} (WIB)","a_lang":"English","a_home":"Beranda","a_f_where":"Di mana {a} akan tampil?","a_f_where_a":"{a} dijadwalkan tampil di {c}.","a_f_price":"Berapa harga tiket untuk menonton {a}?","a_f_price_a":"Untuk {t}: {p}.","a_f_count":"Berapa kali {a} tampil di GoWithDME?","a_f_count_a":"{a} tercatat di {n} event: {u} mendatang dan {p} sudah selesai.","a_f_with":"Siapa saja yang satu line-up dengan {a}?","a_f_with_a":"Nama yang paling sering tampil di event yang sama: {x}.","a_f_live_a":"{t} sedang berlangsung sampai {d}.","a_nx_range":"{a} – {b}","a_all_ev":"Lihat Semua ({n})","a_less_ev":"Sembunyikan"})
 TX["en"].update({"a_live":"Happening now","a_today":"Today","a_tmrw":"Tomorrow","a_in":"In {n} days","a_nosched":"No dates yet","a_role":"Artist & performer","a_stat_total":"Total events","a_stat_up":"Upcoming","a_stat_city":"Cities","a_nx":"Next show","a_ticket":"Tickets & official info","a_detail":"View details","a_pastn":"Past events","a_with_h":"Often on the same bill as","a_with_n":"{n}× together","a_faq_h":"FAQ","a_upd":"Data updated {d} (WIB)","a_lang":"Bahasa Indonesia","a_home":"Home","a_f_where":"Where is {a} playing?","a_f_where_a":"{a} is scheduled to play in {c}.","a_f_price":"How much are tickets to see {a}?","a_f_price_a":"For {t}: {p}.","a_f_count":"How many shows does {a} have on GoWithDME?","a_f_count_a":"{a} appears in {n} events: {u} upcoming and {p} already finished.","a_f_with":"Who plays on the same bill as {a}?","a_f_with_a":"Names that most often share a line-up: {x}.","a_f_live_a":"{t} is happening now through {d}.","a_nx_range":"{a} – {b}","a_all_ev":"View all ({n})","a_less_ev":"Show less"})
+TX["id"].update({"a_share":"Bagikan","a_copied":"Tautan disalin"})
+TX["en"].update({"a_share":"Share","a_copied":"Link copied"})
 _NOSCHED=re.compile(r"menyusul|segera|soon|tba|tbc|tbd|info",re.I)
 def _aend(x): return max((x.get("end_date") or x["event_date"])[:10],x["event_date"][:10])
 def _ast(x,today=None):
@@ -171,6 +173,7 @@ def _acompanions(a,limit=8):
             k=_akey(n)
             if k and k!=me and k in ARTISTS: c[k]+=1
     return [(ARTISTS[k],n) for k,n in sorted(c.items(),key=lambda kv:(-kv[1],ARTISTS[kv[0]]["name"].lower()))[:limit]]
+SHARE_BTN='<button type="button" class="bt shr" id="share" data-copied="{c}" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>{l}</button>'
 def artist_page(l,a):
     o="en" if l=="id" else "id"; t=TX[l]; nm=a["name"]; u=f"{BASE}/{l}/{a['slug']}"
     evs=a["events"]
@@ -208,13 +211,13 @@ def artist_page(l,a):
     # ---- hero: [1] foto + nama + info profil (diisi JS dari database), [2] baris ikon link resmi (diisi JS) ----
     hue=sum(map(ord,a["slug"]))%360
     prof_h='<section class="sec" id="prof" hidden></section>'  # [4] biografi dan sisanya; diisi js/artis-edit.js dari database (profil yang sudah disetujui)
-    hero=(f'<section class="hero"><div class="av" id="av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(nm))}</div>'
-          f'<div class="who"><p class="eyebrow">{esc(t["a_role"])}</p><h1>{esc(nm)}</h1><div class="hinfo" id="hinfo" hidden></div><p class="cred" id="hcred" hidden></p></div>'
+    hero=(f'<section class="hero" style="--h:{hue}"><div class="av" id="av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(nm))}</div>'
+          f'<div class="who"><p class="eyebrow">{esc(t["a_role"])}</p><h1>{esc(nm)}</h1><div class="hinfo" id="hinfo" hidden></div><p class="cred" id="hcred" hidden></p><div class="hact">{SHARE_BTN.format(l=esc(t["a_share"]),c=esc(t["a_copied"]))}</div></div>'
           f'<div class="hlinks" id="hlinks" role="list" hidden></div></section>')
     stats=(f'<dl class="stats"><div><dd>{len(evs)}</dd> <dt>{t["a_stat_total"]}</dt></div>'
            f'<div><dd id="st-up">{len(cur)}</dd> <dt>{t["a_stat_up"]}</dt></div>'
            f'<div><dd>{len(cities)}</dd> <dt>{t["a_stat_city"]}</dt></div></dl>')
-    withh=(f'<section class="sec"><h2>{t["a_with_h"]} {esc(nm)}</h2><div class="with">'+"".join(f'<a href="{esc(b["slug"])}">{esc(b["name"])} <small>{t["a_with_n"].format(n=n)}</small></a>' for b,n in comp)+'</div></section>') if comp else ""
+    withh=(f'<section class="sec"><h2>{t["a_with_h"]} {esc(nm)}</h2><div class="with">'+"".join(f'<a href="{esc(b["slug"])}"><span class="wa" style="--h:{sum(map(ord,b["slug"]))%360}" aria-hidden="true">{esc(_ainitials(b["name"]))}</span>{esc(b["name"])} <small>{t["a_with_n"].format(n=n)}</small></a>' for b,n in comp)+'</div></section>') if comp else ""
     # ---- FAQ: hanya pertanyaan yang jawabannya benar-benar ada di data ----
     qa=[(t["a_qwhen"].format(a=nm),(t["a_f_live_a"].format(t=_atitle(l,nxe),d=fdate(l,_aend(nxe))) if (nxe and _ast(nxe)=="live") else (nx if cur else t["a_qnone"].format(a=nm))))]
     ucity=[]

@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script src="../js/theme.js?v=202611290813"></script>
-<link rel="stylesheet" href="../css/artis-edit.css?v=202611290813">
+<script src="../js/theme.js?v=202612011327"></script>
+<link rel="stylesheet" href="../css/artis-edit.css?v=202612011327">
 <style>/* GoWithDME: halaman artis (/a/<nama>). Di-inline oleh tools/build.py ke halaman artis saja.
    Token warna sama dengan css/style.css; tema mengikuti js/theme.js (data-theme), dengan cadangan prefers-color-scheme. */
 /* Token = nilai EFEKTIF situs utama (css/style.css ditimpa css/portal-pro.css; diukur di browser). Jangan ubah sepihak: samakan dengan situs utama. */
@@ -35,23 +35,29 @@ ul{list-style:none}
 
 main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 
-/* ---- [1] hero: foto + nama + info profil ---- */
-.hero{background:var(--card);border:1px solid var(--bd);border-radius:var(--r-card);padding:16px;display:grid;grid-template-columns:auto 1fr;gap:14px 16px;align-items:center}
-.av{width:72px;height:72px;border-radius:20px;display:grid;place-items:center;background:hsl(var(--h,160) 42% 30%);color:#fff;font-weight:800;font-size:26px;letter-spacing:-.02em;overflow:hidden}
+/* ---- [1] hero: foto + nama + info profil (warna sorot mengikuti --h unik tiap artis) ---- */
+.hero{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:18px;display:grid;grid-template-columns:auto 1fr;gap:14px 18px;align-items:center;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 140% at 0% 0%,hsl(var(--h,160) 55% 45%/.22),transparent 60%),radial-gradient(80% 100% at 100% 0%,hsl(calc(var(--h,160) + 40) 60% 50%/.10),transparent 70%)}
+.av{width:80px;height:80px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(145deg,hsl(var(--h,160) 48% 36%),hsl(calc(var(--h,160) + 30) 50% 24%));color:#fff;font-weight:800;font-size:28px;letter-spacing:-.02em;overflow:hidden;box-shadow:0 0 0 3px var(--bg),0 0 0 4px hsl(var(--h,160) 45% 45%/.45),0 10px 24px -10px hsl(var(--h,160) 60% 30%/.6)}
 .av img{width:100%;height:100%;object-fit:cover;display:block}
-.av.has{width:96px;height:96px}
+.av.has{width:104px;height:104px;border-radius:28px}
 .who{min-width:0}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
-.hero h1{margin-top:2px;font-size:clamp(24px,6.2vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1;overflow-wrap:anywhere}
-.hinfo{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.chip{font-size:12px;font-weight:700;color:var(--ink);background:var(--hover);border-radius:999px;padding:4px 10px}
-.chip small{font-size:11px;font-weight:600;color:var(--mute);margin-right:2px}
-.chip.vf{background:var(--sel);color:var(--brand)}
-.cred{font-size:11px;color:var(--mute);margin-top:4px;overflow-wrap:anywhere}
-.pill{font-size:12px;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap;margin-left:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.hero h1{margin-top:4px;font-size:clamp(26px,7vw,42px);font-weight:800;letter-spacing:-.035em;line-height:1.05;overflow-wrap:anywhere;text-wrap:balance}
+.hinfo{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{font-size:12px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.chip small{font-size:11px;font-weight:600;color:var(--mute);margin-right:3px}
+.chip.vf{background:var(--sel);border-color:var(--bd);color:var(--brand)}
+.cred{font-size:11px;color:var(--mute);margin-top:6px;overflow-wrap:anywhere}
+.hact{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.shr{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:7px 14px}
+.shr svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pill{font-size:12px;font-weight:800;border-radius:999px;padding:4px 11px;white-space:nowrap;margin-left:auto}
 .pill.st-up{background:var(--sel);color:var(--brand)}
 .pill.st-live{background:var(--accent);color:var(--accent-ink)}
 .pill.st-none,.pill.st-ended{background:var(--hover);color:var(--mute)}
+.pill.st-live::before{content:"";display:inline-block;width:6px;height:6px;margin-right:6px;border-radius:50%;background:currentColor;vertical-align:1px}
 
 /* ---- [2] baris ikon link resmi: bulat, logo asli berwarna, satu baris bisa digeser ke samping ---- */
 .hlinks{grid-column:1/-1;display:flex;flex-wrap:nowrap;gap:10px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 3px;margin:-4px -3px}
@@ -65,11 +71,12 @@ main{max-width:880px;margin:0 auto;padding:14px 16px 56px;display:grid;gap:20px}
 .lg.gen.pri{box-shadow:0 0 0 2px var(--brand)}
 .lg:hover img,.lg:hover.gen{filter:brightness(.95)}
 
-/* ---- statistik (satu baris) ---- */
-.stats{display:flex;flex-wrap:wrap;gap:4px 0;margin:0 4px;font-size:13px;color:var(--mute)}
-.stats div{display:flex;gap:4px}
-.stats div+div::before{content:"\00b7";margin:0 6px}
-.stats dd{font-weight:800;color:var(--ink)}
+/* ---- statistik: 3 kartu ringkas ---- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stats div{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stats dd{font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.stats dt{font-size:12px;font-weight:600;color:var(--mute)}
+.stats div:nth-child(2) dd{color:var(--brand)}
 
 /* ---- bagian ---- */
 .sec h2{font-size:18px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;margin-bottom:10px}
@@ -121,7 +128,70 @@ details.more .evl{margin-top:8px}
 .cta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:12px 14px;border:1px solid var(--bd);border-radius:var(--r-card);background:var(--sel);color:var(--brand);font-weight:700;font-size:13.5px}
 .cta span{min-width:0;overflow-wrap:anywhere}
 .cta svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-@media(hover:hover){.cta:hover{border-color:var(--brand)}}/* GoWithDME: komponen baris event (tanggal | nama | kota). Dipakai halaman artis DAN indeks/Trending, di-inline oleh tools/build.py.
+@media(hover:hover){.cta:hover{border-color:var(--brand)}}
+
+/* ================= Peningkatan tampilan v2 =================
+   Selektor kartu event dibatasi ke #up / #pa agar aturan dasar tetap hanya di event-row.css. */
+.sec h2{position:relative;padding-left:12px;font-size:19px}
+.sec h2::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:4px;border-radius:4px;background:linear-gradient(var(--brand),var(--accent))}
+.sec h2 em{background:var(--hover);border-radius:999px;padding:1px 9px;font-size:12px}
+.crumb a{display:inline-flex;align-items:center;min-height:32px}
+#up>.ev:first-child{border-color:var(--brand);background:linear-gradient(135deg,var(--sel),var(--bg) 70%)}
+#up>.ev:first-child .dt{background:var(--brand);color:var(--brand-ink)}
+#up>.ev:first-child[data-st="live"] .dt{background:var(--accent);color:var(--accent-ink)}
+#up>.ev:first-child .ttl{font-size:15.5px}
+#up .evc,#pa .evc{position:relative}
+#up .evc::after,#pa .evc::after{content:"";position:absolute;right:14px;top:50%;width:7px;height:7px;border-top:2px solid var(--faint);border-right:2px solid var(--faint);transform:translateY(-50%) rotate(45deg);opacity:.7}
+#up .bo,#pa .bo{padding-right:22px}
+@media(hover:hover){#up .ev:hover,#pa .ev:hover{transform:translateY(-1px);box-shadow:0 8px 20px -14px var(--brand)}}
+#pa .ev{background:transparent}
+details.more>summary{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+details.more>summary:hover{border-color:var(--brand)}
+.with a{padding:5px 13px 5px 5px}
+.wa{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:hsl(var(--h,160) 42% 32%);color:#fff;font-size:10px;font-weight:800;letter-spacing:-.02em}
+.faq summary:hover{background:var(--hover)}
+.faq summary::after{flex:none;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:var(--hover);line-height:1}
+.faq details[open] summary::after{background:var(--sel);color:var(--brand)}
+.foot{border-top:1px solid var(--line);padding-top:14px;margin-top:4px}
+/* profil / biografi */
+#prof{border-radius:20px;padding:18px}
+#prof h2{margin-bottom:12px}
+.pf-bio{font-size:15px;line-height:1.7;color:var(--ink);max-width:68ch}
+.pf-dl>div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+#prof h3{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin:20px 0 8px}
+#prof h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.pf-ul{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+ol.pf-ul{counter-reset:s}
+ol.pf-ul li{counter-increment:s;display:flex;gap:10px;align-items:baseline}
+ol.pf-ul li::before{content:counter(s);flex:none;min-width:20px;font-size:12px;font-weight:800;color:var(--brand)}
+.pf-ul li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 12px;margin:0}
+.pf-hist .pf-ul{display:block}
+.pf-hist .pf-ul li{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:8px 0}
+.pf-ph{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.pf-ph figure{overflow:hidden;border-radius:14px}
+.pf-ph img{height:150px;border-radius:14px;transition:transform .25s}
+@media(hover:hover){.pf-ph figure:hover img{transform:scale(1.04)}}
+.pf-act{padding-top:14px;border-top:1px solid var(--line);margin-top:16px}
+dialog.gd{border-radius:20px;box-shadow:0 24px 60px -20px rgba(0,0,0,.5)}
+dialog.gd::backdrop{backdrop-filter:blur(3px)}
+@media(max-width:420px){
+  .hero{grid-template-columns:1fr;justify-items:start;padding:16px}
+  .stats dd{font-size:21px}
+  .stats div{padding:10px 12px}
+}
+@media(min-width:640px){
+  .hero{padding:24px 28px;gap:16px 24px}
+  .av{width:104px;height:104px;font-size:36px}
+  .av.has{width:128px;height:128px}
+  .stats div{padding:14px 18px}
+}
+@media(prefers-reduced-motion:no-preference){
+  main>*{animation:gwm-in .45s cubic-bezier(.2,.7,.2,1) both}
+  main>*:nth-child(2){animation-delay:.05s}main>*:nth-child(3){animation-delay:.1s}main>*:nth-child(4){animation-delay:.15s}
+  @keyframes gwm-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  #up .ev,#pa .ev{transition:border-color .15s,transform .15s,box-shadow .15s}
+}
+@media print{.gb,.hact,.cta,.pf-act,.top{display:none}.hero::before{display:none}}/* GoWithDME: komponen baris event (tanggal | nama | kota). Dipakai halaman artis DAN indeks/Trending, di-inline oleh tools/build.py.
    Lebar wadah >=220px: tanggal di kiri, nama + kota di kanan. Wadah sempit (kartu setengah layar di HP): tanggal jadi chip kecil di atas nama. */
 .evl{display:grid;gap:8px}
 .ev{background:var(--bg);border:1px solid var(--bd);border-radius:12px}
@@ -162,12 +232,12 @@ details.more .evl{margin-top:8px}
 .gb .ico-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .gb .ico-btn .t-sun{display:none}
 :root[data-theme="dark"] .gb .ico-btn .t-sun{display:block}
-:root[data-theme="dark"] .gb .ico-btn .t-moon{display:none}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PerformingGroup", "name": "Kotak", "url": "https://artis.gowithdme.com/id/kotak", "inLanguage": "id", "event": [{"@type": "Event", "name": "KADINFEST 2027", "description": "KADINFEST 2027 berlangsung di Transera Waterpark, Bekasi, 30 Jan 2027 – 31 Jan 2027. Line-up: Kotak, Tipe-X, Pasha Ungu, Kangen Band, Last Child, Slank, Vierratale, The Changcuters. Harga tiket: Festival Rp200.000/hari · VIP Rp250.000/hari.", "startDate": "2027-01-30", "endDate": "2027-01-31", "url": "https://gowithdme.com/id/e/kadinfest-2027-bekasi-2027-01-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Transera Waterpark, Bekasi", "address": {"@type": "PostalAddress", "addressLocality": "Bekasi", "addressCountry": "ID"}}, "performer": [{"@type": "PerformingGroup", "name": "Kotak"}, {"@type": "PerformingGroup", "name": "Tipe-X"}, {"@type": "PerformingGroup", "name": "Pasha Ungu"}, {"@type": "PerformingGroup", "name": "Kangen Band"}, {"@type": "PerformingGroup", "name": "Last Child"}, {"@type": "PerformingGroup", "name": "Slank"}, {"@type": "PerformingGroup", "name": "Vierratale"}, {"@type": "PerformingGroup", "name": "The Changcuters"}], "offers": {"@type": "AggregateOffer", "url": "https://kadinfest.id", "priceCurrency": "IDR", "lowPrice": "200000", "highPrice": "250000", "availability": "https://schema.org/InStock"}, "image": ["https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795782832145-lineup-hari-1.webp"]}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GoWithDME", "item": "https://gowithdme.com/id/"}, {"@type": "ListItem", "position": 2, "name": "Semua artis", "item": "https://artis.gowithdme.com/id/"}, {"@type": "ListItem", "position": 3, "name": "Kotak", "item": "https://artis.gowithdme.com/id/kotak"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kapan Kotak konser?", "acceptedAnswer": {"@type": "Answer", "text": "Event terdekat: KADINFEST 2027 pada 30 Jan 2027."}}, {"@type": "Question", "name": "Di mana Kotak akan tampil?", "acceptedAnswer": {"@type": "Answer", "text": "Kotak dijadwalkan tampil di Bekasi."}}, {"@type": "Question", "name": "Berapa harga tiket untuk menonton Kotak?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk KADINFEST 2027: Festival Rp200.000/hari · VIP Rp250.000/hari."}}, {"@type": "Question", "name": "Berapa kali Kotak tampil di GoWithDME?", "acceptedAnswer": {"@type": "Answer", "text": "Kotak tercatat di 1 event: 1 mendatang dan 0 sudah selesai."}}, {"@type": "Question", "name": "Siapa saja yang satu line-up dengan Kotak?", "acceptedAnswer": {"@type": "Answer", "text": "Nama yang paling sering tampil di event yang sama: Kangen Band, LAST CHILD, Pasha Ungu, Slank, The Changcuters."}}]}</script></head><body>
+:root[data-theme="dark"] .gb .ico-btn .t-moon{display:none}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PerformingGroup", "name": "Kotak", "url": "https://artis.gowithdme.com/id/kotak", "inLanguage": "id", "event": [{"@type": "Event", "name": "KADINFEST 2027", "description": "KADINFEST 2027 berlangsung di Transera Waterpark, Bekasi, 30 Jan 2027 – 31 Jan 2027. Line-up: Kotak, Tipe-X, Pasha Ungu, Kangen Band, Last Child, Slank, Vierratale, The Changcuters. Harga tiket: Festival Rp200.000/hari · VIP Rp250.000/hari.", "startDate": "2027-01-30", "endDate": "2027-01-31", "url": "https://gowithdme.com/id/e/kadinfest-2027-bekasi-2027-01-30", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Transera Waterpark, Bekasi", "address": {"@type": "PostalAddress", "addressLocality": "Bekasi", "addressCountry": "ID"}}, "performer": [{"@type": "PerformingGroup", "name": "Kotak"}, {"@type": "PerformingGroup", "name": "Tipe-X"}, {"@type": "PerformingGroup", "name": "Pasha Ungu"}, {"@type": "PerformingGroup", "name": "Kangen Band"}, {"@type": "PerformingGroup", "name": "Last Child"}, {"@type": "PerformingGroup", "name": "Slank"}, {"@type": "PerformingGroup", "name": "Vierratale"}, {"@type": "PerformingGroup", "name": "The Changcuters"}], "offers": {"@type": "AggregateOffer", "url": "https://kadinfest.id", "priceCurrency": "IDR", "lowPrice": "200000", "highPrice": "250000", "availability": "https://schema.org/InStock"}, "image": ["https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795782832145-lineup-hari-1.webp"]}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GoWithDME", "item": "https://gowithdme.com/id/"}, {"@type": "ListItem", "position": 2, "name": "Semua artis", "item": "https://artis.gowithdme.com/id/"}, {"@type": "ListItem", "position": 3, "name": "Kotak", "item": "https://artis.gowithdme.com/id/kotak"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kapan Kotak konser?", "acceptedAnswer": {"@type": "Answer", "text": "Event terdekat: KADINFEST 2027 pada 30 Jan 2027."}}, {"@type": "Question", "name": "Di mana Kotak akan tampil?", "acceptedAnswer": {"@type": "Answer", "text": "Kotak dijadwalkan tampil di Bekasi."}}, {"@type": "Question", "name": "Berapa harga tiket untuk menonton Kotak?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk KADINFEST 2027: Festival Rp200.000/hari · VIP Rp250.000/hari."}}, {"@type": "Question", "name": "Berapa kali Kotak tampil di GoWithDME?", "acceptedAnswer": {"@type": "Answer", "text": "Kotak tercatat di 1 event: 1 mendatang dan 0 sudah selesai."}}, {"@type": "Question", "name": "Siapa saja yang satu line-up dengan Kotak?", "acceptedAnswer": {"@type": "Answer", "text": "Nama yang paling sering tampil di event yang sama: Kangen Band, Last Child, Pasha Ungu, Slank, The Changcuters."}}]}</script></head><body>
 <header class="gb"><div class="gb-in"><a class="logo" href="https://gowithdme.com/id/" aria-label="GoWithDME"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mk-bg" width="32" height="32" rx="7.5"/><path class="mk-g" d="M23.35 11.75A8.5 8.5 0 1 0 24.5 16"/><path class="mk-b" d="M16.5 16H24.5"/></svg><span class="w">GoWith<b>DME</b></span></a><span class="sp"></span><div class="right"><a class="lang" href="../en/kotak" hreflang="en" lang="en" aria-label="English">EN</a><button type="button" class="ico-btn" id="theme" aria-label="Ganti tema terang/gelap" title="Ganti tema terang/gelap"><svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div></div></header>
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">Semua artis</a><span aria-hidden="true">›</span><span aria-current="page">Kotak</span></nav></div>
 <main id="m" data-slug="kotak" data-l-ended="selesai" data-l-live="Sedang berlangsung" data-l-today="Hari ini" data-l-tmrw="Besok" data-l-in="H-{n}" data-l-none="Belum ada jadwal" data-l-lead="Event terdekat: {t} pada {d}." data-l-none2="Belum ada jadwal mendatang." data-l-all="Lihat Semua ({n})" data-l-less="Sembunyikan">
-<section class="hero"><div class="av" id="av" style="--h:178" aria-hidden="true">KO</div><div class="who"><p class="eyebrow">Artis &amp; pengisi acara</p><h1>Kotak</h1><div class="hinfo" id="hinfo" hidden></div><p class="cred" id="hcred" hidden></p></div><div class="hlinks" id="hlinks" role="list" hidden></div></section><section class="sec" id="sec-up"><h2>Jadwal mendatang <em id="n-up">1</em><span class="pill st-up" id="pill">H-61</span></h2><ul class="evl" id="up"><li class="ev" data-s="2027-01-30" data-e="2027-01-31" data-t="KADINFEST 2027" data-fd="30 Jan 2027" data-st="up"><a class="evc" href="https://gowithdme.com/id/e/kadinfest-2027-bekasi-2027-01-30"><time class="dt" datetime="2027-01-30" title="30 Jan 2027 – 31 Jan 2027"><b>30–31</b><i>Jan 2027</i></time><span class="bo"><strong class="ttl">KADINFEST 2027</strong><span class="ct"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Bekasi</span></span></a></li></ul><button type="button" class="bt evall" id="up-all" aria-expanded="false" hidden>Lihat Semua (1)</button><a class="cta" href="https://gowithdme.com/id/event?e=kadinfest-2027-bekasi-2027-01-30&amp;teman=1"><span>Cari teman nonton Kotak</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></section><p class="noup" id="noup" hidden>Belum ada jadwal Kotak yang akan datang di GoWithDME. Halaman ini diperbarui saat ada event baru.</p><section class="sec" id="sec-pa" hidden><details class="more"><summary>Event sebelumnya <em id="n-pa">0</em></summary><ul class="evl" id="pa"></ul><button type="button" class="bt evall" id="pa-all" aria-expanded="false" hidden>Lihat Semua (0)</button></details></section><section class="sec" id="prof" hidden></section><dl class="stats"><div><dd>1</dd> <dt>Total event</dt></div><div><dd id="st-up">1</dd> <dt>Mendatang</dt></div><div><dd>1</dd> <dt>Kota</dt></div></dl><section class="sec"><h2>Sering satu line-up dengan Kotak</h2><div class="with"><a href="kangen-band">Kangen Band <small>1× bersama</small></a><a href="last-child">LAST CHILD <small>1× bersama</small></a><a href="pasha-ungu">Pasha Ungu <small>1× bersama</small></a><a href="slank">Slank <small>1× bersama</small></a><a href="the-changcuters">The Changcuters <small>1× bersama</small></a><a href="tipe-x">Tipe-X <small>1× bersama</small></a><a href="vierratale">Vierratale <small>1× bersama</small></a></div></section><section class="sec"><h2>Pertanyaan umum</h2><div class="faq"><details open><summary>Kapan Kotak konser?</summary><p>Event terdekat: KADINFEST 2027 pada 30 Jan 2027.</p></details><details><summary>Di mana Kotak akan tampil?</summary><p>Kotak dijadwalkan tampil di Bekasi.</p></details><details><summary>Berapa harga tiket untuk menonton Kotak?</summary><p>Untuk KADINFEST 2027: Festival Rp200.000/hari · VIP Rp250.000/hari.</p></details><details><summary>Berapa kali Kotak tampil di GoWithDME?</summary><p>Kotak tercatat di 1 event: 1 mendatang dan 0 sudah selesai.</p></details><details><summary>Siapa saja yang satu line-up dengan Kotak?</summary><p>Nama yang paling sering tampil di event yang sama: Kangen Band, LAST CHILD, Pasha Ungu, Slank, The Changcuters.</p></details></div></section>
-<footer class="foot"><p>Cek ulang jadwal dan harga di kanal resmi penyelenggara sebelum membeli tiket.</p><p>Data diperbarui 30 Nov 2026 (WIB) · <a href="./">Semua artis</a></p></footer>
+<section class="hero" style="--h:178"><div class="av" id="av" style="--h:178" aria-hidden="true">KO</div><div class="who"><p class="eyebrow">Artis &amp; pengisi acara</p><h1>Kotak</h1><div class="hinfo" id="hinfo" hidden></div><p class="cred" id="hcred" hidden></p><div class="hact"><button type="button" class="bt shr" id="share" data-copied="Tautan disalin" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>Bagikan</button></div></div><div class="hlinks" id="hlinks" role="list" hidden></div></section><section class="sec" id="sec-up"><h2>Jadwal mendatang <em id="n-up">1</em><span class="pill st-up" id="pill">H-60</span></h2><ul class="evl" id="up"><li class="ev" data-s="2027-01-30" data-e="2027-01-31" data-t="KADINFEST 2027" data-fd="30 Jan 2027" data-st="up"><a class="evc" href="https://gowithdme.com/id/e/kadinfest-2027-bekasi-2027-01-30"><time class="dt" datetime="2027-01-30" title="30 Jan 2027 – 31 Jan 2027"><b>30–31</b><i>Jan 2027</i></time><span class="bo"><strong class="ttl">KADINFEST 2027</strong><span class="ct"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Bekasi</span></span></a></li></ul><button type="button" class="bt evall" id="up-all" aria-expanded="false" hidden>Lihat Semua (1)</button><a class="cta" href="https://gowithdme.com/id/event?e=kadinfest-2027-bekasi-2027-01-30&amp;teman=1"><span>Cari teman nonton Kotak</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></section><p class="noup" id="noup" hidden>Belum ada jadwal Kotak yang akan datang di GoWithDME. Halaman ini diperbarui saat ada event baru.</p><section class="sec" id="sec-pa" hidden><details class="more"><summary>Event sebelumnya <em id="n-pa">0</em></summary><ul class="evl" id="pa"></ul><button type="button" class="bt evall" id="pa-all" aria-expanded="false" hidden>Lihat Semua (0)</button></details></section><section class="sec" id="prof" hidden></section><dl class="stats"><div><dd>1</dd> <dt>Total event</dt></div><div><dd id="st-up">1</dd> <dt>Mendatang</dt></div><div><dd>1</dd> <dt>Kota</dt></div></dl><section class="sec"><h2>Sering satu line-up dengan Kotak</h2><div class="with"><a href="kangen-band"><span class="wa" style="--h:358" aria-hidden="true">KB</span>Kangen Band <small>1× bersama</small></a><a href="last-child"><span class="wa" style="--h:277" aria-hidden="true">LC</span>Last Child <small>1× bersama</small></a><a href="pasha-ungu"><span class="wa" style="--h:297" aria-hidden="true">PU</span>Pasha Ungu <small>1× bersama</small></a><a href="slank"><span class="wa" style="--h:177" aria-hidden="true">SL</span>Slank <small>1× bersama</small></a><a href="the-changcuters"><span class="wa" style="--h:101" aria-hidden="true">TC</span>The Changcuters <small>1× bersama</small></a><a href="tipe-x"><span class="wa" style="--h:239" aria-hidden="true">TX</span>Tipe-X <small>1× bersama</small></a><a href="vierratale"><span class="wa" style="--h:351" aria-hidden="true">VI</span>Vierratale <small>1× bersama</small></a></div></section><section class="sec"><h2>Pertanyaan umum</h2><div class="faq"><details open><summary>Kapan Kotak konser?</summary><p>Event terdekat: KADINFEST 2027 pada 30 Jan 2027.</p></details><details><summary>Di mana Kotak akan tampil?</summary><p>Kotak dijadwalkan tampil di Bekasi.</p></details><details><summary>Berapa harga tiket untuk menonton Kotak?</summary><p>Untuk KADINFEST 2027: Festival Rp200.000/hari · VIP Rp250.000/hari.</p></details><details><summary>Berapa kali Kotak tampil di GoWithDME?</summary><p>Kotak tercatat di 1 event: 1 mendatang dan 0 sudah selesai.</p></details><details><summary>Siapa saja yang satu line-up dengan Kotak?</summary><p>Nama yang paling sering tampil di event yang sama: Kangen Band, Last Child, Pasha Ungu, Slank, The Changcuters.</p></details></div></section>
+<footer class="foot"><p>Cek ulang jadwal dan harga di kanal resmi penyelenggara sebelum membeli tiket.</p><p>Data diperbarui 1 Des 2026 (WIB) · <a href="./">Semua artis</a></p></footer>
 </main><script>/* GoWithDME: halaman artis (/a/<nama>). Di-inline oleh tools/build.py ke setiap halaman artis (id dan en).
    Halaman dibangun statis, jadi status "mendatang / berlangsung / selesai" dihitung saat build dan bisa basi
    sampai sinkron berikutnya. Skrip ini menghitung ulang status memakai tanggal HARI INI di Jakarta (WIB):
@@ -272,4 +342,17 @@ details.more .evl{margin-top:8px}
   if (r.cur.length) {
     if (pill) { pill.className = "pill st-" + r.cur[0].st; pill.textContent = label(r.cur[0].st, r.cur[0].it.s, today, L); }
   } else if (pill) { pill.className = "pill st-none"; pill.textContent = d.lNone; }
-})();</script><script src="../js/artis-edit.js?v=202611290813" defer></script></body></html>
+  /* Tombol Bagikan: Web Share bila ada (HP), kalau tidak salin tautan. Tersembunyi bila tidak didukung. */
+  var sh = $("share");
+  if (sh && (navigator.share || (navigator.clipboard && navigator.clipboard.writeText))) {
+    sh.hidden = false;
+    sh.addEventListener("click", function () {
+      var url = location.href.split("#")[0];
+      if (navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
+      navigator.clipboard.writeText(url).then(function () {
+        var tx = sh.lastChild, old = tx.textContent; tx.textContent = sh.dataset.copied;
+        setTimeout(function () { tx.textContent = old; }, 1800);
+      }).catch(function () {});
+    });
+  }
+})();</script><script src="../js/artis-edit.js?v=202612011327" defer></script></body></html>
