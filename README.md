@@ -32,7 +32,7 @@ npm test                             # uji logika status mendatang/berlangsung/s
 Variabel build: `GWM_SITE` (alamat situs ini), `GWM_MAIN` (situs utama, default https://gowithdme.com), `GWM_TODAY` (paksa tanggal, format YYYY-MM-DD), `GWM_VER` (versi `?v=`).
 
 ## Tata letak halaman artis
-Urutan tetap, dari atas: [1] foto + nama + info profil (genre, asal, tahun aktif), [2] baris ikon link resmi (bulat, 1 baris, bisa digeser), [3] jadwal manggung (3 kartu ringkas Tanggal - Nama Event - Kota, sisanya di balik "Lihat Semua"), [4] biografi dan sisanya.
+Urutan tetap (v3), dari atas: hero, 4 ubin statistik, kartu "Penampilan berikutnya" (poster, venue, harga, tiket), jadwal, biografi, "Jejak panggung" (kota, jenis acara, harga), sering bersama, artis terkait (kota sama), FAQ. Rinciannya: [1] foto + nama + info profil (genre, asal, tahun aktif), [2] baris ikon link resmi (bulat, 1 baris, bisa digeser), [3] jadwal manggung (3 kartu ringkas Tanggal - Nama Event - Kota, sisanya di balik "Lihat Semua"), [4] biografi dan sisanya.
 Ikon: logo asli dari logo.dev (PNG 128), cadangan Simple Icons berwarna, lalu ikon tautan bawaan. Bila punya kunci publik logo.dev, isi `LOGO_TOKEN` di `js/artis-edit.js`.
 Parser link: hanya baris yang memuat `https://` yang dibaca; judul, `===`, dan label seperti "Instagram:" diabaikan; satu baris aneh tidak menggagalkan usulan.
 `js/artis-edit.js` harus sama persis dengan `js/artis-edit.js` di repo admin.

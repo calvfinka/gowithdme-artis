@@ -98,6 +98,14 @@
   }
   cap(up, $("up-all")); cap(pa, $("pa-all"));
 
+  /* kartu "Penampilan berikutnya" (dari build): sembunyikan bila sudah lewat, segarkan hitung mundur */
+  var nx = $("nx");
+  if (nx) {
+    var nst = status(nx.dataset.s, nx.dataset.e, today), np = $("nx-st");
+    if (nst === "ended") nx.hidden = true;
+    else if (np) { np.className = "pill st-" + nst; np.textContent = label(nst, nx.dataset.s, today, L); }
+  }
+
   var pill = $("pill");
   if (r.cur.length) {
     if (pill) { pill.className = "pill st-" + r.cur[0].st; pill.textContent = label(r.cur[0].st, r.cur[0].it.s, today, L); }

@@ -182,3 +182,43 @@ dialog.gd::backdrop{backdrop-filter:blur(3px)}
   #up .ev,#pa .ev{transition:border-color .15s,transform .15s,box-shadow .15s}
 }
 @media print{.gb,.hact,.cta,.pf-act,.top{display:none}.hero::before{display:none}}
+
+
+/* ===== Peningkatan v3: kartu "Penampilan berikutnya", info kartu event, Jejak panggung, Artis terkait, statistik 4 ubin ===== */
+.stats{grid-template-columns:repeat(4,1fr)}
+@media(max-width:480px){.stats{grid-template-columns:repeat(2,1fr)}}
+.nx{display:grid;border:1px solid var(--bd);border-radius:var(--r-card);background:var(--card);overflow:hidden}
+.nx-po{display:block;aspect-ratio:16/9;background:var(--hover)}
+.nx-po img{display:block;width:100%;height:100%;object-fit:cover}
+.nx-b{display:grid;gap:10px;align-content:start;padding:16px}
+.nx-k{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
+.nx-k .pill{margin-left:0;letter-spacing:0;text-transform:none}
+.nx-t{font-size:clamp(18px,4.8vw,24px);font-weight:800;letter-spacing:-.02em;line-height:1.2;overflow-wrap:anywhere}
+.nx-t a:hover{text-decoration:underline}
+.nx-m{display:grid;gap:6px;color:var(--mute);font-size:13.5px}
+.nx-m li{display:flex;gap:8px;align-items:flex-start}
+.nx-m svg{flex:none;width:16px;height:16px;margin-top:2px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nx-m b{color:var(--ink)}
+.nx-a{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.nx-a .bt{display:inline-flex;align-items:center;padding:10px 16px}
+@media(min-width:640px){.nx:has(.nx-po){grid-template-columns:280px 1fr}.nx-po{aspect-ratio:auto;min-height:100%}.nx-b{padding:20px 24px}}
+.ev .sb{display:flex;flex-wrap:wrap;gap:0 10px;font-size:12px;color:var(--mute);min-width:0}
+.ev .sb span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.ev .sb b{font-weight:700;color:var(--brand)}
+.jj{display:grid;gap:10px}
+.jj-c{background:var(--card);border:1px solid var(--bd);border-radius:var(--r-card);padding:14px 16px}
+.jj-c h3{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.jj-b li{display:grid;grid-template-columns:minmax(72px,auto) 1fr auto;gap:10px;align-items:center;padding:4px 0;font-size:13.5px;font-weight:600}
+.jj-b i{display:block;position:relative;height:8px;border-radius:99px;background:var(--hover);overflow:hidden}
+.jj-b i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--brand);border-radius:inherit}
+.jj-b b{font-weight:800}
+.jj-p{font-size:19px;font-weight:800;letter-spacing:-.02em}
+.jj-s{font-size:12.5px;color:var(--mute);margin-top:8px}
+@media(min-width:640px){.jj{grid-template-columns:1.3fr 1fr}.jj-w{grid-row:span 2}}
+.mi{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:hsl(var(--h,160) 42% 30%);color:#fff;font-size:10px;font-weight:800}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.rc{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 12px;min-width:0}
+.rc .mi{width:42px;height:42px;border-radius:13px;font-size:14px}
+.rc strong{display:block;font-size:14px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.rc small{display:block;font-size:12px;color:var(--mute)}
+@media(hover:hover){.rc:hover{border-color:var(--brand)}}
