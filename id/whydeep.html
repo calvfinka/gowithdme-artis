@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script src="../js/theme.js?v=202612020942"></script>
-<link rel="stylesheet" href="../css/artis-edit.css?v=202612020942">
+<script src="../js/theme.js?v=202612020947"></script>
+<link rel="stylesheet" href="../css/artis-edit.css?v=202612020947">
 <style>/* GoWithDME: halaman artis (/a/<nama>). Di-inline oleh tools/build.py ke halaman artis saja.
    Token warna sama dengan css/style.css; tema mengikuti js/theme.js (data-theme), dengan cadangan prefers-color-scheme. */
 /* Token = nilai EFEKTIF situs utama (css/style.css ditimpa css/portal-pro.css; diukur di browser). Jangan ubah sepihak: samakan dengan situs utama. */
@@ -231,7 +231,8 @@ dialog.gd::backdrop{backdrop-filter:blur(3px)}
 .rc .mi{width:42px;height:42px;border-radius:13px;font-size:14px}
 .rc strong{display:block;font-size:14px;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
 .rc small{display:block;font-size:12px;color:var(--mute)}
-@media(hover:hover){.rc:hover{border-color:var(--brand)}}/* GoWithDME: komponen baris event (tanggal | nama | kota). Dipakai halaman artis DAN indeks/Trending, di-inline oleh tools/build.py.
+@media(hover:hover){.rc:hover{border-color:var(--brand)}}
+.sp iframe{display:block;width:100%;height:152px;border:0;border-radius:14px;background:var(--card)}/* GoWithDME: komponen baris event (tanggal | nama | kota). Dipakai halaman artis DAN indeks/Trending, di-inline oleh tools/build.py.
    Lebar wadah >=220px: tanggal di kiri, nama + kota di kanan. Wadah sempit (kartu setengah layar di HP): tanggal jadi chip kecil di atas nama. */
 .evl{display:grid;gap:8px}
 .ev{background:var(--bg);border:1px solid var(--bd);border-radius:12px}
@@ -386,6 +387,22 @@ dialog.gd::backdrop{backdrop-filter:blur(3px)}
     else if (np) { np.className = "pill st-" + nst; np.textContent = label(nst, nx.dataset.s, today, L); }
   }
 
+  /* Pemutar Spotify: link Spotify artis (diisi js/artis-edit.js ke #hlinks dari database) dipakai untuk menyematkan player.
+     Browser memblokir audio otomatis tanpa sentuhan, jadi pengunjung cukup menekan play sekali. Tanpa link Spotify artis: tidak tampil. */
+  var hl = $("hlinks"), hero = m.querySelector(".hero");
+  function spotify() {
+    if (!hl || !hero || $("sp")) return;
+    var a = hl.querySelector('a[href*="open.spotify.com"]'), mt = a && /open\.spotify\.com\/(?:intl-[a-z]+\/)?artist\/([A-Za-z0-9]+)/.exec(a.href);
+    if (!mt) return;
+    var dark = document.documentElement.getAttribute("data-theme") === "dark", en = /^en/i.test(document.documentElement.lang);
+    var sec = document.createElement("section"); sec.id = "sp"; sec.className = "sp";
+    var f = document.createElement("iframe");
+    f.src = "https://open.spotify.com/embed/artist/" + mt[1] + "?utm_source=generator" + (dark ? "&theme=0" : "");
+    f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
+    sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
+  }
+  if (hl) { spotify(); if (!$("sp") && window.MutationObserver) { var mo = new MutationObserver(function () { spotify(); if ($("sp")) mo.disconnect(); }); mo.observe(hl, { childList: true }); } }
+
   var pill = $("pill");
   if (r.cur.length) {
     if (pill) { pill.className = "pill st-" + r.cur[0].st; pill.textContent = label(r.cur[0].st, r.cur[0].it.s, today, L); }
@@ -403,4 +420,4 @@ dialog.gd::backdrop{backdrop-filter:blur(3px)}
       }).catch(function () {});
     });
   }
-})();</script><script src="../js/artis-edit.js?v=202612020942" defer></script></body></html>
+})();</script><script src="../js/artis-edit.js?v=202612020947" defer></script></body></html>

@@ -106,6 +106,22 @@
     else if (np) { np.className = "pill st-" + nst; np.textContent = label(nst, nx.dataset.s, today, L); }
   }
 
+  /* Pemutar Spotify: link Spotify artis (diisi js/artis-edit.js ke #hlinks dari database) dipakai untuk menyematkan player.
+     Browser memblokir audio otomatis tanpa sentuhan, jadi pengunjung cukup menekan play sekali. Tanpa link Spotify artis: tidak tampil. */
+  var hl = $("hlinks"), hero = m.querySelector(".hero");
+  function spotify() {
+    if (!hl || !hero || $("sp")) return;
+    var a = hl.querySelector('a[href*="open.spotify.com"]'), mt = a && /open\.spotify\.com\/(?:intl-[a-z]+\/)?artist\/([A-Za-z0-9]+)/.exec(a.href);
+    if (!mt) return;
+    var dark = document.documentElement.getAttribute("data-theme") === "dark", en = /^en/i.test(document.documentElement.lang);
+    var sec = document.createElement("section"); sec.id = "sp"; sec.className = "sp";
+    var f = document.createElement("iframe");
+    f.src = "https://open.spotify.com/embed/artist/" + mt[1] + "?utm_source=generator" + (dark ? "&theme=0" : "");
+    f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
+    sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
+  }
+  if (hl) { spotify(); if (!$("sp") && window.MutationObserver) { var mo = new MutationObserver(function () { spotify(); if ($("sp")) mo.disconnect(); }); mo.observe(hl, { childList: true }); } }
+
   var pill = $("pill");
   if (r.cur.length) {
     if (pill) { pill.className = "pill st-" + r.cur[0].st; pill.textContent = label(r.cur[0].st, r.cur[0].it.s, today, L); }
