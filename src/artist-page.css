@@ -126,10 +126,6 @@ details.more .evl{margin-top:8px}
 .sec h2::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:4px;border-radius:4px;background:linear-gradient(var(--brand),var(--accent))}
 .sec h2 em{background:var(--hover);border-radius:999px;padding:1px 9px;font-size:12px}
 .crumb a{display:inline-flex;align-items:center;min-height:32px}
-#up>.ev:first-child{border-color:var(--brand);background:linear-gradient(135deg,var(--sel),var(--bg) 70%)}
-#up>.ev:first-child .dt{background:var(--brand);color:var(--brand-ink)}
-#up>.ev:first-child[data-st="live"] .dt{background:var(--accent);color:var(--accent-ink)}
-#up>.ev:first-child .ttl{font-size:15.5px}
 #up .evc,#pa .evc{position:relative}
 #up .evc::after,#pa .evc::after{content:"";position:absolute;right:14px;top:50%;width:7px;height:7px;border-top:2px solid var(--faint);border-right:2px solid var(--faint);transform:translateY(-50%) rotate(45deg);opacity:.7}
 #up .bo,#pa .bo{padding-right:22px}
@@ -223,3 +219,17 @@ dialog.gd::backdrop{backdrop-filter:blur(3px)}
 .rc small{display:block;font-size:12px;color:var(--mute)}
 @media(hover:hover){.rc:hover{border-color:var(--brand)}}
 .sp iframe{display:block;width:100%;height:152px;border:0;border-radius:14px;background:var(--card)}
+
+/* ===== Peningkatan v4: menu lompat, kalender, ikon link rapi ===== */
+main{display:flex;flex-direction:column}
+.jump{position:sticky;top:calc(58px + env(safe-area-inset-top,0px));z-index:20;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:4px;box-shadow:0 6px 18px -12px rgba(0,0,0,.35)}
+.jump div{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.jump div::-webkit-scrollbar{display:none}
+.jump a{flex:none;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700;color:var(--mute);white-space:nowrap}
+.jump a[aria-current="true"]{background:var(--sel);color:var(--brand)}
+@media(hover:hover){.jump a:hover{color:var(--ink)}}
+main>[id]{scroll-margin-top:calc(112px + env(safe-area-inset-top,0px))}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.lg.mo{border:0;cursor:pointer;font:700 11px var(--f);color:var(--mute)}
+.nx-b .cta{margin-top:4px}
+@media print{.jump{display:none}}

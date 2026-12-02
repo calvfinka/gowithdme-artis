@@ -38,7 +38,20 @@
     });
     return { cur: cur, past: past };
   }
-  var core = { status: status, daysUntil: daysUntil, label: label, split: split };
+  /* file kalender (.ics) untuk event seharian penuh; DTEND eksklusif (hari terakhir + 1). o = {uid,t,s,e,w,u,now} */
+  function esc(x) { return String(x || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+  function d8(d) { return d.replace(/-/g, ""); }
+  function fold(l) { var o = []; while (l.length > 73) { o.push(l.slice(0, 73)); l = " " + l.slice(73); } o.push(l); return o.join("\r\n"); }
+  function ics(o) {
+    var e = !o.e || o.e < o.s ? o.s : o.e, end = new Date(ms(e) + 864e5).toISOString().slice(0, 10);
+    var L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//GoWithDME//Artis//ID", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:" + o.uid, "DTSTAMP:" + o.now,
+      "DTSTART;VALUE=DATE:" + d8(o.s), "DTEND;VALUE=DATE:" + d8(end), "SUMMARY:" + esc(o.t)];
+    if (o.w) L.push("LOCATION:" + esc(o.w));
+    if (o.u) L.push("URL:" + o.u, "DESCRIPTION:" + esc(o.u));
+    L.push("END:VEVENT", "END:VCALENDAR");
+    return L.map(fold).join("\r\n") + "\r\n";
+  }
+  var core = { status: status, daysUntil: daysUntil, label: label, split: split, ics: ics };
   if (typeof globalThis !== "undefined") globalThis.GWM_Artist = core;
   if (typeof document === "undefined") return;
 
@@ -66,13 +79,14 @@
 
   function $(id) { return document.getElementById(id); }
   function show(id, on) { var el = $(id); if (el) el.hidden = !on; }
+  var nx0 = $("nx"), tot = r.cur.length + (nx0 && status(nx0.dataset.s, nx0.dataset.e, today) !== "ended" ? 1 : 0);   // event "berikutnya" ada di kartu sorot, bukan di daftar
   show("sec-up", r.cur.length > 0);
   show("sec-pa", r.past.length > 0);
-  show("noup", r.cur.length === 0);
+  show("noup", tot === 0);
   var n1 = $("n-up"), n2 = $("n-pa"), n3 = $("st-up");
-  if (n1) n1.textContent = r.cur.length;
+  if (n1) n1.textContent = tot;
   if (n2) n2.textContent = r.past.length;
-  if (n3) n3.textContent = r.cur.length;
+  if (n3) n3.textContent = tot;
 
   /* Daftar manggung ringkas: tampil CAP kartu pertama, sisanya di balik tombol "Lihat Semua".
      Tanpa JavaScript semua kartu tetap terlihat (HTML dari build). */
@@ -120,7 +134,46 @@
     f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
     sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
   }
-  if (hl) { spotify(); if (!$("sp") && window.MutationObserver) { var mo = new MutationObserver(function () { spotify(); if ($("sp")) mo.disconnect(); }); mo.observe(hl, { childList: true }); } }
+  /* Ikon link: satu per platform (x.com = twitter.com, dst); sisanya disembunyikan di balik tombol "+n". */
+  function pkey(a) {
+    var h = (a.hostname || "").replace(/^www\./, "").replace(/^(m|music|open)\./, "");
+    return /^(x|twitter)\.com$/.test(h) ? "x" : /^(youtube\.com|youtu\.be)$/.test(h) ? "youtube" : /^(instagram\.com|instagr\.am)$/.test(h) ? "instagram" : /^(spotify\.com|spotify\.link)$/.test(h) ? "spotify" : /^(apple\.com|itunes\.apple\.com)$/.test(h) ? "applemusic" : h;
+  }
+  function tidy() {
+    if (hl.dataset.t) return; hl.dataset.t = "1";
+    var seen = {}, extra = [];
+    [].slice.call(hl.children).forEach(function (a) { var k = pkey(a); if (seen[k]) extra.push(a); else seen[k] = 1; });
+    if (!extra.length) return;
+    extra.forEach(function (a) { a.hidden = true; });
+    var b = document.createElement("button"); b.type = "button"; b.className = "lg gen mo"; b.textContent = "+" + extra.length; b.title = d.lMore || "";
+    b.addEventListener("click", function () { extra.forEach(function (a) { a.hidden = false; }); b.remove(); });
+    hl.appendChild(b);
+  }
+  function onLinks() { if (!hl.children.length) return false; spotify(); tidy(); return true; }
+  if (hl && !onLinks() && window.MutationObserver) { var mo = new MutationObserver(function () { if (onLinks()) mo.disconnect(); }); mo.observe(hl, { childList: true }); }
+
+  /* Tambah ke kalender (.ics) */
+  var cal = $("cal");
+  if (cal && window.Blob && window.URL) {
+    cal.hidden = false;
+    cal.addEventListener("click", function () {
+      var c = cal.dataset, txt = ics({ uid: c.id + "@artis.gowithdme.com", t: c.t, s: c.s, e: c.e, w: c.w, u: c.u, now: new Date().toISOString().replace(/[-:]|\.\d{3}/g, "") });
+      var url = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" })), a = document.createElement("a");
+      a.href = url; a.download = c.id + ".ics"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+    });
+  }
+
+  /* Menu lompat: tautan Profil muncul saat profil terisi; bagian yang sedang dilihat ditandai. */
+  var pr = $("prof"), jp = $("j-p"), js = $("j-s");
+  function syncJ() { if (jp && pr) jp.hidden = pr.hidden; if (js && nx0 && nx0.hidden) js.setAttribute("href", "#sec-up"); }
+  syncJ(); if (pr && window.MutationObserver) new MutationObserver(syncJ).observe(pr, { attributes: true, attributeFilter: ["hidden"] });
+  var jl = [].slice.call(m.querySelectorAll(".jump a"));
+  if (jl.length && window.IntersectionObserver) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (!en.isIntersecting) return; jl.forEach(function (a) { a.removeAttribute("aria-current"); if (a.getAttribute("href") === "#" + en.target.id) a.setAttribute("aria-current", "true"); }); });
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    jl.forEach(function (a) { var t = $(a.getAttribute("href").slice(1)); if (t) io.observe(t); });
+  }
 
   var pill = $("pill");
   if (r.cur.length) {

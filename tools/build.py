@@ -214,23 +214,25 @@ def artist_page(l,a):
         det=f"{MAIN}/{l}/e/{esc(nxe['slug'])}"; tu=nxe.get("ticket_url") or ""; po=_aposter(nxe); wh=_awhere(nxe); pr=_aprice(nxe); st0=_ast(nxe)
         li="".join(f"<li>{i}<span>{v}</span></li>" for i,v in ((I_CAL,f"<b>{esc(_arange(l,nxe))}</b>"),(I_PIN,esc(wh) if wh else ""),(I_TAG,esc(pr) if pr else "")) if v)
         tk=f'<a class="bt pri" href="{esc(tu)}" target="_blank" rel="noopener nofollow">{esc(t["a_ticket"])}</a>' if re.match(r"https?://",tu) else ""
+        calb=(f'<button type="button" class="bt" id="cal" hidden data-id="{esc(nxe["slug"])}" data-t="{esc(_atitle(l,nxe))}" data-s="{nxe["event_date"][:10]}" data-e="{_aend(nxe)}" data-w="{esc(wh)}" data-u="{det}">{esc(t["a_cal"])}</button>')
         img=f'<a class="nx-po" href="{det}" tabindex="-1" aria-hidden="true"><img src="{esc(po)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>' if po else ""
         nxh=(f'<section class="nx" id="nx" data-s="{nxe["event_date"][:10]}" data-e="{_aend(nxe)}" aria-labelledby="nx-t">{img}<div class="nx-b"><p class="nx-k">{esc(t["a_nx"])} <span class="pill st-{st0}" id="nx-st">{esc(_alabel(l,st0,nxe))}</span></p>'
-             f'<h2 class="nx-t" id="nx-t"><a href="{det}">{esc(_atitle(l,nxe))}</a></h2><ul class="nx-m">{li}</ul><div class="nx-a">{tk}<a class="bt{"" if tk else " pri"}" href="{det}">{esc(t["a_detail"])}</a></div></div></section>')
+             f'<h2 class="nx-t" id="nx-t"><a href="{det}">{esc(_atitle(l,nxe))}</a></h2><ul class="nx-m">{li}</ul><div class="nx-a">{tk}<a class="bt{"" if tk else " pri"}" href="{det}">{esc(t["a_detail"])}</a>{calb}</div>{cta}</div></section>')
     # ---- "Jejak panggung": ringkasan dari data event (kota, jenis acara, harga, rentang tahun) ----
     topc=cities.most_common(4); mx=max([n for _,n in topc] or [1])
     bars="".join(f'<li><span>{esc(c)}</span><i style="--w:{round(n*100/mx)}%"></i><b>{n}×</b></li>' for c,n in topc)
     yrs=sorted({x["event_date"][:4] for x in evs}); span=yrs[0] if len(yrs)==1 else f"{yrs[0]} – {yrs[-1]}"
     prr=_aprange(l,cur) or _aprange(l,evs)
     catc=''.join(f"<span class=\"chip\">{esc(c)}</span>" for c in cats)
-    foot_h=(f'<section class="sec"><h2>{t["a_foot_h"]}</h2><div class="jj">'
+    foot_h=(f'<section class="sec" id="jejak"><h2>{t["a_foot_h"]}</h2><div class="jj">'
             +(f'<div class="jj-c jj-w"><h3>{t["a_foot_city"]}</h3><ul class="jj-b">{bars}</ul></div>' if bars else "")
             +f'<div class="jj-c"><h3>{t["a_foot_cat"]}</h3><div class="hinfo">{catc}</div><p class="jj-s">{esc(t["a_foot_span"].format(a=span))}</p></div>'
             +(f'<div class="jj-c"><h3>{t["a_foot_price"]}</h3><p class="jj-p">{esc(prr)}</p></div>' if prr else "")+'</div></section>')
     rl=_arelated(a,comp)
     relh=(f'<section class="sec"><h2>{t["a_rel_h"]}</h2><div class="rel">'+"".join(f'<a class="rc" href="{esc(b["slug"])}"><span class="mi" style="--h:{sum(map(ord,b["slug"]))%360}" aria-hidden="true">{esc(_ainitials(b["name"]))}</span><span><strong>{esc(b["name"])}</strong><small>{esc(t["a_rel_why"].format(c=c))}</small></span></a>' for b,c in rl)+'</div></section>') if rl else ""
-    up_h=(f'<section class="sec" id="sec-up"{"" if cur else " hidden"}><h2>{t["a_up"]} <em id="n-up">{len(cur)}</em><span class="pill st-{_ast(nxe) if nxe else "none"}" id="pill">{esc(_alabel(l,_ast(nxe),nxe) if nxe else t["a_nosched"])}</span></h2>'
-          f'<ul class="evl" id="up">{cards(cur)}</ul>{all_btn("up-all",len(cur))}{cta}</section>')
+    lst=cur[1:] if nxe else cur
+    up_h=(f'<section class="sec" id="sec-up"{"" if lst else " hidden"}><h2>{t["a_up"]} <em id="n-up">{len(cur)}</em></h2>'
+          f'<ul class="evl" id="up">{cards(lst)}</ul>{all_btn("up-all",len(lst))}</section>')
     noup=f'<p class="noup" id="noup"{" hidden" if cur else ""}>{esc(t["a_qnone"].format(a=nm))}</p>'
     pa_h=(f'<section class="sec" id="sec-pa"{"" if pa else " hidden"}><details class="more"{" open" if not cur else ""}><summary>{t["a_past"]} <em id="n-pa">{len(pa)}</em></summary>'
           f'<ul class="evl" id="pa">{cards(pa)}</ul>{all_btn("pa-all",len(pa))}</details></section>')
@@ -241,6 +243,8 @@ def artist_page(l,a):
           f'<div class="who"><p class="eyebrow">{esc(t["a_role"])}</p><h1>{esc(nm)}</h1><div class="hinfo" id="hinfo" hidden></div><p class="cred" id="hcred" hidden></p><div class="hact">{SHARE_BTN.format(l=esc(t["a_share"]),c=esc(t["a_copied"]))}</div></div>'
           f'<div class="hlinks" id="hlinks" role="list" hidden></div></section>')
     nco=len({_akey(n) for x in evs for n in split_lineup(x.get("lineup") or "")}-{_akey(nm)})
+    jt="#nx" if nxe else ("#sec-pa" if pa else "#noup")
+    jump=(f'<nav class="jump" aria-label="{esc(t["a_j_aria"])}"><div>'+"".join(f'<a href="{h}" id="{i}"{" hidden" if i=="j-p" else ""}>{esc(n)}</a>' for h,n,i in ((jt,t["a_j_sched"],"j-s"),("#prof",t["a_j_prof"],"j-p"),("#jejak",t["a_j_foot"],"j-f"),("#faq",t["a_j_faq"],"j-q")))+'</div></nav>')
     stats=(f'<dl class="stats"><div><dd>{len(evs)}</dd> <dt>{t["a_stat_total"]}</dt></div>'
            f'<div><dd id="st-up">{len(cur)}</dd> <dt>{t["a_stat_up"]}</dt></div>'
            f'<div><dd>{len(cities)}</dd> <dt>{t["a_stat_city"]}</dt></div>'
@@ -257,7 +261,7 @@ def artist_page(l,a):
     if pe: qa.append((t["a_f_price"].format(a=nm),t["a_f_price_a"].format(t=_atitle(l,pe),p=_aprice(pe))))
     qa.append((t["a_f_count"].format(a=nm),t["a_f_count_a"].format(a=nm,n=len(evs),u=len(cur),p=len(pa))))
     if comp: qa.append((t["a_f_with"].format(a=nm),t["a_f_with_a"].format(x=", ".join(b["name"] for b,_ in comp[:5]))))
-    faq=f'<section class="sec"><h2>{t["a_faq_h"]}</h2><div class="faq">'+"".join(f'<details{" open" if i==0 else ""}><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for i,(q,ans) in enumerate(qa))+"</div></section>"
+    faq=f'<section class="sec" id="faq"><h2>{t["a_faq_h"]}</h2><div class="faq">'+"".join(f'<details{" open" if i==0 else ""}><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for i,(q,ans) in enumerate(qa))+"</div></section>"
     # ---- data terstruktur ----
     ld={"@context":"https://schema.org","@type":"PerformingGroup","name":nm,"url":u,"inLanguage":l,"event":[_aevent_ld(l,x,nm) for x in (cur+pa)[:12]]}
     bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
@@ -266,7 +270,7 @@ def artist_page(l,a):
         {"@type":"ListItem","position":3,"name":nm,"item":u}]}
     fld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":ans}} for q,ans in qa]}
     ogd=desc[:200]; ogi=f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"
-    data=" ".join(f'data-{k}="{esc(v)}"' for k,v in (("l-ended",t["a_ended"]),("l-live",t["a_live"]),("l-today",t["a_today"]),("l-tmrw",t["a_tmrw"]),("l-in",t["a_in"]),("l-none",t["a_nosched"]),("l-lead",t["a_next"]),("l-none2",t["a_none"]),("l-all",t["a_all_ev"]),("l-less",t["a_less_ev"])))
+    data=" ".join(f'data-{k}="{esc(v)}"' for k,v in (("l-ended",t["a_ended"]),("l-live",t["a_live"]),("l-today",t["a_today"]),("l-tmrw",t["a_tmrw"]),("l-in",t["a_in"]),("l-none",t["a_nosched"]),("l-lead",t["a_next"]),("l-none2",t["a_none"]),("l-all",t["a_all_ev"]),("l-less",t["a_less_ev"]),("l-more",t["a_more_links"])))
     return f"""<!DOCTYPE html>
 <html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)} | GoWithDME</title><meta name="description" content="{esc(desc[:300])}">
@@ -281,7 +285,7 @@ def artist_page(l,a):
 {site_bar(l,f'../{o}/{esc(a["slug"])}')}
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
 <main id="m" data-slug="{esc(a['slug'])}" {data}>
-{hero}{stats}{nxh}{up_h}{noup}{pa_h}{prof_h}{foot_h}{withh}{relh}{faq}
+{hero}{jump}{stats}{nxh}{up_h}{noup}{pa_h}{prof_h}{foot_h}{withh}{relh}{faq}
 <footer class="foot"><p>{t["note"]}</p><p>{t["a_upd"].format(d=fdate(l,_NOW))} · <a href="./">{t["a_all"]}</a></p></footer>
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
@@ -290,6 +294,8 @@ TX["id"].update({"a_theme":"Ganti tema terang/gelap","a_cta_teman":"Cari teman n
 TX["en"].update({"a_theme":"Switch light/dark theme","a_cta_teman":"Find a buddy for {a}","a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Trending Artists","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
 TX["id"].update({"a_bill":"Bersama {x}","a_stat_co":"Rekan satu panggung","a_foot_h":"Jejak panggung","a_foot_city":"Kota paling sering","a_foot_cat":"Jenis acara","a_foot_price":"Kisaran harga tiket","a_foot_span":"Tercatat di GoWithDME: {a}","a_free":"Gratis","a_rel_h":"Artis lain yang mungkin kamu suka","a_rel_why":"Juga tampil di {c}"})
 TX["en"].update({"a_bill":"With {x}","a_stat_co":"Co-performers","a_foot_h":"Stage footprint","a_foot_city":"Most-played cities","a_foot_cat":"Event types","a_foot_price":"Ticket price range","a_foot_span":"On GoWithDME: {a}","a_free":"Free","a_rel_h":"You might also like","a_rel_why":"Also playing in {c}"})
+TX["id"].update({"a_cal":"Tambah ke kalender","a_j_aria":"Lompat ke bagian","a_j_sched":"Jadwal","a_j_prof":"Profil","a_j_foot":"Jejak","a_j_faq":"FAQ","a_more_links":"Tautan lainnya"})
+TX["en"].update({"a_cal":"Add to calendar","a_j_aria":"Jump to section","a_j_sched":"Schedule","a_j_prof":"Profile","a_j_foot":"Footprint","a_j_faq":"FAQ","a_more_links":"More links"})
 def _rp(n): return "Rp"+f"{n:,}".replace(",",".")
 def _aprange(l,xs):
     ps=[p for x in xs for p in _parse_prices(x.get("price_label"))]
