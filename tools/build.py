@@ -290,8 +290,8 @@ def artist_page(l,a):
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
 # ---- indeks artis (/<bahasa>/): grid kartu + cari, filter huruf, urutan. CSS/JS ada di src/artists-index.css dan .js, di-inline ke halaman ini saja (CSS global tidak tersentuh) ----
-TX["id"].update({"a_theme":"Ganti tema terang/gelap","a_cta_teman":"Cari teman nonton {a}","a_count1":"{n} event","a_more":"Tampilkan {n} lagi","a_showing":"Menampilkan {a} dari {b}","a_has_up":"Ada jadwal","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Paling Sering Manggung","a_trend_d":"Nama yang paling sering muncul di line-up.","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
-TX["en"].update({"a_theme":"Switch light/dark theme","a_cta_teman":"Find a buddy for {a}","a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Most on Stage","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
+TX["id"].update({"a_theme":"Ganti tema terang/gelap","a_cta_teman":"Cari teman nonton {a}","a_count1":"{n} event","a_more":"Tampilkan {n} lagi","a_showing":"Menampilkan {a} dari {b}","a_has_up":"Ada jadwal","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Paling Sering Manggung","a_trend_d":"Nama dengan event mendatang terbanyak di line-up.","a_up_s":"mendatang","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
+TX["en"].update({"a_theme":"Switch light/dark theme","a_cta_teman":"Find a buddy for {a}","a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Most on Stage","a_trend_d":"Names in the most upcoming line-ups.","a_up_s":"upcoming","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
 TX["id"].update({"a_bill":"Bersama {x}","a_stat_co":"Rekan satu panggung","a_foot_h":"Jejak panggung","a_foot_city":"Kota paling sering","a_foot_cat":"Jenis acara","a_foot_price":"Kisaran harga tiket","a_foot_span":"Tercatat di GoWithDME: {a}","a_free":"Gratis","a_rel_h":"Artis lain yang mungkin kamu suka","a_rel_why":"Juga tampil di {c}"})
 TX["en"].update({"a_bill":"With {x}","a_stat_co":"Co-performers","a_foot_h":"Stage footprint","a_foot_city":"Most-played cities","a_foot_cat":"Event types","a_foot_price":"Ticket price range","a_foot_span":"On GoWithDME: {a}","a_free":"Free","a_rel_h":"You might also like","a_rel_why":"Also playing in {c}"})
 TX["id"].update({"a_cal":"Tambah ke kalender","a_j_aria":"Lompat ke bagian","a_j_sched":"Jadwal","a_j_prof":"Profil","a_j_foot":"Jejak","a_j_faq":"FAQ","a_more_links":"Tautan lainnya"})
@@ -331,10 +331,11 @@ _PIN='<span class="ct"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidd
 def _aletter(n):
     m=re.search(r"[A-Z0-9]",_ud.normalize("NFKD",n).encode("ascii","ignore").decode().upper())
     return m.group() if m and m.group().isalpha() else "#"
+def _nup(a): return sum(1 for x in a["events"] if (x.get("end_date") or x["event_date"])[:10]>=_NOW)  # event belum selesai (satu event dihitung sekali)
 def _hasup(a): return any((x.get("end_date") or x["event_date"])[:10]>=_NOW for x in a["events"])
 def _axcard(l,a,rank=0,dup=False):
     # rank>0: kartu Trending (besar). dup: salinan Trending di grid utama (disembunyikan CSS saat tampilan awal).
-    t=TX[l]; n=len(a["events"]); nm=esc(a["name"]); sl=esc(a["slug"])
+    t=TX[l]; n=len(a["events"]); nm=esc(a["name"]); sl=esc(a["slug"]); nu=_nup(a)
     up=sorted([x for x in a["events"] if (x.get("end_date") or x["event_date"])[:10]>=_NOW],key=lambda x:x["event_date"])[:2]
     def row(x):
         tt=_atitle(l,x); sd=x["event_date"][:10]; ed=_aend(x); d1=int(sd[8:10]); mo=MON[l][int(sd[5:7])-1]
@@ -346,7 +347,7 @@ def _axcard(l,a,rank=0,dup=False):
     btn=f'<a class="ax-b" href="{sl}" aria-label="{esc(t["a_view_l"].format(a=a["name"]))}">{t["a_view"]}</a>'
     name=f'<h3 class="ax-n"><a href="{sl}">{nm}</a></h3>'
     if rank:
-        k=f'<p class="ax-k"><b>{n}</b> {t["a_count"].format(n="").strip()}</p>'
+        k=f'<p class="ax-k"><b>{nu}</b> {t["a_count"].format(n="").strip()} {t["a_up_s"]}</p>'  # Trending = event mendatang, sama dengan "Paling sering manggung" di beranda situs utama
         hue=sum(map(ord,a["slug"]))%360  # warna inisial sama dengan avatar di halaman artis
         av=f'<span class="ax-av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(a["name"]))}</span>'
         return f'<li class="ax-t" data-slug="{sl}"><div class="ax-top"><span class="ax-rk">#{rank}</span>{k}</div><div class="ax-id">{av}{name}</div>{evs}{btn}</li>'
@@ -370,8 +371,9 @@ def artist_index(l):
     o="en" if l=="id" else "id"; t=TX[l]; u=f"{BASE}/{l}/"; sbu,sbk=_sbcfg()
     items=sorted(ARTISTS.values(),key=lambda a:(-len(a["events"]),not _hasup(a),a["name"].lower()))  # jumlah event sama -> yang punya jadwal mendatang lebih dulu
     letters=sorted({_aletter(a["name"]) for a in items},key=lambda c:(c!="#",c))
-    trend="".join(_axcard(l,a,i+1) for i,a in enumerate(items[:3]))
-    cards="".join(_axcard(l,a,0,i<3) for i,a in enumerate(items))
+    top3=sorted(items,key=lambda a:(-_nup(a),-len(a["events"]),a["name"].lower()))[:3]  # sama dengan beranda: event mendatang terbanyak, lalu total
+    trend="".join(_axcard(l,a,i+1) for i,a in enumerate(top3))
+    cards="".join(_axcard(l,a,0,any(a is x for x in top3)) for a in items)
     chips=f'<button type="button" data-l="" aria-pressed="true">{t["a_all_l"]}</button>'+"".join(f'<button type="button" data-l="{c}" aria-pressed="false">{c}</button>' for c in letters)
     return f"""<!DOCTYPE html>
 <html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
