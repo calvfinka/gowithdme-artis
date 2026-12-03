@@ -8,6 +8,7 @@
 import os,re,json,time,html as _h
 from datetime import date as _date, datetime as _dtm, timezone as _tzm, timedelta as _tdm
 import unicodedata as _ud
+import urllib.parse as _up
 ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
 # Alamat situs ini (canonical, hreflang, sitemap) dan situs utama (halaman event, poster, gambar pratinjau).
 # Untuk uji lokal:  GWM_SITE=http://localhost:8000 python3 tools/build.py
@@ -289,9 +290,13 @@ def artist_page(l,a):
 <footer class="foot"><p>{t["note"]}</p><p>{t["a_upd"].format(d=fdate(l,_NOW))} · <a href="./">{t["a_all"]}</a></p></footer>
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
+TX["id"].update({"rk_t":"Artis Paling Sering Manggung","rk_d":"Peringkat artis dengan jadwal manggung terbanyak di event mendatang di Indonesia, diperbarui otomatis dari line-up event di GoWithDME.","rk_intro":"{a} artis dengan jadwal terbanyak, tampil di {e} event mendatang di {c} kota.","rk_ev":"{n} event","rk_city":"{n} kota","rk_next":"Berikutnya","rk_wa":"WhatsApp","rk_wa_t":"Artis paling sering manggung di Indonesia (GoWithDME):","rk_all":"Lihat peringkat lengkap","rk_note":"Peringkat dihitung dari berapa kali nama artis muncul di line-up event yang belum berakhir. Ini bukan data popularitas atau streaming, dan line-up bisa berubah sewaktu-waktu."})
+TX["en"].update({"rk_t":"Artists Most on Stage","rk_d":"Ranking of artists with the most upcoming performances at events in Indonesia, updated automatically from event line-ups on GoWithDME.","rk_intro":"{a} artists with the most dates, playing {e} upcoming events across {c} cities.","rk_ev":"{n} events","rk_city":"{n} cities","rk_next":"Next","rk_wa":"WhatsApp","rk_wa_t":"Artists most on stage in Indonesia (GoWithDME):","rk_all":"See the full ranking","rk_note":"The ranking counts how often an artist appears in the line-up of events that have not ended. It is not popularity or streaming data, and line-ups can change at any time."})
+RK_SLUG={"id":"paling-sering-manggung","en":"most-on-stage"}
+
 # ---- indeks artis (/<bahasa>/): grid kartu + cari, filter huruf, urutan. CSS/JS ada di src/artists-index.css dan .js, di-inline ke halaman ini saja (CSS global tidak tersentuh) ----
-TX["id"].update({"a_theme":"Ganti tema terang/gelap","a_cta_teman":"Cari teman nonton {a}","a_count1":"{n} event","a_more":"Tampilkan {n} lagi","a_showing":"Menampilkan {a} dari {b}","a_has_up":"Ada jadwal","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Paling Sering Manggung","a_trend_d":"Nama dengan event mendatang terbanyak di line-up.","a_up_s":"mendatang","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
-TX["en"].update({"a_theme":"Switch light/dark theme","a_cta_teman":"Find a buddy for {a}","a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Most on Stage","a_trend_d":"Names in the most upcoming line-ups.","a_up_s":"upcoming","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
+TX["id"].update({"a_theme":"Ganti tema terang/gelap","a_cta_teman":"Cari teman nonton {a}","a_count1":"{n} event","a_more":"Tampilkan {n} lagi","a_showing":"Menampilkan {a} dari {b}","a_has_up":"Ada jadwal","a_search":"Cari artis...","a_search_l":"Cari artis","a_trend_h":"Paling Sering Manggung","a_trend_d":"Nama yang paling sering muncul di line-up.","a_sort":"Urutkan","a_sort_e":"Event Terbanyak","a_sort_a":"A-Z","a_letter":"Filter berdasarkan huruf","a_all_l":"Semua","a_view":"Lihat Event","a_view_l":"Lihat event {a}","a_noup":"Belum ada jadwal mendatang","a_found1":"1 artis","a_foundn":"{n} artis","a_empty":"Tidak ada artis yang cocok.","a_reset":"Hapus filter","a_intro":"{n} artis dan pengisi acara konser dan festival di seluruh Indonesia."})
+TX["en"].update({"a_theme":"Switch light/dark theme","a_cta_teman":"Find a buddy for {a}","a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Most on Stage","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
 TX["id"].update({"a_bill":"Bersama {x}","a_stat_co":"Rekan satu panggung","a_foot_h":"Jejak panggung","a_foot_city":"Kota paling sering","a_foot_cat":"Jenis acara","a_foot_price":"Kisaran harga tiket","a_foot_span":"Tercatat di GoWithDME: {a}","a_free":"Gratis","a_rel_h":"Artis lain yang mungkin kamu suka","a_rel_why":"Juga tampil di {c}"})
 TX["en"].update({"a_bill":"With {x}","a_stat_co":"Co-performers","a_foot_h":"Stage footprint","a_foot_city":"Most-played cities","a_foot_cat":"Event types","a_foot_price":"Ticket price range","a_foot_span":"On GoWithDME: {a}","a_free":"Free","a_rel_h":"You might also like","a_rel_why":"Also playing in {c}"})
 TX["id"].update({"a_cal":"Tambah ke kalender","a_j_aria":"Lompat ke bagian","a_j_sched":"Jadwal","a_j_prof":"Profil","a_j_foot":"Jejak","a_j_faq":"FAQ","a_more_links":"Tautan lainnya"})
@@ -331,11 +336,10 @@ _PIN='<span class="ct"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidd
 def _aletter(n):
     m=re.search(r"[A-Z0-9]",_ud.normalize("NFKD",n).encode("ascii","ignore").decode().upper())
     return m.group() if m and m.group().isalpha() else "#"
-def _nup(a): return sum(1 for x in a["events"] if (x.get("end_date") or x["event_date"])[:10]>=_NOW)  # event belum selesai (satu event dihitung sekali)
 def _hasup(a): return any((x.get("end_date") or x["event_date"])[:10]>=_NOW for x in a["events"])
 def _axcard(l,a,rank=0,dup=False):
     # rank>0: kartu Trending (besar). dup: salinan Trending di grid utama (disembunyikan CSS saat tampilan awal).
-    t=TX[l]; n=len(a["events"]); nm=esc(a["name"]); sl=esc(a["slug"]); nu=_nup(a)
+    t=TX[l]; n=len(a["events"]); nm=esc(a["name"]); sl=esc(a["slug"])
     up=sorted([x for x in a["events"] if (x.get("end_date") or x["event_date"])[:10]>=_NOW],key=lambda x:x["event_date"])[:2]
     def row(x):
         tt=_atitle(l,x); sd=x["event_date"][:10]; ed=_aend(x); d1=int(sd[8:10]); mo=MON[l][int(sd[5:7])-1]
@@ -347,7 +351,7 @@ def _axcard(l,a,rank=0,dup=False):
     btn=f'<a class="ax-b" href="{sl}" aria-label="{esc(t["a_view_l"].format(a=a["name"]))}">{t["a_view"]}</a>'
     name=f'<h3 class="ax-n"><a href="{sl}">{nm}</a></h3>'
     if rank:
-        k=f'<p class="ax-k"><b>{nu}</b> {t["a_count"].format(n="").strip()} {t["a_up_s"]}</p>'  # Trending = event mendatang, sama dengan "Paling sering manggung" di beranda situs utama
+        k=f'<p class="ax-k"><b>{n}</b> {t["a_count"].format(n="").strip()}</p>'
         hue=sum(map(ord,a["slug"]))%360  # warna inisial sama dengan avatar di halaman artis
         av=f'<span class="ax-av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(a["name"]))}</span>'
         return f'<li class="ax-t" data-slug="{sl}"><div class="ax-top"><span class="ax-rk">#{rank}</span>{k}</div><div class="ax-id">{av}{name}</div>{evs}{btn}</li>'
@@ -371,9 +375,9 @@ def artist_index(l):
     o="en" if l=="id" else "id"; t=TX[l]; u=f"{BASE}/{l}/"; sbu,sbk=_sbcfg()
     items=sorted(ARTISTS.values(),key=lambda a:(-len(a["events"]),not _hasup(a),a["name"].lower()))  # jumlah event sama -> yang punya jadwal mendatang lebih dulu
     letters=sorted({_aletter(a["name"]) for a in items},key=lambda c:(c!="#",c))
-    top3=sorted(items,key=lambda a:(-_nup(a),-len(a["events"]),a["name"].lower()))[:3]  # sama dengan beranda: event mendatang terbanyak, lalu total
-    trend="".join(_axcard(l,a,i+1) for i,a in enumerate(top3))
-    cards="".join(_axcard(l,a,0,any(a is x for x in top3)) for a in items)
+    trend="".join(_axcard(l,a,i+1) for i,a in enumerate(items[:3]))
+    rk_link=f'<p class="rk-note"><a href="{RK_SLUG[l]}">{t["rk_all"]} →</a></p>' if RK_ON else ""
+    cards="".join(_axcard(l,a,0,i<3) for i,a in enumerate(items))
     chips=f'<button type="button" data-l="" aria-pressed="true">{t["a_all_l"]}</button>'+"".join(f'<button type="button" data-l="{c}" aria-pressed="false">{c}</button>' for c in letters)
     return f"""<!DOCTYPE html>
 <html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -390,12 +394,72 @@ def artist_index(l):
 <label class="ax-search"><span class="ax-sr">{t["a_search_l"]}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="ax-q" type="search" placeholder="{esc(t["a_search"])}" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
 <div class="ax-opts"><div class="ax-sort" role="group" aria-label="{t["a_sort"]}"><button type="button" data-s="e" aria-pressed="true">{t["a_sort_e"]}</button><button type="button" data-s="a" aria-pressed="false">{t["a_sort_a"]}</button></div><button type="button" class="ax-tg" id="ax-up" aria-pressed="false">{t["a_has_up"]}</button></div>
 </div><div class="ax-az" role="group" aria-label="{t["a_letter"]}">{chips}</div></div>
-<section class="ax-trend" aria-labelledby="ax-th"><div class="ax-h"><h2 id="ax-th">{t["a_trend_h"]}</h2><p>{t["a_trend_d"]}</p></div><ul class="ax-tr">{trend}</ul></section>
+<section class="ax-trend" aria-labelledby="ax-th"><div class="ax-h"><h2 id="ax-th">{t["a_trend_h"]}</h2><p>{t["a_trend_d"]}</p></div><ul class="ax-tr">{trend}</ul>{rk_link}</section>
 <section aria-labelledby="ax-ah"><div class="ax-h"><h2 id="ax-ah">{t["a_all"]}</h2><p id="ax-count" aria-live="polite">{t["a_foundn"].format(n=len(items)-3)}</p></div>
 <ul class="ax-grid">{cards}</ul>
 <div class="ax-foot" id="ax-foot" hidden><p id="ax-info" aria-live="polite"></p><button type="button" id="ax-more"></button></div>
 <div class="ax-empty" id="ax-empty" hidden><p>{t["a_empty"]}</p><button type="button" id="ax-reset">{t["a_reset"]}</button></div></section>
 </div><script>{_read_src("artists-index.js")}</script></body></html>
+"""
+def _rk_items(min_up=2,limit=30):
+    out=[]
+    for a in ARTISTS.values():
+        up=sorted([x for x in a["events"] if (x.get("end_date") or x["event_date"])[:10]>=_NOW],key=lambda x:x["event_date"])
+        if len(up)<min_up: continue
+        cities=[]
+        for x in up:
+            c=(x.get("city") or "").strip()
+            if c and c not in cities: cities.append(c)
+        out.append({"a":a,"up":up,"cities":cities})
+    out.sort(key=lambda r:(-len(r["up"]),-len(r["cities"]),r["a"]["name"].lower()))
+    return out[:limit]
+RK=_rk_items()
+RK_ON=len(RK)>=3  # kurang dari 3 artis memenuhi: halaman tidak dibuat (tipis), tautan dan sitemap ikut ditiadakan
+for _l in RK_SLUG.values(): assert _l not in _used,"slug artis bentrok dengan halaman peringkat: "+_l
+RK_CSS=_read_src("ranking.css")
+RK_JS=("(function(){var b=document.getElementById('rk-sh');if(!b)return;b.hidden=false;var u=location.href.split('#')[0],t=document.title;"
+ "b.addEventListener('click',function(){if(navigator.share){navigator.share({title:t,url:u}).catch(function(){});return}"
+ "var d=function(){var o=b.textContent;b.textContent=b.dataset.ok;setTimeout(function(){b.textContent=o},1800)};"
+ "if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(d,function(){});else{var i=document.createElement('input');i.value=u;document.body.appendChild(i);i.select();try{document.execCommand('copy');d()}catch(e){}document.body.removeChild(i)}})})();")
+def ranking_page(l):
+    o="en" if l=="id" else "id"; t=TX[l]; u=f"{BASE}/{l}/{RK_SLUG[l]}"
+    tot=len({x["slug"] for r in RK for x in r["up"]}); cs={c for r in RK for c in r["cities"]}  # event unik (satu event bisa memuat banyak artis)
+    intro=t["rk_intro"].format(a=len(RK),e=tot,c=len(cs))
+    def row(i,r):
+        a=r["a"]; n=len(r["up"]); k=len(r["cities"]); x=r["up"][0]
+        sd=x["event_date"][:10]; pin=f' · {esc(x["city"].strip())}' if (x.get("city") or "").strip() else ""
+        cl=esc(", ".join(r["cities"][:6]))+(" …" if k>6 else "")
+        return (f'<li><span class="rk-n">{i}</span><div><h2 class="rk-t"><a href="{esc(a["slug"])}">{esc(a["name"])}</a></h2>'
+                f'<p class="rk-m">{t["rk_ev"].format(n=n)} · {t["rk_city"].format(n=k)}</p>'
+                f'<p class="rk-c">{cl}</p>'
+                f'<p class="rk-x"><b>{t["rk_next"]}:</b> {fdate(l,sd)}{pin} · <a href="{MAIN}/{l}/e/{esc(x["slug"])}">{esc(_atitle(l,x))}</a></p></div></li>')
+    rows="".join(row(i+1,r) for i,r in enumerate(RK))
+    wa="https://wa.me/?text="+_up.quote(f'{t["rk_wa_t"]} {u}')
+    ld={"@context":"https://schema.org","@type":"CollectionPage","name":t["rk_t"],"description":t["rk_d"],"url":u,"inLanguage":l,
+        "mainEntity":{"@type":"ItemList","numberOfItems":len(RK),"itemListOrder":"https://schema.org/ItemListOrderDescending",
+        "itemListElement":[{"@type":"ListItem","position":i+1,"name":r["a"]["name"],"url":f"{BASE}/{l}/{r['a']['slug']}"} for i,r in enumerate(RK)]}}
+    bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"GoWithDME","item":f"{MAIN}/{l}/"},
+        {"@type":"ListItem","position":2,"name":t["a_index_t"],"item":f"{BASE}/{l}/"},
+        {"@type":"ListItem","position":3,"name":t["rk_t"],"item":u}]}
+    ogi=f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"
+    return f"""<!DOCTYPE html>
+<html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{esc(t["rk_t"])} | GoWithDME</title><meta name="description" content="{esc(t["rk_d"])}">
+<link rel="canonical" href="{u}"><link rel="alternate" hreflang="{l}" href="{u}"><link rel="alternate" hreflang="{o}" href="{BASE}/{o}/{RK_SLUG[o]}"><link rel="alternate" hreflang="x-default" href="{BASE}/id/{RK_SLUG['id']}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="GoWithDME"><meta property="og:locale" content="{"id_ID" if l=="id" else "en_US"}"><meta property="og:url" content="{u}"><meta property="og:title" content="{esc(t["rk_t"])}"><meta property="og:description" content="{esc(t["rk_d"])}"><meta property="og:image" content="{ogi}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{esc(t["rk_t"])}"><meta name="twitter:description" content="{esc(t["rk_d"])}">
+<meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="../js/theme.js?v={VER}"></script>
+<style>{_read_src("artists-index.css")}{HDR_CSS}{RK_CSS}</style>{ldj(ld)}{ldj(bc)}</head>
+<body>{site_bar(l,f'../{o}/{RK_SLUG[o]}')}<main class="ax">
+<nav class="ax-crumb" aria-label="Breadcrumb"><a href="./">{t["a_index_t"]}</a> <span aria-hidden="true">›</span> <span aria-current="page">{esc(t["rk_t"])}</span></nav>
+<h1>{esc(t["rk_t"])}</h1><p class="ax-intro">{esc(intro)}</p>
+<div class="rk-bar"><button type="button" id="rk-sh" data-ok="{esc(t["a_copied"])}" hidden>{t["a_share"]}</button><a href="{esc(wa)}" target="_blank" rel="noopener">{t["rk_wa"]}</a><span class="rk-upd">{t["a_upd"].format(d=fdate(l,_NOW))}</span></div>
+<ol class="rk">{rows}</ol>
+<p class="rk-note">{t["rk_note"]}</p>
+</main><script>{RK_JS}</script></body></html>
 """
 assert "index" not in _used,"ada artis bernama 'Index': slugnya bentrok dengan index.html. Ganti nama di data event atau beri pengecualian di kedua repo."
 HDR_CSS=_read_src("site-header.css"); EV_CSS=_read_src("event-row.css"); ART_CSS=_read_src("artist-page.css"); ART_JS=_read_src("artist-page.js")
@@ -409,6 +473,7 @@ for l in LANGS:
         if f.endswith(".html"): os.remove(f"{d}/{f}")
     for a in ARTISTS.values(): _w(f"{d}/{a['slug']}.html",artist_page(l,a))
     _w(f"{d}/index.html",artist_index(l))
+    if RK_ON: _w(f"{d}/{RK_SLUG[l]}.html",ranking_page(l))
 
 # ---- akar situs: pilih bahasa dari bahasa peramban (localStorage tidak terbagi antar-subdomain) ----
 _CSS=("*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#f5f5f7;color:#1d1d1f;"
@@ -446,6 +511,10 @@ rows=[]
 for l in LANGS:
     alt="".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}/{x}/"/>' for x in LANGS)
     rows.append(f"<url><loc>{BASE}/{l}/</loc>"+(f"<lastmod>{max(_lms)}</lastmod>" if _lms else "")+f"{alt}</url>")
+if RK_ON:
+    _ralt="".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}/{x}/{RK_SLUG[x]}"/>' for x in LANGS)
+    _rlm=max((e.get("created_at") or e["event_date"])[:10] for r in RK for e in r["up"])
+    for l in LANGS: rows.append(f"<url><loc>{BASE}/{l}/{RK_SLUG[l]}</loc><lastmod>{_rlm}</lastmod>{_ralt}</url>")
 for a in ARTISTS.values():
     if all((x.get("end_date") or x["event_date"])[:10]<_OLD for x in a["events"]): continue
     alt="".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}/{x}/{a["slug"]}"/>' for x in LANGS)
