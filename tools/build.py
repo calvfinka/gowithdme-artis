@@ -290,8 +290,8 @@ def artist_page(l,a):
 <footer class="foot"><p>{t["note"]}</p><p>{t["a_upd"].format(d=fdate(l,_NOW))} · <a href="./">{t["a_all"]}</a></p></footer>
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
-TX["id"].update({"rk_t":"Artis Paling Sering Manggung","rk_d":"Peringkat artis dengan jadwal manggung terbanyak di event mendatang di Indonesia, diperbarui otomatis dari line-up event di GoWithDME.","rk_intro":"{a} artis dengan jadwal terbanyak, tampil di {e} event mendatang di {c} kota.","rk_ev":"{n} event","rk_city":"{n} kota","rk_next":"Berikutnya","rk_wa":"WhatsApp","rk_wa_t":"Artis paling sering manggung di Indonesia (GoWithDME):","rk_all":"Lihat peringkat lengkap","rk_note":"Peringkat dihitung dari berapa kali nama artis muncul di line-up event yang belum berakhir. Ini bukan data popularitas atau streaming, dan line-up bisa berubah sewaktu-waktu."})
-TX["en"].update({"rk_t":"Artists Most on Stage","rk_d":"Ranking of artists with the most upcoming performances at events in Indonesia, updated automatically from event line-ups on GoWithDME.","rk_intro":"{a} artists with the most dates, playing {e} upcoming events across {c} cities.","rk_ev":"{n} events","rk_city":"{n} cities","rk_next":"Next","rk_wa":"WhatsApp","rk_wa_t":"Artists most on stage in Indonesia (GoWithDME):","rk_all":"See the full ranking","rk_note":"The ranking counts how often an artist appears in the line-up of events that have not ended. It is not popularity or streaming data, and line-ups can change at any time."})
+TX["id"].update({"rk_t":"Artis Paling Sering Manggung","rk_d":"Peringkat artis dengan jadwal manggung terbanyak di event mendatang di Indonesia, diperbarui otomatis dari line-up event di GoWithDME.","rk_intro":"{a} artis dengan jadwal terbanyak, tampil di {e} event mendatang di {c} kota.","rk_ev":"{n} event","rk_city":"{n} kota","rk_next":"Berikutnya","rk_wa":"WhatsApp","rk_wa_t":"Artis paling sering manggung di Indonesia (event mendatang):","rk_wa_more":"Peringkat lengkap:","rk_all":"Lihat peringkat lengkap","rk_note":"Peringkat dihitung dari berapa kali nama artis muncul di line-up event yang belum berakhir. Ini bukan data popularitas atau streaming, dan line-up bisa berubah sewaktu-waktu."})
+TX["en"].update({"rk_t":"Artists Most on Stage","rk_d":"Ranking of artists with the most upcoming performances at events in Indonesia, updated automatically from event line-ups on GoWithDME.","rk_intro":"{a} artists with the most dates, playing {e} upcoming events across {c} cities.","rk_ev":"{n} events","rk_city":"{n} cities","rk_next":"Next","rk_wa":"WhatsApp","rk_wa_t":"Artists most on stage in Indonesia (upcoming events):","rk_wa_more":"Full ranking:","rk_all":"See the full ranking","rk_note":"The ranking counts how often an artist appears in the line-up of events that have not ended. It is not popularity or streaming data, and line-ups can change at any time."})
 RK_SLUG={"id":"paling-sering-manggung","en":"most-on-stage"}
 
 # ---- indeks artis (/<bahasa>/): grid kartu + cari, filter huruf, urutan. CSS/JS ada di src/artists-index.css dan .js, di-inline ke halaman ini saja (CSS global tidak tersentuh) ----
@@ -417,8 +417,20 @@ RK=_rk_items()
 RK_ON=len(RK)>=3  # kurang dari 3 artis memenuhi: halaman tidak dibuat (tipis), tautan dan sitemap ikut ditiadakan
 for _l in RK_SLUG.values(): assert _l not in _used,"slug artis bentrok dengan halaman peringkat: "+_l
 RK_CSS=_read_src("ranking.css")
+def _rk_card(l):
+    """Kartu og:image 1200x630 berisi 3 artis teratas. Tanpa Pillow -> None (halaman memakai gambar bawaan)."""
+    try: import gen_og_peringkat as _go
+    except Exception: return None
+    t=TX[l]; rows=[(r["a"]["name"],f'{t["rk_ev"].format(n=len(r["up"]))} · {t["rk_city"].format(n=len(r["cities"]))}') for r in RK[:3]]
+    try: return _go.build(ROOT,l,t["rk_t"],rows,t["a_upd"].format(d=fdate(l,_NOW)))
+    except Exception as ex: print("gen_og_peringkat dilewati:",ex); return None
+RK_CARD={l:(_rk_card(l) if RK_ON else None) for l in RK_SLUG}
+def _rk_text(l,u):
+    """Teks bagikan: isi peringkat (3 teratas), bukan sekadar judul, karena angka lebih menarik diketuk."""
+    t=TX[l]; top="\n".join(f'{i+1}. {r["a"]["name"]} ({t["rk_ev"].format(n=len(r["up"]))})' for i,r in enumerate(RK[:3]))
+    return f'{t["rk_wa_t"]}\n{top}\n{t["rk_wa_more"]} {u}'
 RK_JS=("(function(){var b=document.getElementById('rk-sh');if(!b)return;b.hidden=false;var u=location.href.split('#')[0],t=document.title;"
- "b.addEventListener('click',function(){if(navigator.share){navigator.share({title:t,url:u}).catch(function(){});return}"
+ "b.addEventListener('click',function(){if(navigator.share){navigator.share({title:t,text:b.dataset.tx,url:u}).catch(function(){});return}"
  "var d=function(){var o=b.textContent;b.textContent=b.dataset.ok;setTimeout(function(){b.textContent=o},1800)};"
  "if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u).then(d,function(){});else{var i=document.createElement('input');i.value=u;document.body.appendChild(i);i.select();try{document.execCommand('copy');d()}catch(e){}document.body.removeChild(i)}})})();")
 def ranking_page(l):
@@ -434,7 +446,7 @@ def ranking_page(l):
                 f'<p class="rk-c">{cl}</p>'
                 f'<p class="rk-x"><b>{t["rk_next"]}:</b> {fdate(l,sd)}{pin} · <a href="{MAIN}/{l}/e/{esc(x["slug"])}">{esc(_atitle(l,x))}</a></p></div></li>')
     rows="".join(row(i+1,r) for i,r in enumerate(RK))
-    wa="https://wa.me/?text="+_up.quote(f'{t["rk_wa_t"]} {u}')
+    share=_rk_text(l,u); wa="https://wa.me/?text="+_up.quote(share)
     ld={"@context":"https://schema.org","@type":"CollectionPage","name":t["rk_t"],"description":t["rk_d"],"url":u,"inLanguage":l,
         "mainEntity":{"@type":"ItemList","numberOfItems":len(RK),"itemListOrder":"https://schema.org/ItemListOrderDescending",
         "itemListElement":[{"@type":"ListItem","position":i+1,"name":r["a"]["name"],"url":f"{BASE}/{l}/{r['a']['slug']}"} for i,r in enumerate(RK)]}}
@@ -442,12 +454,14 @@ def ranking_page(l):
         {"@type":"ListItem","position":1,"name":"GoWithDME","item":f"{MAIN}/{l}/"},
         {"@type":"ListItem","position":2,"name":t["a_index_t"],"item":f"{BASE}/{l}/"},
         {"@type":"ListItem","position":3,"name":t["rk_t"],"item":u}]}
-    ogi=f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"
+    card=RK_CARD.get(l)
+    ogi=f"{BASE}/og/{card}" if card else f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"
+    ogw='<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if card else ""
     return f"""<!DOCTYPE html>
 <html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(t["rk_t"])} | GoWithDME</title><meta name="description" content="{esc(t["rk_d"])}">
 <link rel="canonical" href="{u}"><link rel="alternate" hreflang="{l}" href="{u}"><link rel="alternate" hreflang="{o}" href="{BASE}/{o}/{RK_SLUG[o]}"><link rel="alternate" hreflang="x-default" href="{BASE}/id/{RK_SLUG['id']}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="GoWithDME"><meta property="og:locale" content="{"id_ID" if l=="id" else "en_US"}"><meta property="og:url" content="{u}"><meta property="og:title" content="{esc(t["rk_t"])}"><meta property="og:description" content="{esc(t["rk_d"])}"><meta property="og:image" content="{ogi}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{esc(t["rk_t"])}"><meta name="twitter:description" content="{esc(t["rk_d"])}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="GoWithDME"><meta property="og:locale" content="{"id_ID" if l=="id" else "en_US"}"><meta property="og:url" content="{u}"><meta property="og:title" content="{esc(t["rk_t"])}"><meta property="og:description" content="{esc(t["rk_d"])}"><meta property="og:image" content="{ogi}">{ogw}<meta name="twitter:card" content="{"summary_large_image" if card else "summary"}"><meta name="twitter:title" content="{esc(t["rk_t"])}"><meta name="twitter:description" content="{esc(t["rk_d"])}"><meta name="twitter:image" content="{ogi}">
 <meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -456,7 +470,7 @@ def ranking_page(l):
 <body>{site_bar(l,f'../{o}/{RK_SLUG[o]}')}<main class="ax">
 <nav class="ax-crumb" aria-label="Breadcrumb"><a href="./">{t["a_index_t"]}</a> <span aria-hidden="true">›</span> <span aria-current="page">{esc(t["rk_t"])}</span></nav>
 <h1>{esc(t["rk_t"])}</h1><p class="ax-intro">{esc(intro)}</p>
-<div class="rk-bar"><button type="button" id="rk-sh" data-ok="{esc(t["a_copied"])}" hidden>{t["a_share"]}</button><a href="{esc(wa)}" target="_blank" rel="noopener">{t["rk_wa"]}</a><span class="rk-upd">{t["a_upd"].format(d=fdate(l,_NOW))}</span></div>
+<div class="rk-bar"><button type="button" id="rk-sh" data-ok="{esc(t["a_copied"])}" data-tx="{esc(share)}" hidden>{t["a_share"]}</button><a href="{esc(wa)}" target="_blank" rel="noopener">{t["rk_wa"]}</a><span class="rk-upd">{t["a_upd"].format(d=fdate(l,_NOW))}</span></div>
 <ol class="rk">{rows}</ol>
 <p class="rk-note">{t["rk_note"]}</p>
 </main><script>{RK_JS}</script></body></html>

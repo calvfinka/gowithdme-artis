@@ -21,6 +21,8 @@ jobs:
         with: {fetch-depth: 0}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
+      - name: Pasang Pillow (kartu pratinjau og:image halaman peringkat)
+        run: pip install --quiet pillow
       - name: Ambil data dan bangun
         run: |
           python3 tools/gen_events.py
