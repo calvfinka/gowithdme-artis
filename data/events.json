@@ -2790,21 +2790,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "nct-wish-face-our-wish-jakarta-2027",
-  "title": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
-  "title_en": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
-  "category": "konser",
-  "venue": "ICE BSD Hall 5",
-  "event_date": "2027-04-10",
-  "end_date": null,
-  "lineup": "NCT WISH",
-  "price_label": null,
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643492809-589012.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-07T05:10:55.990553+00:00",
-  "city": "Tangerang"
- },
- {
   "slug": "tesyafest-vol-4-2027-04-10",
   "title": "Tesyafest Vol. 4",
   "title_en": "Tesyafest Vol. 4",
@@ -2818,6 +2803,21 @@
   "ticket_url": "https://saytix.id/tesyafest/tiket",
   "created_at": "2026-12-10T11:27:44.043393+00:00",
   "city": "Semarang"
+ },
+ {
+  "slug": "nct-wish-face-our-wish-jakarta-2027",
+  "title": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
+  "title_en": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
+  "category": "konser",
+  "venue": "ICE BSD Hall 5",
+  "event_date": "2027-04-10",
+  "end_date": null,
+  "lineup": "NCT WISH",
+  "price_label": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643492809-589012.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-07T05:10:55.990553+00:00",
+  "city": "Tangerang"
  },
  {
   "slug": "soundria-vol-4-batam-2027-04-16",
