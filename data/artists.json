@@ -399,10 +399,6 @@
     "url": "https://x.com/perunggu__"
    },
    {
-    "platform": "x",
-    "url": "https://twitter.com/perunggu__"
-   },
-   {
     "platform": "tiktok",
     "url": "https://tiktok.com/@perunggu"
    },
@@ -453,16 +449,16 @@
     "url": "https://open.spotify.com/artist/3f49JTIdjQTVVx2Y6ifVLc"
    },
    {
-    "platform": "x",
-    "url": "https://twitter.com/dibandaneira"
-   },
-   {
     "platform": "instagram",
     "url": "https://www.instagram.com/bandaneira_official/"
    },
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/us/artist/banda-neira/956115239"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/dibandaneira"
    }
   ]
  },
@@ -606,16 +602,11 @@
    {
     "platform": "tiktok",
     "url": "https://www.tiktok.com/@realityclubofficial"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/search/Reality%20Club"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/search?term=Reality%20Club"
    }
   ]
+ },
+ "ajang-nassar": {
+  "name": "Ajang Nassar"
  },
  "ada-band": {
   "name": "Ada Band",
@@ -635,7 +626,7 @@
    },
    {
     "platform": "x",
-    "url": "https://twitter.com/ADA_INDONESIA"
+    "url": "https://x.com/ADA_INDONESIA"
    }
   ]
  },
@@ -695,6 +686,9 @@
    }
   ]
  },
+ "arief-kaka": {
+  "name": "Arief Kaka"
+ },
  "alkateri": {
   "name": "Alkateri",
   "kota_asal": "Bandung",
@@ -715,6 +709,102 @@
    }
   ]
  },
+ "ndx-aka": {
+  "name": "NDX AKA"
+ },
+ "slo": {
+  "name": "Slo"
+ },
+ "bts": {
+  "name": "BTS"
+ },
+ "ungu": {
+  "name": "UNGU"
+ },
+ "ikeu-kekey-marema": {
+  "name": "Ikeu Kekey Marema"
+ },
+ "wika-salim": {
+  "name": "WIKA SALIM"
+ },
+ "rika-rafika": {
+  "name": "RIKA RAFIKA"
+ },
+ "bian-gindas": {
+  "name": "BIAN GINDAS"
+ },
+ "bungsu-bandung": {
+  "name": "BUNGSU BANDUNG"
+ },
+ "novia-rozma": {
+  "name": "NOVIA ROZMA"
+ },
+ "imeymey": {
+  "name": "Imeymey"
+ },
+ "rya-fitria-kdi": {
+  "name": "Rya Fitria KDI"
+ },
+ "srimega": {
+  "name": "Srimega"
+ },
+ "nina-mincreung": {
+  "name": "Nina Mincreung"
+ },
+ "cheppy-zamani": {
+  "name": "Cheppy Zamani"
+ },
+ "ari-batara": {
+  "name": "Ari Batara"
+ },
+ "rando-sembiring": {
+  "name": "Rando Sembiring"
+ },
+ "abinaya": {
+  "name": "Abinaya"
+ },
+ "della-nalurita": {
+  "name": "Della Nalurita"
+ },
+ "tika-diaz": {
+  "name": "Tika Diaz"
+ },
+ "silvia-makarov": {
+  "name": "Silvia Makarov"
+ },
+ "lina-tespong": {
+  "name": "Lina Tespong"
+ },
+ "sheila-on-7": {
+  "name": "Sheila on 7"
+ },
+ "tigapagi": {
+  "name": "Tigapagi"
+ },
+ "l-arc-en-ciel": {
+  "name": "L'Arc-en-Ciel"
+ },
+ "richie-ren": {
+  "name": "Richie Ren"
+ },
+ "bondan-prakoso": {
+  "name": "Bondan Prakoso"
+ },
+ "flanella": {
+  "name": "Flanella"
+ },
+ "dita-karang": {
+  "name": "Dita Karang"
+ },
+ "weekenders-service-crew": {
+  "name": "Weekenders Service Crew"
+ },
+ "zannetive": {
+  "name": "Zannetive"
+ },
+ "musuffer": {
+  "name": "Musuffer"
+ },
  "slank": {
   "name": "Slank",
   "genre": "Rock",
@@ -732,6 +822,36 @@
    }
   ]
  },
+ "aliong": {
+  "name": "ALIONG"
+ },
+ "perana": {
+  "name": "Perana"
+ },
+ "japa-mantra": {
+  "name": "Japa Mantra"
+ },
+ "horse-shoe": {
+  "name": "Horse Shoe"
+ },
+ "d-aldim": {
+  "name": "D'ALDIM"
+ },
+ "tari-kdi": {
+  "name": "Tari KDI"
+ },
+ "dwi-bintang-pantura": {
+  "name": "Dwi Bintang Pantura"
+ },
+ "rooftop-band": {
+  "name": "Rooftop Band"
+ },
+ "birds-of-tokyo": {
+  "name": "Birds of Tokyo"
+ },
+ "the-rubens": {
+  "name": "The Rubens"
+ },
  "asken": {
   "name": "Asken",
   "links": [
@@ -744,6 +864,9 @@
     "url": "https://music.apple.com/us/artist/asken/264171062"
    }
   ]
+ },
+ "pete-murray": {
+  "name": "Pete Murray"
  },
  "5-seconds-of-summer": {
   "name": "5 Seconds of Summer",
@@ -818,11 +941,6 @@
     "url": "https://open.spotify.com/artist/0f6TyESD8E1mD2oLJ4TGv1"
    }
   ]
- },
- "aliong": {
-  "name": "ALIONG",
-  "kota_asal": "Jakarta",
-  "bio_singkat": "Aliong bekerja sebagai Head IT di FUNGSITAMA CIPTA TEKNOLOGI dan memiliki pengalaman di bidang marketing."
  },
  "alpha-drive-one": {
   "name": "ALPHA DRIVE ONE"
@@ -991,20 +1109,8 @@
   "label": "Anukara",
   "links": [
    {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/muhammadali"
-   },
-   {
-    "platform": "youtube",
-    "url": "https://www.youtube.com/@alitiktokvideo"
-   },
-   {
     "platform": "spotify",
     "url": "https://open.spotify.com/artist/56D2unVPpW8wrlwCDXEW1A"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/faizan-ali/1429551063"
    }
   ]
  },
@@ -1137,10 +1243,6 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/aparatreggaerootss_official"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/roots-radics/2535005"
    },
    {
     "platform": "tiktok",
@@ -2004,10 +2106,6 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/alone_at_last"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/heaven-alone/1689679519"
    }
   ]
  },
