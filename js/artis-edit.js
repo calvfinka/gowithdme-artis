@@ -227,6 +227,7 @@
     var has = rows.length || a.bio_singkat || ph.length || (a.artist_links || []).length || (a.artist_members || []).length || (a.artist_alias || []).length || (a.artist_songs || []).length
       || a.genre || a.kota_asal || a.tahun_aktif_mulai || a.tahun_aktif_selesai;
     heroFill(a, ph); heroInfo(a);
+    var LG = D.getElementById("lengkapi"); if (LG) LG.hidden = !!has;
     ph = ph.filter(function (p) { return !p.is_main; });
     h += '<h2>' + e(T.bio) + "</h2>";
     if (ph.length) {
