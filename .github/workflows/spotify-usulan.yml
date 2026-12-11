@@ -1,0 +1,30 @@
+# Cari kandidat link Spotify artis lewat API resmi Spotify (hanya menghasilkan USULAN, tidak mengubah database).
+# Jalankan manual: Actions > "Usulan Spotify artis" > Run workflow. Hasil: artifact spotify-usulan (spotify_links.sql + spotify_review.csv).
+# Butuh dua secret repo: SPOTIFY_ID dan SPOTIFY_SECRET (buat app gratis di https://developer.spotify.com/dashboard).
+name: Usulan Spotify artis
+on:
+  workflow_dispatch:
+    inputs:
+      jumlah: {description: "Berapa artis (paling sering manggung dulu)", default: "60"}
+permissions:
+  contents: read
+jobs:
+  cari:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Daftar artis tanpa Spotify
+        run: python3 tools/spotify_daftar.py "${{ github.event.inputs.jumlah }}"
+      - name: Cari di Spotify
+        env:
+          SPOTIFY_ID: ${{ secrets.SPOTIFY_ID }}
+          SPOTIFY_SECRET: ${{ secrets.SPOTIFY_SECRET }}
+        run: python3 tools/spotify_cari.py tools/nama.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spotify-usulan
+          path: |
+            spotify_links.sql
+            spotify_review.csv

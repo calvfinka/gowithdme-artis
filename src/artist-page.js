@@ -123,16 +123,27 @@
   /* Pemutar Spotify: link Spotify artis (diisi js/artis-edit.js ke #hlinks dari database) dipakai untuk menyematkan player.
      Browser memblokir audio otomatis tanpa sentuhan, jadi pengunjung cukup menekan play sekali. Tanpa link Spotify artis: tidak tampil. */
   var hl = $("hlinks"), hero = m.querySelector(".hero");
+  var spBusy = false;
   function spotify() {
-    if (!hl || !hero || $("sp")) return;
+    if (!hl || !hero || $("sp") || spBusy) return;
     var a = hl.querySelector('a[href*="open.spotify.com"]'), mt = a && /open\.spotify\.com\/(?:intl-[a-z]+\/)?artist\/([A-Za-z0-9]+)/.exec(a.href);
     if (!mt) return;
-    var dark = document.documentElement.getAttribute("data-theme") === "dark", en = /^en/i.test(document.documentElement.lang);
-    var sec = document.createElement("section"); sec.id = "sp"; sec.className = "sp";
-    var f = document.createElement("iframe");
-    f.src = "https://open.spotify.com/embed/artist/" + mt[1] + "?utm_source=generator" + (dark ? "&theme=0" : "");
-    f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
-    sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
+    function pasang() {
+      if ($("sp")) return;
+      var dark = document.documentElement.getAttribute("data-theme") === "dark", en = /^en/i.test(document.documentElement.lang);
+      var sec = document.createElement("section"); sec.id = "sp"; sec.className = "sp";
+      var f = document.createElement("iframe");
+      f.src = "https://open.spotify.com/embed/artist/" + mt[1] + "?utm_source=generator" + (dark ? "&theme=0" : "");
+      f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
+      sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
+    }
+    /* Cek dulu lewat oEmbed resmi Spotify: bila ID artis tidak ada (404/400) pemutar tidak ditampilkan, daripada pengunjung melihat "Page not found".
+       Gagal jaringan / diblokir -> tetap tampil seperti biasa (hanya penolakan tegas dari Spotify yang menyembunyikan). */
+    if (!window.fetch) { pasang(); return; }
+    spBusy = true;
+    fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent("https://open.spotify.com/artist/" + mt[1])).then(function (r) {
+      spBusy = false; if (r.status === 404 || r.status === 400) return; pasang();
+    }, function () { spBusy = false; pasang(); });
   }
   /* Ikon link: satu per platform (x.com = twitter.com, dst); sisanya disembunyikan di balik tombol "+n". */
   function pkey(a) {
