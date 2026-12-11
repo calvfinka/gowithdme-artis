@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script src="../js/theme.js?v=202612110710"></script>
-<link rel="stylesheet" href="../css/artis-edit.css?v=202612110710">
+<script src="../js/theme.js?v=202612110714"></script>
+<link rel="stylesheet" href="../css/artis-edit.css?v=202612110714">
 <style>/* GoWithDME: halaman artis (/a/<nama>). Di-inline oleh tools/build.py ke halaman artis saja.
    Token warna sama dengan css/style.css; tema mengikuti js/theme.js (data-theme), dengan cadangan prefers-color-scheme. */
 /* Token = nilai EFEKTIF situs utama (css/style.css ditimpa css/portal-pro.css; diukur di browser). Jangan ubah sepihak: samakan dengan situs utama. */
@@ -422,16 +422,27 @@ main>[id]{scroll-margin-top:calc(112px + env(safe-area-inset-top,0px))}
   /* Pemutar Spotify: link Spotify artis (diisi js/artis-edit.js ke #hlinks dari database) dipakai untuk menyematkan player.
      Browser memblokir audio otomatis tanpa sentuhan, jadi pengunjung cukup menekan play sekali. Tanpa link Spotify artis: tidak tampil. */
   var hl = $("hlinks"), hero = m.querySelector(".hero");
+  var spBusy = false;
   function spotify() {
-    if (!hl || !hero || $("sp")) return;
+    if (!hl || !hero || $("sp") || spBusy) return;
     var a = hl.querySelector('a[href*="open.spotify.com"]'), mt = a && /open\.spotify\.com\/(?:intl-[a-z]+\/)?artist\/([A-Za-z0-9]+)/.exec(a.href);
     if (!mt) return;
-    var dark = document.documentElement.getAttribute("data-theme") === "dark", en = /^en/i.test(document.documentElement.lang);
-    var sec = document.createElement("section"); sec.id = "sp"; sec.className = "sp";
-    var f = document.createElement("iframe");
-    f.src = "https://open.spotify.com/embed/artist/" + mt[1] + "?utm_source=generator" + (dark ? "&theme=0" : "");
-    f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
-    sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
+    function pasang() {
+      if ($("sp")) return;
+      var dark = document.documentElement.getAttribute("data-theme") === "dark", en = /^en/i.test(document.documentElement.lang);
+      var sec = document.createElement("section"); sec.id = "sp"; sec.className = "sp";
+      var f = document.createElement("iframe");
+      f.src = "https://open.spotify.com/embed/artist/" + mt[1] + "?utm_source=generator" + (dark ? "&theme=0" : "");
+      f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
+      sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
+    }
+    /* Cek dulu lewat oEmbed resmi Spotify: bila ID artis tidak ada (404/400) pemutar tidak ditampilkan, daripada pengunjung melihat "Page not found".
+       Gagal jaringan / diblokir -> tetap tampil seperti biasa (hanya penolakan tegas dari Spotify yang menyembunyikan). */
+    if (!window.fetch) { pasang(); return; }
+    spBusy = true;
+    fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent("https://open.spotify.com/artist/" + mt[1])).then(function (r) {
+      spBusy = false; if (r.status === 404 || r.status === 400) return; pasang();
+    }, function () { spBusy = false; pasang(); });
   }
   /* Ikon link: satu per platform (x.com = twitter.com, dst); sisanya disembunyikan di balik tombol "+n". */
   function pkey(a) {
@@ -491,4 +502,4 @@ main>[id]{scroll-margin-top:calc(112px + env(safe-area-inset-top,0px))}
       }).catch(function () {});
     });
   }
-})();</script><script src="../js/artis-edit.js?v=202612110710" defer></script></body></html>
+})();</script><script src="../js/artis-edit.js?v=202612110714" defer></script></body></html>
