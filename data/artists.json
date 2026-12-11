@@ -74,9 +74,6 @@
  "epitychia": {
   "name": "Epitychia"
  },
- "falaci": {
-  "name": "Falaci"
- },
  "fazerdaze": {
   "name": "Fazerdaze"
  },
@@ -130,6 +127,19 @@
  },
  "rumah-sakit": {
   "name": "Rumah Sakit"
+ },
+ "falaci": {
+  "name": "Falaci",
+  "genre": "Alternative rock, Elektronik",
+  "kota_asal": "Bogor",
+  "tahun_aktif_mulai": 2025,
+  "bio_singkat": "Falaci adalah trio alternative electronica rock asal Bogor yang memadukan electronic groove dengan alternative rock. Personelnya M. Naufal Dzaky (vokal/synth), Arafat Zawaid (bass), dan Alfian Prasetyo (gitar), yang juga aktif di proyek lain seperti Rrag, Texpack, dan Det-Plag Lust. Mereka memulai karier lewat EP demo \"prototype (demo)\" pada Oktober 2025, lalu merilis single \"Another Cycle\" dan \"Sonder\".",
+  "links": [
+   {
+    "platform": "website",
+    "url": "https://www.ninaprotocol.com/releases/falaci-prototype-demo"
+   }
+  ]
  },
  "avhath": {
   "name": "AVHATH",
@@ -940,14 +950,26 @@
   "kota_asal": "Jakarta",
   "tahun_aktif_mulai": 2016,
   "bio_singkat": "Weird Genius adalah grup produser dan DJ asal Jakarta yang membawakan EDM, synth-pop, dan electropop. Dibentuk pada 2016 dan merilis lagu pertama, \"DPS\", pada 2017. Lagu \"Lathi\" (feat. Sara Fajira, 2020) menjadi hit besar dan memenangkan beberapa penghargaan di AMI Awards ke-23. Pada 2020 mereka diteken label Amerika Astralwerks untuk aktivitas internasional. Album debut mereka, ALBUM., dirilis 30 Oktober 2026 dengan 19 lagu, dan dibawa keliling lewat ALBUM. Tour pada Desember 2026.",
-  "label": "Astralwerks, Universal, Barong Family, Monstercat"
+  "label": "Astralwerks, Universal, Barong Family, Monstercat",
+  "links": [
+   {
+    "platform": "website",
+    "url": "https://orcd.co/wgalbum"
+   }
+  ]
  },
  "dipha-barus": {
   "name": "Dipha Barus",
   "genre": "Elektronik, Dance",
   "kota_asal": "Jakarta",
   "bio_singkat": "Dipha Barus (lahir 4 Januari 1986) adalah DJ, komposer, dan produser musik asal Indonesia. Ia dikenal luas lewat \"No One Can Stop Us\" bersama Kallula (2016) dan sering memadukan instrumen tradisional dengan musik dansa modern. Ia pernah merilis musik lewat Ultra Records, dan kolaborasinya \"Down\" bersama CADE meraih penghargaan AMI.",
-  "label": "Ultra Records"
+  "label": "Ultra Records",
+  "links": [
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/artist/644243050"
+   }
+  ]
  },
  "esoterica-groove": {
   "name": "Esoterica Groove",
@@ -959,7 +981,13 @@
   "genre": "Funkot (Funky Kota), Elektronik",
   "kota_asal": "Yogyakarta",
   "tahun_aktif_mulai": 2018,
-  "bio_singkat": "Prontaxan adalah kolektif seni dan musik elektronik dari Yogyakarta yang memainkan Funkot (Funky Kota), musik dansa elektronik khas Indonesia. Dibentuk pada 2018, mereka dikenal lewat seri mixtape Funkot seperti Rindu Herex dan kolaborasi dengan Efek Rumah Kaca di Synchronize Festival 2019. Tampil di Post Order Party Yogyakarta bersama Hindia pada 29 Januari 2027."
+  "bio_singkat": "Prontaxan adalah kolektif seni dan musik elektronik dari Yogyakarta yang memainkan Funkot (Funky Kota), musik dansa elektronik khas Indonesia. Dibentuk pada 2018, mereka dikenal lewat seri mixtape Funkot seperti Rindu Herex dan kolaborasi dengan Efek Rumah Kaca di Synchronize Festival 2019. Tampil di Post Order Party Yogyakarta bersama Hindia pada 29 Januari 2027.",
+  "links": [
+   {
+    "platform": "website",
+    "url": "https://soundcloud.com/prontaxan-mixtape"
+   }
+  ]
  },
  "kenya": {
   "name": "Kenya"
@@ -1163,6 +1191,31 @@
    }
   ]
  },
+ "alok": {
+  "name": "Alok",
+  "genre": "Dance, House, Electronic",
+  "kota_asal": "Goiânia",
+  "tahun_aktif_mulai": 2004,
+  "label": "UP Club Records",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/all_ok_official"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/intl-vi/artist/4rANZUJ7U477E0bHU8S6ve"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/alok/324709167"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@alok"
+   }
+  ]
+ },
  "akmu": {
   "name": "AKMU",
   "genre": "K-pop, pop folk",
@@ -1192,30 +1245,6 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/auzai_24"
-   }
-  ]
- },
- "alok": {
-  "name": "Alok",
-  "genre": "Dance, House, Electronic",
-  "kota_asal": "Goiânia",
-  "tahun_aktif_mulai": 2004,
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/all_ok_official"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/intl-vi/artist/4rANZUJ7U477E0bHU8S6ve"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/alok/324709167"
-   },
-   {
-    "platform": "youtube",
-    "url": "https://www.youtube.com/@alok"
    }
   ]
  },
