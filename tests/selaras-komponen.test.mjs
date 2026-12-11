@@ -4,7 +4,7 @@ const rd=f=>fs.readFileSync(new URL("../"+f,import.meta.url),"utf8");
 const bp=rd("tools/build.py"), ev=rd("src/event-row.css"), ix=rd("src/artists-index.css"), ap=rd("src/artist-page.css"), hd=rd("src/site-header.css");
 
 test("event-row.css di-inline ke halaman artis DAN indeks (satu sumber gaya kartu event)",()=>{
-  assert.match(bp,/<style>\{ART_CSS\}\{EV_CSS\}\{HDR_CSS\}<\/style>/);
+  assert.match(bp,/<style>\{ART_CSS\}\{EV_CSS\}\{HDR_CSS\}\{FTR_CSS\}<\/style>/);
   assert.match(bp,/artists-index\.css"\)\}\{EV_CSS\}\{HDR_CSS\}/);
   assert.match(bp,/EV_CSS=_read_src\("event-row\.css"\)/);
 });

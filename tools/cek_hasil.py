@@ -20,6 +20,8 @@ for pg in pages:
     if "../../" in s: err.append(f"{pg}: sisa path '../../' dari struktur lama")
     if re.search(r'(?:href|src)="(?:\.\./)?a/',s): err.append(f"{pg}: sisa tautan ke a/")
     if "{{" in s or "@@" in s: err.append(f"{pg}: ada penanda yang belum diganti")
+    if '<footer class="gf"' not in s and "<footer hidden" not in s: err.append(f"{pg}: tidak ada footer terklasifikasi (site_footer)")
+    elif s.count("</footer>")<(2 if pg=="404.html" else 1): err.append(f"{pg}: footer tidak lengkap")
     d=os.path.dirname(pg)
     for kind,u in re.findall(r'<(?:a|link|script|img)\b[^>]*?\b(href|src)="([^"]*)"',s):
         if not u or u.startswith(("http:","https:","mailto:","data:","javascript:","#","//")): continue
