@@ -934,6 +934,36 @@
    }
   ]
  },
+ "weird-genius": {
+  "name": "Weird Genius",
+  "genre": "EDM, Synth-pop, Electropop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Weird Genius adalah grup produser dan DJ asal Jakarta yang membawakan EDM, synth-pop, dan electropop. Dibentuk pada 2016 dan merilis lagu pertama, \"DPS\", pada 2017. Lagu \"Lathi\" (feat. Sara Fajira, 2020) menjadi hit besar dan memenangkan beberapa penghargaan di AMI Awards ke-23. Pada 2020 mereka diteken label Amerika Astralwerks untuk aktivitas internasional. Album debut mereka, ALBUM., dirilis 30 Oktober 2026 dengan 19 lagu, dan dibawa keliling lewat ALBUM. Tour pada Desember 2026.",
+  "label": "Astralwerks, Universal, Barong Family, Monstercat"
+ },
+ "dipha-barus": {
+  "name": "Dipha Barus",
+  "genre": "Elektronik, Dance",
+  "kota_asal": "Jakarta",
+  "bio_singkat": "Dipha Barus (lahir 4 Januari 1986) adalah DJ, komposer, dan produser musik asal Indonesia. Ia dikenal luas lewat \"No One Can Stop Us\" bersama Kallula (2016) dan sering memadukan instrumen tradisional dengan musik dansa modern. Ia pernah merilis musik lewat Ultra Records, dan kolaborasinya \"Down\" bersama CADE meraih penghargaan AMI.",
+  "label": "Ultra Records"
+ },
+ "esoterica-groove": {
+  "name": "Esoterica Groove",
+  "genre": "Elektronik",
+  "bio_singkat": "Esoterica Groove adalah kolektif atau DJ yang tampil di panggung Jakarta 32°C pada Synchronize Fest 2026 (17 Oktober 2026) dan di Pestapora 2026 (26 September 2026). Tampil juga di Post Order Party Jakarta bersama Hindia pada 27 Januari 2027."
+ },
+ "prontaxan": {
+  "name": "Prontaxan",
+  "genre": "Funkot (Funky Kota), Elektronik",
+  "kota_asal": "Yogyakarta",
+  "tahun_aktif_mulai": 2018,
+  "bio_singkat": "Prontaxan adalah kolektif seni dan musik elektronik dari Yogyakarta yang memainkan Funkot (Funky Kota), musik dansa elektronik khas Indonesia. Dibentuk pada 2018, mereka dikenal lewat seri mixtape Funkot seperti Rindu Herex dan kolaborasi dengan Efek Rumah Kaca di Synchronize Festival 2019. Tampil di Post Order Party Yogyakarta bersama Hindia pada 29 Januari 2027."
+ },
+ "kenya": {
+  "name": "Kenya"
+ },
  "alpha-drive-one": {
   "name": "ALPHA DRIVE ONE"
  },
