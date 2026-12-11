@@ -233,3 +233,5 @@ main>[id]{scroll-margin-top:calc(112px + env(safe-area-inset-top,0px))}
 .lg.mo{border:0;cursor:pointer;font:700 11px var(--f);color:var(--mute)}
 .nx-b .cta{margin-top:4px}
 @media print{.jump{display:none}}
+
+.ring{max-width:760px;margin:2px 0 14px;font-size:14px;line-height:1.55;color:var(--mute)}

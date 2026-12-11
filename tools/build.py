@@ -19,6 +19,10 @@ LANGS=["id","en"]
 # tanggal "hari ini" menurut WIB (UTC+7); build di server UTC tidak boleh salah hari antara 00:00-07:00 WIB
 _NOW=os.environ.get("GWM_TODAY") or (_dtm.now(_tzm.utc)+_tdm(hours=7)).date().isoformat()
 EV=[]
+PROF={}   # slug -> profil dari Supabase (data/artists.json, diisi gen_events.py); kosong bila belum ada
+if os.path.exists(ROOT+"/data/artists.json"):
+    try: PROF=json.load(open(ROOT+"/data/artists.json",encoding="utf-8"))
+    except Exception: PROF={}
 if os.path.exists(ROOT+"/data/events.json"):
     EV=[e for e in json.load(open(ROOT+"/data/events.json",encoding="utf-8")) if e.get("slug") and e.get("title") and e.get("event_date")]
 CAT={"id":{"konser":"Konser","pameran":"Pameran","naikgunung":"Naik Gunung","festival":"Festival","komedi":"Komedi","seminar":"Seminar & Konferensi","meetup":"Meetup","lainnya":"Lainnya"},"en":{"konser":"Concert","pameran":"Exhibition","naikgunung":"Hiking","festival":"Festival","komedi":"Comedy","seminar":"Seminars & Conferences","meetup":"Meetup","lainnya":"Other"}}
@@ -263,8 +267,20 @@ def artist_page(l,a):
     qa.append((t["a_f_count"].format(a=nm),t["a_f_count_a"].format(a=nm,n=len(evs),u=len(cur),p=len(pa))))
     if comp: qa.append((t["a_f_with"].format(a=nm),t["a_f_with_a"].format(x=", ".join(b["name"] for b,_ in comp[:5]))))
     faq=f'<section class="sec" id="faq"><h2>{t["a_faq_h"]}</h2><div class="faq">'+"".join(f'<details{" open" if i==0 else ""}><summary>{esc(q)}</summary><p>{esc(ans)}</p></details>' for i,(q,ans) in enumerate(qa))+"</div></section>"
+    # ---- paragraf ringkas (HTML statis): kalimat faktual dari data event + profil yang sudah ada ----
+    pf=PROF.get(a["slug"],{})
+    _tc=[c for c,_ in cities.most_common(3)]
+    ring=t["a_ring"].format(a=nm,n=len(evs),s=span,k=len(cities),c=(t["a_ring_c"].format(c=", ".join(_tc)) if _tc else ""))
+    if pf.get("kota_asal"): ring+=t["a_ring_o"].format(x=pf["kota_asal"])
+    if pf.get("genre"): ring+=t["a_ring_g"].format(x=pf["genre"])
+    ring_h=f'<p class="ring">{esc(ring)}</p>'
     # ---- data terstruktur ----
     ld={"@context":"https://schema.org","@type":"PerformingGroup","name":nm,"url":u,"inLanguage":l,"event":[_aevent_ld(l,x,nm) for x in (cur+pa)[:12]]}
+    ld["description"]=(pf.get("bio_singkat") or ring)[:300]
+    if pf.get("genre"): ld["genre"]=[g.strip() for g in pf["genre"].split(",") if g.strip()][:6]
+    if pf.get("kota_asal"): ld["foundingLocation"]=pf["kota_asal"]
+    _sa=[x["url"] for x in pf.get("links",[]) if x.get("url") and "/search" not in x["url"]]  # tautan pencarian bukan akun resmi
+    if _sa: ld["sameAs"]=_sa[:10]
     bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"GoWithDME","item":f"{MAIN}/{l}/"},
         {"@type":"ListItem","position":2,"name":t["a_all"],"item":f"{BASE}/{l}/"},
@@ -286,7 +302,7 @@ def artist_page(l,a):
 {site_bar(l,f'../{o}/{esc(a["slug"])}')}
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
 <main id="m" data-slug="{esc(a['slug'])}" {data}>
-{hero}{jump}{stats}{nxh}{up_h}{noup}{pa_h}{prof_h}{foot_h}{withh}{relh}{faq}
+{hero}{ring_h}{jump}{stats}{nxh}{up_h}{noup}{pa_h}{prof_h}{foot_h}{withh}{relh}{faq}
 <footer class="foot"><p>{t["note"]}</p><p>{t["a_upd"].format(d=fdate(l,_NOW))} · <a href="./">{t["a_all"]}</a></p></footer>
 </main><script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
@@ -299,6 +315,8 @@ TX["id"].update({"a_theme":"Ganti tema terang/gelap","a_cta_teman":"Cari teman n
 TX["en"].update({"a_theme":"Switch light/dark theme","a_cta_teman":"Find a buddy for {a}","a_count1":"{n} event","a_more":"Show {n} more","a_showing":"Showing {a} of {b}","a_has_up":"Has shows","a_search":"Search artist...","a_search_l":"Search artists","a_trend_h":"Most on Stage","a_trend_d":"The names in the most line-ups.","a_sort":"Sort","a_sort_e":"Most Events","a_sort_a":"A-Z","a_letter":"Filter by letter","a_all_l":"All","a_view":"View Events","a_view_l":"View events for {a}","a_noup":"No upcoming dates yet","a_found1":"1 artist","a_foundn":"{n} artists","a_empty":"No artists match your search.","a_reset":"Clear filters","a_intro":"{n} artists and performers from concerts and festivals across Indonesia."})
 TX["id"].update({"a_bill":"Bersama {x}","a_stat_co":"Rekan satu panggung","a_foot_h":"Jejak panggung","a_foot_city":"Kota paling sering","a_foot_cat":"Jenis acara","a_foot_price":"Kisaran harga tiket","a_foot_span":"Tercatat di GoWithDME: {a}","a_free":"Gratis","a_rel_h":"Artis lain yang mungkin kamu suka","a_rel_why":"Juga tampil di {c}"})
 TX["en"].update({"a_bill":"With {x}","a_stat_co":"Co-performers","a_foot_h":"Stage footprint","a_foot_city":"Most-played cities","a_foot_cat":"Event types","a_foot_price":"Ticket price range","a_foot_span":"On GoWithDME: {a}","a_free":"Free","a_rel_h":"You might also like","a_rel_why":"Also playing in {c}"})
+TX["id"].update({"a_ring":"{a} tercatat tampil di {n} event di GoWithDME ({s}), di {k} kota{c}.","a_ring_c":", antara lain {c}","a_ring_o":" Asal: {x}.","a_ring_g":" Genre: {x}."})
+TX["en"].update({"a_ring":"{a} is listed at {n} events on GoWithDME ({s}), across {k} cities{c}.","a_ring_c":", including {c}","a_ring_o":" From: {x}.","a_ring_g":" Genre: {x}."})
 TX["id"].update({"a_cal":"Tambah ke kalender","a_j_aria":"Lompat ke bagian","a_j_sched":"Jadwal","a_j_prof":"Profil","a_j_foot":"Jejak","a_j_faq":"FAQ","a_more_links":"Tautan lainnya"})
 TX["en"].update({"a_cal":"Add to calendar","a_j_aria":"Jump to section","a_j_sched":"Schedule","a_j_prof":"Profile","a_j_foot":"Footprint","a_j_faq":"FAQ","a_more_links":"More links"})
 def _rp(n): return "Rp"+f"{n:,}".replace(",",".")

@@ -19,3 +19,21 @@ for r in rows:
 os.makedirs(ROOT+"/data",exist_ok=True)
 json.dump(out,open(ROOT+"/data/events.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 print(len(out),"event ->","data/events.json")
+
+# Profil artis (bio, genre, asal, tautan resmi) -> data/artists.json. Dipakai build.py agar info ini ada di HTML statis
+# (terbaca Google tanpa JavaScript). Gagal mengambil tidak menghentikan build: file lama dipertahankan.
+try:
+    qa=urllib.parse.urlencode({"select":"slug,name,genre,kota_asal,tahun_aktif_mulai,tahun_aktif_selesai,bio_singkat,label,artist_links(platform,url,is_primary)","status":"eq.aktif","limit":"3000"},safe="*,().")
+    ra=urllib.request.Request(f"{URL}/rest/v1/artists?{qa}",headers={"apikey":KEY,"Authorization":"Bearer "+KEY})
+    arows=json.load(urllib.request.urlopen(ra,timeout=60))
+    if arows:
+        pf={}
+        for r in arows:
+            ln=[{"platform":x.get("platform"),"url":x.get("url")} for x in (r.pop("artist_links",None) or []) if str(x.get("url") or "").startswith("https://")]
+            d={k:v for k,v in r.items() if k!="slug" and v not in (None,"")}
+            if ln: d["links"]=ln
+            if d: pf[r["slug"]]=d
+        json.dump(pf,open(ROOT+"/data/artists.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
+        print(len(pf),"profil artis ->","data/artists.json")
+except Exception as e:
+    print("peringatan: profil artis tidak diambil, data lama dipakai:",e)
