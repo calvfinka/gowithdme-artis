@@ -423,6 +423,10 @@
    {
     "platform": "website",
     "url": "https://bit.ly/perungguspotify"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0NbKRRBuiIUwS9irPvi7wD"
    }
   ]
  },
