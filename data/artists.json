@@ -995,6 +995,28 @@
  "alpha-drive-one": {
   "name": "ALPHA DRIVE ONE"
  },
+ "anggis-devaki": {
+  "name": "Anggis Devaki",
+  "genre": "Pop",
+  "kota_asal": "Denpasar",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Anggis Devaki adalah penyanyi-penulis lagu asal Denpasar yang lahir pada 28 November 2002. Ia memulai karier musiknya di genre pop sejak tahun 2016.",
+  "label": "HITS Records",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/anggisdevakii"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/anggis-devaki/1475755177"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7lXTU6VtJQWfiN2vuZyzqf"
+   }
+  ]
+ },
  "510": {
   "name": "510",
   "kota_asal": "Bandung",
@@ -1112,9 +1134,6 @@
  "suci-siren": {
   "name": "Suci Siren"
  },
- "anggis-devaki": {
-  "name": "Anggis Devaki"
- },
  "gjls": {
   "name": "GJLS"
  },
@@ -1191,31 +1210,6 @@
    }
   ]
  },
- "alok": {
-  "name": "Alok",
-  "genre": "Dance, House, Electronic",
-  "kota_asal": "Goiânia",
-  "tahun_aktif_mulai": 2004,
-  "label": "UP Club Records",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/all_ok_official"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/intl-vi/artist/4rANZUJ7U477E0bHU8S6ve"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/alok/324709167"
-   },
-   {
-    "platform": "youtube",
-    "url": "https://www.youtube.com/@alok"
-   }
-  ]
- },
  "akmu": {
   "name": "AKMU",
   "genre": "K-pop, pop folk",
@@ -1245,6 +1239,35 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/auzai_24"
+   }
+  ]
+ },
+ "alok": {
+  "name": "Alok",
+  "genre": "Dance, House, Electronic",
+  "kota_asal": "Goiânia",
+  "tahun_aktif_mulai": 2004,
+  "label": "UP Club Records",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/all_ok_official"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/intl-vi/artist/4rANZUJ7U477E0bHU8S6ve"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/alok/324709167"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@alok"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@alokvmenon"
    }
   ]
  },
