@@ -84,7 +84,13 @@
   "name": "GAOR"
  },
  "grrrl-gang": {
-  "name": "Grrrl Gang"
+  "name": "Grrrl Gang",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4GgA61hzcYno3GYTrjhZ6A"
+   }
+  ]
  },
  "hananto": {
   "name": "Hananto"
@@ -1451,7 +1457,13 @@
   ]
  },
  "bigbang": {
-  "name": "BIGBANG"
+  "name": "BIGBANG",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
+   }
+  ]
  },
  "biru-baru": {
   "name": "Biru Baru"
