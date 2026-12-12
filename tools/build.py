@@ -306,8 +306,8 @@ def artist_page(l,a):
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
 <main id="m" data-slug="{esc(a['slug'])}" {data}>
 {hero}{ring_h}{jump}{stats}{nxh}{up_h}{noup}{pa_h}{prof_h}{foot_h}{withh}{relh}{faq}
-</main>
-{site_footer(l)}<script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
+<footer class="foot"><p>{t["note"]}</p><p>{t["a_upd"].format(d=fdate(l,_NOW))} · <a href="./">{t["a_all"]}</a></p></footer>
+</main>{site_footer(l)}<script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
 TX["id"].update({"rk_t":"Artis Paling Sering Manggung","rk_d":"Peringkat artis dengan jadwal manggung terbanyak di event mendatang di Indonesia, diperbarui otomatis dari line-up event di GoWithDME.","rk_intro":"{a} artis dengan jadwal terbanyak, tampil di {e} event mendatang di {c} kota.","rk_ev":"{n} event","rk_city":"{n} kota","rk_next":"Berikutnya","rk_wa":"WhatsApp","rk_wa_t":"Artis paling sering manggung di Indonesia (event mendatang):","rk_wa_more":"Peringkat lengkap:","rk_all":"Lihat peringkat lengkap","rk_note":"Peringkat dihitung dari berapa kali nama artis muncul di line-up event yang belum berakhir. Ini bukan data popularitas atau streaming, dan line-up bisa berubah sewaktu-waktu."})
 TX["en"].update({"rk_t":"Artists Most on Stage","rk_d":"Ranking of artists with the most upcoming performances at events in Indonesia, updated automatically from event line-ups on GoWithDME.","rk_intro":"{a} artists with the most dates, playing {e} upcoming events across {c} cities.","rk_ev":"{n} events","rk_city":"{n} cities","rk_next":"Next","rk_wa":"WhatsApp","rk_wa_t":"Artists most on stage in Indonesia (upcoming events):","rk_wa_more":"Full ranking:","rk_all":"See the full ranking","rk_note":"The ranking counts how often an artist appears in the line-up of events that have not ended. It is not popularity or streaming data, and line-ups can change at any time."})
@@ -320,6 +320,18 @@ TX["id"].update({"a_bill":"Bersama {x}","a_stat_co":"Rekan satu panggung","a_foo
 TX["en"].update({"a_bill":"With {x}","a_stat_co":"Co-performers","a_foot_h":"Stage footprint","a_foot_city":"Most-played cities","a_foot_cat":"Event types","a_foot_price":"Ticket price range","a_foot_span":"On GoWithDME: {a}","a_free":"Free","a_rel_h":"You might also like","a_rel_why":"Also playing in {c}"})
 TX["id"].update({"a_lg_h":"Tentang halaman ini","a_lg_p":"Jadwal dan jumlah event di sini berasal dari line-up yang tercatat di GoWithDME; buka tiap event untuk melihat sumbernya. {a} belum punya bio dan tautan resmi di sini. Kami sengaja tidak menebak akun, karena akun yang keliru lebih merugikan daripada kosong. Kamu bagian dari {a} atau timnya? Lengkapi profil supaya fans menemukan akun yang benar. Perubahan butuh akun GoWithDME dan diperiksa admin sebelum tayang.","a_lg_cta":"Lengkapi profil atau laporkan yang keliru"})
 TX["en"].update({"a_lg_h":"About this page","a_lg_p":"The schedule and event count here come from line-ups listed on GoWithDME; open any event to see its source. {a} has no bio or official links here yet. We deliberately don't guess accounts, because a wrong account is worse than none. Are you part of {a} or their team? Complete the profile so fans find the right accounts. Changes need a GoWithDME account and are reviewed by an admin before going live.","a_lg_cta":"Complete the profile or report a mistake"})
+TX["id"].update({"sf_tag":"Direktori artis dan pengisi acara dari line-up event di Indonesia.","sf_aria":"Footer situs","sf_g1":"Jelajahi","sf_g2":"Untuk artis dan penyelenggara","sf_g3":"Bantuan","sf_g4":"Kebijakan dan hak cipta","sf_g5":"GoWithDME",
+ "sf_all":"Semua artis","sf_rank":"Peringkat artis","sf_near":"Event terdekat","sf_kf":"Konser dan festival","sf_mtn":"Naik gunung",
+ "sf_guide":"Panduan halaman artis","sf_post":"Pasang event","sf_submit":"Panduan mengajukan event","sf_poster":"Poster dan hak cipta",
+ "sf_faq":"Pertanyaan umum","sf_map":"Peta situs dan alamat resmi","sf_safe":"Aturan dan keamanan","sf_contact":"Hubungi kami",
+ "sf_terms":"Syarat dan ketentuan","sf_priv":"Kebijakan privasi","sf_own":"Kepemilikan dan hak cipta","sf_logo":"Nama dan logo",
+ "sf_main":"Situs utama","sf_about":"Tentang","sf_blog":"Blog","sf_ig":"Instagram","sf_rights":"Seluruh hak dilindungi."})
+TX["en"].update({"sf_tag":"Directory of artists and performers from event line-ups across Indonesia.","sf_aria":"Site footer","sf_g1":"Explore","sf_g2":"For artists and organizers","sf_g3":"Help","sf_g4":"Policies and copyright","sf_g5":"GoWithDME",
+ "sf_all":"All artists","sf_rank":"Artist ranking","sf_near":"Nearest events","sf_kf":"Concerts and festivals","sf_mtn":"Hiking",
+ "sf_guide":"Artist page guide","sf_post":"Post an event","sf_submit":"Event submission guide","sf_poster":"Posters and copyright",
+ "sf_faq":"FAQ","sf_map":"Site map and official addresses","sf_safe":"Rules and safety","sf_contact":"Contact us",
+ "sf_terms":"Terms of service","sf_priv":"Privacy policy","sf_own":"Ownership and copyright","sf_logo":"Name and logo",
+ "sf_main":"Main site","sf_about":"About","sf_blog":"Blog","sf_ig":"Instagram","sf_rights":"All rights reserved."})
 TX["id"].update({"a_ring":"{a} tercatat tampil di {n} event di GoWithDME ({s}), di {k} kota{c}.","a_ring_c":", antara lain {c}","a_ring_o":" Asal: {x}.","a_ring_g":" Genre: {x}."})
 TX["en"].update({"a_ring":"{a} is listed at {n} events on GoWithDME ({s}), across {k} cities{c}.","a_ring_c":", including {c}","a_ring_o":" From: {x}.","a_ring_g":" Genre: {x}."})
 TX["id"].update({"a_cal":"Tambah ke kalender","a_j_aria":"Lompat ke bagian","a_j_sched":"Jadwal","a_j_prof":"Profil","a_j_foot":"Jejak","a_j_faq":"FAQ","a_more_links":"Tautan lainnya"})
@@ -350,46 +362,25 @@ def _read_src(n): return open(f"{ROOT}/src/{n}",encoding="utf-8").read().strip()
 LOGO_MARK='<svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mk-bg" width="32" height="32" rx="7.5"/><path class="mk-g" d="M23.35 11.75A8.5 8.5 0 1 0 24.5 16"/><path class="mk-b" d="M16.5 16H24.5"/></svg>'
 LOGO_WORD='<span class="w">GoWith<b>DME</b></span>'
 THEME_BTN='<button type="button" class="ico-btn" id="theme" aria-label="{lb}" title="{lb}"><svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>'
-
-# ---- footer terklasifikasi: satu pembangun untuk semua halaman (artis, indeks, peringkat, 404, pemilih bahasa) ----
-FT={"id":{"tag":"Direktori artis dan pengisi acara GoWithDME: jadwal tampil dan tombol tiket resmi.","aria":"Footer",
- "g_art":"Artis","art_all":"Semua artis","art_rk":"Paling sering manggung",
- "g_exp":"Jelajahi","exp_event":"Event","exp_mount":"Gunung","exp_buddy":"Cari teman","exp_ticket":"Tiket","exp_comm":"Komunitas",
- "g_tool":"Alat gunung","t_time":"Estimasi waktu","t_temp":"Suhu puncak","t_pack":"Berat ransel","t_split":"Patungan","t_list":"Packing","t_log":"Logistik",
- "g_svc":"Layanan GoWithDME","s_blog":"Blog","s_ai":"Dea AI","s_search":"Pencarian","s_tpl":"Template Blogger","s_docs":"Panduan",
- "g_help":"Bantuan & legal","h_about":"Tentang","h_help":"Bantuan","h_contact":"Kontak","h_terms":"Syarat","h_priv":"Privasi","h_copy":"Hak cipta","h_ig":"Instagram",
- "no_sell":"GoWithDME tidak menjual tiket. Beli lewat kanal resmi penyelenggara.","upd":"Data diperbarui {d} (WIB)","rights":"Seluruh hak dilindungi."},
- "en":{"tag":"GoWithDME's directory of artists and performers: performance dates and official ticket buttons.","aria":"Footer",
- "g_art":"Artists","art_all":"All artists","art_rk":"Most on stage",
- "g_exp":"Explore","exp_event":"Events","exp_mount":"Mountains","exp_buddy":"Find a buddy","exp_ticket":"Tickets","exp_comm":"Community",
- "g_tool":"Hiking tools","t_time":"Time estimate","t_temp":"Summit temperature","t_pack":"Pack weight","t_split":"Cost split","t_list":"Packing list","t_log":"Logistics",
- "g_svc":"GoWithDME services","s_blog":"Blog","s_ai":"Dea AI","s_search":"Search","s_tpl":"Blogger templates","s_docs":"Guides",
- "g_help":"Help & legal","h_about":"About","h_help":"Help","h_contact":"Contact","h_terms":"Terms","h_priv":"Privacy","h_copy":"Copyright","h_ig":"Instagram",
- "no_sell":"GoWithDME does not sell tickets. Buy through the organizer's official channel.","upd":"Data updated {d} (WIB)","rights":"All rights reserved."}}
-DOCS="https://docs.gowithdme.com"
-OWNER_NAME="Kalfin Agus Setiawan"  # sama dengan footer docs (hak cipta)
-def site_footer(l,base=""):
-    # base="" untuk halaman di id/ atau en/ (tautan relatif); base="/id/" untuk halaman akar (404, pemilih bahasa).
-    f=FT[l]; t=TX[l]
-    def a(h,n,cur=False): return f'<li><a href="{h}"'+(' aria-current="page"' if cur else "")+f'>{esc(n)}</a></li>'
-    def grp(i,h,items): return f'<nav aria-labelledby="gf-{i}"><p class="gf-h" id="gf-{i}">{esc(h)}</p><ul>{"".join(items)}</ul></nav>'
-    home=base or "./"
-    art=[a(home,f["art_all"])]+([a(f"{base}{RK_SLUG[l]}",f["art_rk"])] if RK_ON else [])
-    exp=[a(f"{MAIN}/{l}/{p}",f[k]) for p,k in (("event","exp_event"),("gunung","exp_mount"),("teman","exp_buddy"),("tiket","exp_ticket"),("komunitas","exp_comm"))]
-    tool=[a(f"{MAIN}/{l}/alat-{p}",f[k]) for p,k in (("waktu","t_time"),("suhu","t_temp"),("ransel","t_pack"),("patungan","t_split"),("packing","t_list"),("logistik","t_log"))]
-    svc=[a(u,f[k]) for u,k in (("https://blog.gowithdme.com/","s_blog"),("https://ai.gowithdme.com/","s_ai"),("https://search.gowithdme.com/","s_search"),("https://template.gowithdme.com/","s_tpl"),(DOCS+("/" if l=="id" else "/en/"),"s_docs"))]
-    help_=[a(f"{MAIN}/{l}/about",f["h_about"]),a(f"{MAIN}/{l}/bantuan",f["h_help"]),a(f"{MAIN}/{l}/bantuan#kontak",f["h_contact"]),
-           a(f"{MAIN}/{l}/terms",f["h_terms"]),a(f"{MAIN}/{l}/privacy",f["h_priv"]),a(f"{MAIN}/{l}/copyright",f["h_copy"])]
-    yr=_NOW[:4]
-    return (f'<footer class="gf" lang="{l}" aria-label="{esc(f["aria"])}"><div class="gf-in">'
-      f'<div class="gf-top"><a class="gf-logo" href="{MAIN}/{l}/" aria-label="GoWithDME">{LOGO_MARK}{LOGO_WORD}</a><p>{esc(f["tag"])}</p></div>'
-      f'<div class="gf-cols">{grp("a",f["g_art"],art)}{grp("e",f["g_exp"],exp)}{grp("t",f["g_tool"],tool)}{grp("s",f["g_svc"],svc)}{grp("h",f["g_help"],help_)}</div>'
-      f'<div class="gf-bot"><p>{esc(t["note"])}</p><p>{esc(f["no_sell"])}</p><p>{esc(f["upd"].format(d=fdate(l,_NOW)))} · <a href="https://www.instagram.com/gowithdme" rel="noopener">{esc(f["h_ig"])} @gowithdme</a></p><p>&copy; {yr} {OWNER_NAME} · <a href="{MAIN}/{l}/">GoWithDME</a>. {esc(f["rights"])}</p></div></div></footer>')
-
 def site_bar(l,lang_href=""):
     t=TX[l]; o="en" if l=="id" else "id"
     lg=f'<a class="lang" href="{lang_href}" hreflang="{o}" lang="{o}" aria-label="{esc(t["a_lang"])}">{o.upper()}</a>' if lang_href else ""
     return f'<header class="gb"><div class="gb-in"><a class="logo" href="{MAIN}/{l}/" aria-label="GoWithDME">{LOGO_MARK}{LOGO_WORD}</a><span class="sp"></span><div class="right">{lg}{THEME_BTN.format(lb=esc(t["a_theme"]))}</div></div></header>'
+
+DOCS="https://docs.gowithdme.com"; _DOCS_EN={("mulai","pertanyaan-umum"),("mulai","peta-situs"),("teman","aman-bertemu"),("profil","privasi")}  # halaman docs yang sudah ada versi Inggris
+def _dk(l,sec,slug): return f'{DOCS}{"/en" if l=="en" and (sec,slug) in _DOCS_EN else ""}/{sec}/{slug}/'
+def site_footer(l):
+    t=TX[l]; m=f"{MAIN}/{l}"
+    G=[("sf_g1",[("sf_all","./")]+([("sf_rank",RK_SLUG[l])] if RK_ON else [])+[("sf_near",f"{m}/event-terdekat"),("sf_kf",f"{m}/konser-festival"),("sf_mtn",f"{m}/naik-gunung")]),
+       ("sf_g2",[("sf_guide",_dk(l,"event","artis")),("sf_post",f"{m}/pasang-event"),("sf_submit",_dk(l,"event","ajukan-event")),("sf_poster",_dk(l,"penyelenggara","poster-dan-hak-cipta"))]),
+       ("sf_g3",[("sf_faq",_dk(l,"mulai","pertanyaan-umum")),("sf_map",_dk(l,"mulai","peta-situs")),("sf_safe",_dk(l,"teman","aman-bertemu")),("sf_contact",f"{m}/bantuan")]),
+       ("sf_g4",[("sf_terms",f"{m}/terms"),("sf_priv",f"{m}/privacy"),("sf_own",_dk(l,"hak-cipta","kepemilikan")),("sf_logo",_dk(l,"hak-cipta","nama-dan-logo"))]),
+       ("sf_g5",[("sf_main",f"{m}/"),("sf_about",f"{m}/about"),("sf_blog","https://blog.gowithdme.com/"),("sf_ig","https://www.instagram.com/gowithdme")])]
+    def ext(u): return "" if not u.startswith("http") or u.startswith(BASE) else ' rel="noopener"'
+    cols="".join(f'<nav class="sf-g" aria-labelledby="sf-{k}"><h2 id="sf-{k}">{esc(t[k])}</h2><ul>'+"".join(f'<li><a href="{esc(u)}"{ext(u)}>{esc(t[n])}</a></li>' for n,u in items)+"</ul></nav>" for k,items in G)
+    return (f'<footer class="sf" aria-label="{esc(t["sf_aria"])}"><div class="sf-in"><div class="sf-brand"><a class="logo" href="{m}/" aria-label="GoWithDME">{LOGO_MARK}{LOGO_WORD}</a><p>{esc(t["sf_tag"])}</p></div>{cols}</div>'
+            f'<div class="sf-bot"><p>© {_SF_YEARS} Kalfin Agus Setiawan · GoWithDME. {esc(t["sf_rights"])}</p><p>{esc(t["note"])}</p></div></footer>')
+_SF_YEARS="2026" if int(time.strftime("%Y"))<=2026 else "2026–"+time.strftime("%Y")
 
 _PIN='<span class="ct"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>{c}</span>'
 def _aletter(n):
@@ -549,34 +540,32 @@ for l in LANGS:
     if RK_ON: _w(f"{d}/{RK_SLUG[l]}.html",ranking_page(l))
 
 # ---- akar situs: pilih bahasa dari bahasa peramban (localStorage tidak terbagi antar-subdomain) ----
-_CSS=("*{box-sizing:border-box}:root{--ink:#1d1d1f;--mute:#6e6e73;--faint:#8e8e93;--line:#d8d8dc;--brand:#0e5a46;--card:#fff;--accent:#E4501A}"
- "body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#f5f5f7;color:#1d1d1f;"
- "font:16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}main{max-width:440px;margin:auto;padding:24px;text-align:center}h1{margin:0 0 10px;font-size:22px;line-height:1.3}"
- "main p{margin:0 0 24px;color:#6e6e73;font-size:15px}main nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}"
- "main a{padding:12px 22px;border-radius:12px;border:1px solid #0e5a46;color:#0e5a46;text-decoration:none;font-weight:600;font-size:15px}"
- "main a.pri{background:#0e5a46;color:#fff}a:focus-visible{outline:3px solid #34d399;outline-offset:2px}.gf{margin-top:0}"
- "@media(prefers-color-scheme:dark){:root{--ink:#f5f5f7;--mute:#a1a1a6;--faint:#8e8e93;--line:#2c2c30;--brand:#4fc9a4;--card:#1a1a1d;--accent:#FF6A33}body{background:#111113;color:#f5f5f7}main p{color:#a1a1a6}main a{border-color:#4fc9a4;color:#4fc9a4}main a.pri{background:#4fc9a4;color:#062a20}}")
+_CSS=("*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#f5f5f7;color:#1d1d1f;"
+ "font:16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}main{max-width:440px;text-align:center}h1{margin:0 0 10px;font-size:22px;line-height:1.3}"
+ "p{margin:0 0 24px;color:#6e6e73;font-size:15px}nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}"
+ "a{padding:12px 22px;border-radius:12px;border:1px solid #0e5a46;color:#0e5a46;text-decoration:none;font-weight:600;font-size:15px}"
+ "a.pri{background:#0e5a46;color:#fff}a:focus-visible{outline:3px solid #34d399;outline-offset:2px}"
+ "@media(prefers-color-scheme:dark){body{background:#111113;color:#f5f5f7}p{color:#a1a1a6}a{border-color:#4fc9a4;color:#4fc9a4}a.pri{background:#4fc9a4;color:#062a20}}")
 _T=TX_ROOT={"id":("Daftar Artis & Pengisi Acara","Daftar artis dan pengisi acara konser dan festival di Indonesia beserta jadwalnya."),
             "en":("Artists & Performers","Artists and performers at concerts and festivals in Indonesia, with their dates.")}
 _w(ROOT+"/index.html",f'''<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0E5A46">
 <title>{esc(_T["id"][0])} | GoWithDME</title><meta name="description" content="{esc(_T["id"][1])}">
 <link rel="canonical" href="{BASE}/id/"><link rel="alternate" hreflang="id" href="{BASE}/id/"><link rel="alternate" hreflang="en" href="{BASE}/en/"><link rel="alternate" hreflang="x-default" href="{BASE}/id/">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><style>{_CSS}{FTR_CSS}</style>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><style>{_CSS}</style>
 <noscript><meta http-equiv="refresh" content="0;url=id/"></noscript>
 <script>(function(){{var l=/^id/i.test(navigator.language||"")?"id":"en";location.replace(l+"/"+location.search+location.hash)}})()</script></head>
-<body><main><h1>{esc(_T["id"][0])}</h1><p>{esc(_T["id"][1])}</p><nav><a class="pri" href="id/">Bahasa Indonesia</a><a href="en/">English</a></nav></main>{site_footer("id","/id/")}</body></html>
+<body><main><h1>{esc(_T["id"][0])}</h1><p>{esc(_T["id"][1])}</p><nav><a class="pri" href="id/">Bahasa Indonesia</a><a href="en/">English</a></nav></main></body></html>
 ''')
 
 # ---- 404.html (GitHub Pages memakainya untuk alamat yang tidak ada; artis baru muncul setelah sinkron berikutnya) ----
 _w(ROOT+"/404.html",f'''<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0E5A46">
-<title>404 | GoWithDME</title><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><style>{_CSS}{FTR_CSS}</style></head>
+<title>404 | GoWithDME</title><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><style>{_CSS}</style></head>
 <body><main><h1 id="h">Halaman artis tidak ditemukan</h1><p id="p">Artis ini belum ada di daftar, atau alamatnya sudah berubah. Halaman artis baru muncul beberapa menit setelah event dengan line-up-nya terbit.</p>
 <nav><a class="pri" id="a1" href="/id/">Semua artis</a><a href="{MAIN}/id/">GoWithDME</a></nav></main>
-{site_footer("id","/id/")}{site_footer("en","/en/").replace("<footer ","<footer hidden id=\"gf-en\" ",1)}
 <script>(function(){{if(/^\\/en(\\/|$)/.test(location.pathname)||(!/^\\/id(\\/|$)/.test(location.pathname)&&!/^id/i.test(navigator.language||""))){{
 document.documentElement.lang="en";document.getElementById("h").textContent="Artist page not found";
 document.getElementById("p").textContent="This artist is not listed yet, or the address has changed. Artist pages appear a few minutes after an event with their line-up is published.";
-var a=document.getElementById("a1");a.textContent="All artists";a.href="/en/";var fi=document.querySelector("footer.gf"),fe=document.getElementById("gf-en");if(fi&&fe){{fi.hidden=true;fe.hidden=false}}}}}})()</script></body></html>
+var a=document.getElementById("a1");a.textContent="All artists";a.href="/en/"}}}})()</script></body></html>
 ''')
 
 # ---- sitemap.xml dan robots.txt ----
