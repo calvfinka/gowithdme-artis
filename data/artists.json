@@ -131,15 +131,6 @@
  "kidnep-flanella": {
   "name": "Kidnep Flanella"
  },
- "rumah-sakit": {
-  "name": "Rumah Sakit",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1Foqp2ngVCEaD2xKanB7QP"
-   }
-  ]
- },
  "falaci": {
   "name": "Falaci",
   "genre": "Alternative rock, Elektronik",
@@ -1036,6 +1027,51 @@
  "kenya": {
   "name": "Kenya"
  },
+ "rumah-sakit": {
+  "name": "Rumah Sakit",
+  "genre": "Indie pop, indie rock, britpop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 1994,
+  "bio_singkat": "Band indie asal Jakarta yang terbentuk pada 1994 di Institut Kesenian Jakarta dan dikenal sebagai salah satu pelopor skena indie Jakarta era 1990-an. Sempat bubar pada 2004, lalu kembali aktif pada 2012. Album-albumnya antara lain “rumahsakit”, “Nol Derajat” (2000), dan “1+2” (2012). Vokalisnya saat ini Arief Bakrie.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1Foqp2ngVCEaD2xKanB7QP"
+   }
+  ]
+ },
+ "bernadya": {
+  "name": "Bernadya",
+  "genre": "Pop",
+  "kota_asal": "Surabaya",
+  "bio_singkat": "Penyanyi dan penulis lagu asal Surabaya yang bernaung di Juni Records. Album penuh perdananya, “Sialnya, Hidup Harus Tetap Berjalan” (2024), meraih tiga penghargaan AMI Awards 2024. Album keduanya, “Semoga Hanya di Mimpi”, dirilis pada 24 Juni 2026.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://instagram.com/bernadyaribka"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/47z98pKd71yIbgXwe9LPVC"
+   }
+  ]
+ },
+ "denny-caknan": {
+  "name": "Denny Caknan",
+  "genre": "Pop Jawa, koplo",
+  "kota_asal": "Ngawi",
+  "bio_singkat": "Penyanyi dan pencipta lagu pop Jawa dan koplo asal Ngawi, Jawa Timur, bernama asli Deni Setiawan. Namanya melambung lewat “Kartonyono Medot Janji” (2019), disusul “Los Dol” dan “Sugeng Dalu”. Pada 2020 meraih penghargaan Penyanyi Dangdut Pria Paling di Hati di Anugerah Dangdut Indonesia.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3Gr3opnAGpJiTowsTyJFWG"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://instagram.com/denny_caknan"
+   }
+  ]
+ },
  "alpha-drive-one": {
   "name": "ALPHA DRIVE ONE"
  },
@@ -1447,15 +1483,6 @@
  "berlin": {
   "name": "Berlin"
  },
- "bernadya": {
-  "name": "Bernadya",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/47z98pKd71yIbgXwe9LPVC"
-   }
-  ]
- },
  "bigbang": {
   "name": "BIGBANG",
   "links": [
@@ -1587,15 +1614,6 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/adjiesantosoputro"
-   }
-  ]
- },
- "denny-caknan": {
-  "name": "Denny Caknan",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/3Gr3opnAGpJiTowsTyJFWG"
    }
   ]
  },
@@ -1755,21 +1773,6 @@
  "k3bi": {
   "name": "K3BI"
  },
- "dongker": {
-  "name": "Dongker",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 2018,
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/6sf1OnuDZM48bgFQvPkbYm"
-   },
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/dongkerand"
-   }
-  ]
- },
  "enau": {
   "name": "Enau",
   "tahun_aktif_mulai": 2009,
@@ -1797,6 +1800,23 @@
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/artist/118204259"
+   }
+  ]
+ },
+ "dongker": {
+  "name": "Dongker",
+  "genre": "Punk",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 2018,
+  "bio_singkat": "Band punk asal Bandung yang terbentuk pada 2018; namanya singkatan dari “Bodong Kekar”. Berawal dari mahasiswa Fakultas Seni Rupa dan Desain ITB, dikenal lewat topeng balaclava sang vokalis, Arno Zarror, dan album “Melankolia Radikal”. Pada 2025 merilis kolaborasi dengan Jason Ranti, termasuk lagu “Disarankan di Bandung”.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6sf1OnuDZM48bgFQvPkbYm"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/dongkerand"
    }
   ]
  },
@@ -2002,19 +2022,6 @@
    }
   ]
  },
- "kahitna": {
-  "name": "Kahitna",
-  "genre": "Pop, jazz, jazz fusion, funk, Indo pop",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 1986,
-  "label": "Musica",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/2WhoMc7XqIzVXWbQqSoqe7"
-   }
-  ]
- },
  "mahalini": {
   "name": "Mahalini",
   "genre": "Pop, pop ballad",
@@ -2040,6 +2047,20 @@
  },
  "overdeep": {
   "name": "OVERDEEP"
+ },
+ "kahitna": {
+  "name": "Kahitna",
+  "genre": "Pop, jazz, jazz fusion, funk, Indo pop",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 1986,
+  "bio_singkat": "Grup musik asal Bandung yang dibentuk pada 24 Juni 1986 dan dimotori Yovie Widianto. Memadukan pop dengan jazz, fusion, latin, dan unsur etnik, dengan tema cinta yang dominan. Album pertamanya, “Cerita Cinta” (1994), disusul “Cantik” (1996) dan “Sampai Nanti” (1998). Merayakan empat dekade berdiri lewat konser 40 tahun.",
+  "label": "Musica",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2WhoMc7XqIzVXWbQqSoqe7"
+   }
+  ]
  },
  "r3hab": {
   "name": "R3HAB"
@@ -2209,15 +2230,6 @@
  "the-dulurs": {
   "name": "The Dulurs"
  },
- "the-jeblogs": {
-  "name": "The Jeblogs",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/2uGEBoKHco8L9Pbq99iXmv"
-   }
-  ]
- },
  "the-jesus-and-mary-chain": {
   "name": "The Jesus and Mary Chain"
  },
@@ -2229,6 +2241,18 @@
  },
  "the-lantuiras": {
   "name": "The Lantuiras"
+ },
+ "the-jeblogs": {
+  "name": "The Jeblogs",
+  "genre": "Rock",
+  "kota_asal": "Klaten",
+  "bio_singkat": "Band rock asal Klaten, Jawa Tengah, yang tumbuh dari lingkungan karang taruna. Rilisan pertamanya adalah single “Berantakan” (2016), disusul rilisan self-titled pada 2018 dan album “Sambutlah”. Para personelnya punya pekerjaan masing-masing dan tetap aktif di karang taruna.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2uGEBoKHco8L9Pbq99iXmv"
+   }
+  ]
  },
  "the-milo": {
   "name": "The Milo"
