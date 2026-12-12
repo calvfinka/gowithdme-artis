@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head>
+{{>head}}<title>{{dv_title}}</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../css/panel.css">
+<style>
+.dv-app{border:1px solid var(--line,#e3e3e8);border-radius:12px;padding:14px;margin:0 0 12px}
+.dv-app h3{margin:0 0 4px;font-size:1.05rem}
+.dv-key{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px 0;border-top:1px dashed var(--line,#e3e3e8);flex-wrap:wrap}
+.dv-key code{font-size:.9rem;word-break:break-all}
+.dv-keybox{width:100%;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;padding:10px;border:1px solid var(--line,#ccc);border-radius:8px;box-sizing:border-box}
+.dv-sc{display:flex;gap:14px;flex-wrap:wrap;margin:4px 0 10px}
+.dv-sc label{display:flex;gap:6px;align-items:flex-start}
+</style>
+{{hreflang}}</head><body>
+{{>icons}}{{>bar}}
+<main class="page sub">
+<div id="msg" class="msg" hidden></div>
+<div class="card narrow" id="guest" hidden><h3>{{dv_login_h}}</h3><p>{{dv_login_p}}</p><a class="btn" href="login?next=developers">{{dv_login_btn}}</a></div>
+<div id="wrap" hidden>
+  <h1>{{dv_h}}</h1><p class="meta">{{dv_p}}</p>
+  <div class="card" style="margin:0 0 18px"><h3 style="margin-top:0">{{dv_rules_h}}</h3>
+    <ul class="meta" style="margin:0;padding-left:18px">
+      <li>{{dv_rule1}}</li><li>{{dv_rule2}}</li><li>{{dv_rule3}}</li><li>{{dv_rule4}}</li><li>{{dv_upgrade}}</li>
+    </ul>
+    <p class="meta" style="margin:10px 0 0"><a href="https://docs.gowithdme.com/developer/api-event/" target="_blank" rel="noopener">{{dv_docs}}</a></p>
+  </div>
+
+  <section id="appsBox"><h2>{{dv_apps_h}}</h2><div id="apps"></div></section>
+
+  <section style="margin-top:28px"><h2>{{dv_new_h}}</h2>
+  <form id="fApp" novalidate>
+    <fieldset class="fs"><legend>{{dv_f1}}</legend>
+      <label class="f"><span>{{dv_l_name}} <i class="req">*</i></span><input id="d_name" type="text" minlength="3" maxlength="60" autocomplete="off" required></label>
+      <label class="f"><span>{{dv_l_url}} <i class="req">*</i></span><input id="d_url" type="url" maxlength="200" placeholder="https://…" inputmode="url" required></label>
+      <label class="f"><span>{{dv_l_purpose}} <i class="req">*</i> <i class="cc" id="ccPur">0</i></span><textarea id="d_purpose" maxlength="500" placeholder="{{dv_ph_purpose}}" required></textarea></label>
+      <label class="f"><span>{{dv_l_est}} <i class="req">*</i></span><input id="d_est" type="number" min="1" max="1000000" inputmode="numeric" required></label>
+    </fieldset>
+    <fieldset class="fs"><legend>{{dv_f2}}</legend>
+      <div class="dv-sc" id="d_scopes" role="group" aria-label="{{dv_l_scopes}}">
+        <label><input type="checkbox" value="events:read" checked> <span><b>events:read</b><br><span class="meta">{{dv_sc_events}}</span></span></label>
+        <label><input type="checkbox" value="mountains:read"> <span><b>mountains:read</b><br><span class="meta">{{dv_sc_mtn}}</span></span></label>
+        <label><input type="checkbox" value="artists:read"> <span><b>artists:read</b><br><span class="meta">{{dv_sc_artists}}</span></span></label>
+      </div>
+    </fieldset>
+    <fieldset class="fs"><legend>{{dv_f3}}</legend>
+      <label class="f"><span>{{dv_l_cname}} <i class="req">*</i></span><input id="d_cname" type="text" maxlength="80" autocomplete="name" required></label>
+      <label class="f"><span>{{dv_l_email}} <i class="req">*</i></span><input id="d_email" type="email" maxlength="120" autocomplete="email" required></label>
+      <label class="f"><span>{{dv_l_chan}} <i class="req">*</i></span><input id="d_chan" type="text" maxlength="40" placeholder="08xxxxxxxxxx / @username" required></label>
+      <p class="meta" style="margin:-4px 0 4px">{{dv_contact_hint}}</p>
+    </fieldset>
+    <label class="chk"><input id="d_ok" type="checkbox"> <span>{{dv_consent}}</span></label>
+    <button class="btn block" id="d_send" type="submit">{{dv_submit}}</button>
+    <p class="meta" style="text-align:center;margin-top:8px">{{dv_review_note}}</p>
+  </form></section>
+</div>
+{{>foot}}
+</main>
+<div id="toast" role="status"></div>
+{{>libs}}<script src="../js/developers-core.js"></script><script src="../js/developers.js"></script>
+</body></html>

@@ -1,0 +1,3 @@
+-- API Developer: scope artists:read + GET /artists/top (?limit=1-50, ?period=active|past30, ?city=). SUDAH dijalankan di proyek infobarengan (12 Des 2026).
+-- Isi lengkap fungsi: lihat migrasi "api_top_artists_v1" di Supabase (api_top_artists_v1(p_limit, p_scope, p_city), hanya service_role).
+-- Pasang ulang di proyek lain: jalankan schema_api.sql (sudah memuat scope baru), lalu fungsi api_top_artists_v1 dari migrasi itu.
