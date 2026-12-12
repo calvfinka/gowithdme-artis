@@ -1,0 +1,5 @@
+-- Foto profil artis dari link Spotify. SUDAH dijalankan di proyek infobarengan (12 Des 2026); berkas ini hanya arsip.
+-- Tabel artist_spotify_photo diisi otomatis dari artist_links (platform spotify) lewat pg_net + pg_cron tiap 10 menit.
+-- Fungsi: artist_spotify_photo_start() kirim permintaan oEmbed Spotify, artist_spotify_photo_collect() simpan thumbnail_url.
+-- Link baru/berubah otomatis terambil; sukses diperbarui tiap 30 hari, gagal dicoba lagi tiap 1 hari.
+-- Lihat migrasi "artist_spotify_photo" di Supabase untuk isi lengkapnya.

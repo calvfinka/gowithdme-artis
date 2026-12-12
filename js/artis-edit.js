@@ -191,15 +191,22 @@
   function heroFill(a, ph) {
     var av = D.getElementById("av"), cr = D.getElementById("hcred"), box = D.getElementById("hlinks");
     var main = ph.filter(function (p) { return p.is_main; })[0];
-    if (av && main) {
+    function paint(src, alt, credit) {
       var img = new Image();
-      img.alt = main.caption || a.nama_panggung;
+      img.alt = alt || a.nama_panggung; img.referrerPolicy = "no-referrer";
       img.onload = function () {
         av.textContent = ""; av.appendChild(img); av.classList.add("has"); av.removeAttribute("aria-hidden");
-        if (cr && main.sumber) { cr.textContent = T.photos + " · " + T.credit + ": " + main.sumber; cr.hidden = false; }
+        if (cr && credit) { cr.textContent = credit; cr.hidden = false; }
       };
-      img.src = pub(main.storage_path);
+      img.onerror = function () { if (src !== upl && upl) paint(upl, main && main.caption, main && main.sumber ? T.photos + " · " + T.credit + ": " + main.sumber : ""); };
+      img.src = src;
     }
+    var upl = main ? pub(main.storage_path) : "";
+    /* Foto profil mengikuti link Spotify (tabel artist_spotify_photo, diisi otomatis dari artist_links). Tanpa itu: foto unggahan yang sudah disetujui, lalu inisial. */
+    if (av) rest("artist_spotify_photo?artist_id=eq." + encodeURIComponent(a.id || P.id) + "&select=image_url&limit=1").then(function (r) {
+      var u = r && r[0] && r[0].image_url;
+      if (u) paint(u, a.nama_panggung, T.photos + " · " + T.credit + ": Spotify"); else if (upl) paint(upl, main.caption, main.sumber ? T.photos + " · " + T.credit + ": " + main.sumber : "");
+    }, function () { if (upl) paint(upl, main.caption, main.sumber ? T.photos + " · " + T.credit + ": " + main.sumber : ""); });
     var ln = (a.artist_links || []).filter(function (x) { return /^https:\/\//i.test(x.url); }).sort(function (x, y) { return (y.is_primary ? 1 : 0) - (x.is_primary ? 1 : 0); });
     if (box && ln.length) {
       box.textContent = "";
