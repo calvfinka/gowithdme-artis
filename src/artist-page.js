@@ -143,6 +143,14 @@
     spBusy = true;
     fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent("https://open.spotify.com/artist/" + mt[1])).then(function (r) {
       spBusy = false; if (r.status === 404 || r.status === 400) return; pasang();
+      if (r.ok) r.json().then(function (j) {
+        var av = $("av"), img = new Image(); if (!av || !j.thumbnail_url) return;
+        img.alt = "Spotify"; img.onload = function () {
+          if (av.querySelector("img")) return;
+          var l = document.createElement("a"); l.href = a.href; l.target = "_blank"; l.rel = "noopener"; l.style.cssText = "display:block;width:100%;height:100%";
+          l.appendChild(img); av.textContent = ""; av.appendChild(l); av.classList.add("has"); av.removeAttribute("aria-hidden");
+        }; img.src = j.thumbnail_url;
+      }, function () {});
     }, function () { spBusy = false; pasang(); });
   }
   /* Ikon link: satu per platform (x.com = twitter.com, dst); sisanya disembunyikan di balik tombol "+n". */
