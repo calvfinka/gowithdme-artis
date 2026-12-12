@@ -126,7 +126,13 @@
   "name": "Kidnep Flanella"
  },
  "rumah-sakit": {
-  "name": "Rumah Sakit"
+  "name": "Rumah Sakit",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1Foqp2ngVCEaD2xKanB7QP"
+   }
+  ]
  },
  "falaci": {
   "name": "Falaci",
@@ -223,7 +229,13 @@
   "name": "Malcolm Todd"
  },
  "maliq-d-essentials": {
-  "name": "Maliq & D'Essentials"
+  "name": "Maliq & D'Essentials",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/18PmEN8ZiHBQlDpxrgR2xs"
+   }
+  ]
  },
  "manjakani": {
   "name": "Manjakani"
@@ -353,7 +365,13 @@
   "genre": "Pop punk, alternative rock, pop rock, power pop",
   "kota_asal": "Jakarta Timur",
   "tahun_aktif_mulai": 2006,
-  "label": "Fake Records, dr.m"
+  "label": "Fake Records, dr.m",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1v1khTmozNfxB2ET1Ep288"
+   }
+  ]
  },
  "percussion-soul": {
   "name": "PERCUSSION SOUL"
@@ -441,6 +459,10 @@
    {
     "platform": "youtube",
     "url": "https://m.youtube.com/channel/UC2kNNWPZh3BrLiRKVCVIRFg"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0zuIBB0gRxp4i4E2gvrcoM"
    }
   ]
  },
@@ -608,6 +630,10 @@
    {
     "platform": "tiktok",
     "url": "https://www.tiktok.com/@realityclubofficial"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1DjZI46mVZZZYmmmygRnTw"
    }
   ]
  },
@@ -819,6 +845,10 @@
   "bio_singkat": "Grup rock Indonesia yang berdiri tahun 1983 di Gang Potlot, Jakarta. Penggemarnya dikenal dengan sebutan Slankers.",
   "links": [
    {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7FD5lGpmOvZeKY0Ziw0hf9"
+   },
+   {
     "platform": "instagram",
     "url": "https://instagram.com/slankdotcom"
    },
@@ -959,6 +989,10 @@
    {
     "platform": "website",
     "url": "https://orcd.co/wgalbum"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5B4kCOhcqTywB9YwXPfFtJ"
    }
   ]
  },
@@ -1133,7 +1167,13 @@
   "name": "The Hydra"
  },
  "naykilla": {
-  "name": "Naykilla"
+  "name": "Naykilla",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq"
+   }
+  ]
  },
  "suci-siren": {
   "name": "Suci Siren"
@@ -1539,7 +1579,13 @@
   ]
  },
  "denny-caknan": {
-  "name": "Denny Caknan"
+  "name": "Denny Caknan",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3Gr3opnAGpJiTowsTyJFWG"
+   }
+  ]
  },
  "dewa-budjana": {
   "name": "Dewa Budjana"
@@ -1584,7 +1630,13 @@
   "name": "Edcoustic"
  },
  "efek-rumah-kaca": {
-  "name": "Efek Rumah Kaca"
+  "name": "Efek Rumah Kaca",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3uSvD31crYEsBLuiAFD02b"
+   }
+  ]
  },
  "eka-annash": {
   "name": "Eka Annash"
@@ -1620,7 +1672,13 @@
   "name": "Fresly Nikijuluw"
  },
  "fstvlst": {
-  "name": "FSTVLST"
+  "name": "FSTVLST",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1nqagRy1zxX6z9KtsfZhqf"
+   }
+  ]
  },
  "gochikara": {
   "name": "Gochikara"
@@ -1629,7 +1687,13 @@
   "name": "GUU"
  },
  "guyon-waton": {
-  "name": "Guyon Waton"
+  "name": "Guyon Waton",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5CROBjCskHMjRlerJor7Gx"
+   }
+  ]
  },
  "harvest": {
   "name": "Harvest"
@@ -1650,7 +1714,13 @@
   "name": "HLMN"
  },
  "idgitaf": {
-  "name": "Idgitaf"
+  "name": "Idgitaf",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7pFWMC2E7h8eL3SZyHRsRq"
+   }
+  ]
  },
  "iga-mawarni": {
   "name": "Iga Mawarni"
@@ -1690,7 +1760,13 @@
  },
  "enau": {
   "name": "Enau",
-  "tahun_aktif_mulai": 2009
+  "tahun_aktif_mulai": 2009,
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u"
+   }
+  ]
  },
  "indahkus": {
   "name": "INDAHKUS"
@@ -1716,7 +1792,13 @@
   "name": "Kale"
  },
  "kangen-band": {
-  "name": "Kangen Band"
+  "name": "Kangen Band",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2I3STBPK1DymMXPCjg3UIT"
+   }
+  ]
  },
  "karibata": {
   "name": "Karibata"
@@ -1743,7 +1825,13 @@
   "name": "Laisos"
  },
  "lavora": {
-  "name": "Lavora"
+  "name": "Lavora",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6g7rgHXRnw8trLFXSnhue4"
+   }
+  ]
  },
  "len2five": {
   "name": "len2five"
@@ -1839,7 +1927,13 @@
   "name": "Padi Reborn"
  },
  "pamungkas": {
-  "name": "Pamungkas"
+  "name": "Pamungkas",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C"
+   }
+  ]
  },
  "pasming-based": {
   "name": "Pasming Based"
@@ -1875,21 +1969,39 @@
   "name": "Nadin Amizah",
   "genre": "Indie folk",
   "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 2016
+  "tahun_aktif_mulai": 2016,
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/20zafXaLhm5IcXnSU93rNn"
+   }
+  ]
  },
  "lomba-sihir": {
   "name": "Lomba Sihir",
   "genre": "Alternative pop",
   "kota_asal": "Jakarta",
   "tahun_aktif_mulai": 2019,
-  "label": "Sun Eater"
+  "label": "Sun Eater",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6wD3vtAV0P3gWB9zLs7I4j"
+   }
+  ]
  },
  "kahitna": {
   "name": "Kahitna",
   "genre": "Pop, jazz, jazz fusion, funk, Indo pop",
   "kota_asal": "Bandung",
   "tahun_aktif_mulai": 1986,
-  "label": "Musica"
+  "label": "Musica",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2WhoMc7XqIzVXWbQqSoqe7"
+   }
+  ]
  },
  "mahalini": {
   "name": "Mahalini",
@@ -1898,6 +2010,10 @@
   "tahun_aktif_mulai": 2015,
   "label": "Hits",
   "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3wOsYKZM0zcKNasi3I7fP4"
+   },
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/artist/1523423348"
@@ -2016,7 +2132,13 @@
   "name": "SOR ZaBand"
  },
  "sore": {
-  "name": "SORE"
+  "name": "SORE",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/175PwHedjMlt2ujXwfX64A"
+   }
+  ]
  },
  "soundwave": {
   "name": "Soundwave"
@@ -2061,7 +2183,13 @@
   "name": "Tenxi"
  },
  "the-changcuters": {
-  "name": "The Changcuters"
+  "name": "The Changcuters",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1DZs8IjMvRQqB3i0uvgCc5"
+   }
+  ]
  },
  "the-cottons": {
   "name": "The Cottons"
@@ -2070,7 +2198,13 @@
   "name": "The Dulurs"
  },
  "the-jeblogs": {
-  "name": "The Jeblogs"
+  "name": "The Jeblogs",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2uGEBoKHco8L9Pbq99iXmv"
+   }
+  ]
  },
  "the-jesus-and-mary-chain": {
   "name": "The Jesus and Mary Chain"
@@ -2103,7 +2237,13 @@
   "name": "TINGZ!"
  },
  "tipe-x": {
-  "name": "Tipe-X"
+  "name": "Tipe-X",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6Ta7YcldiJgmh6zy2HQJsd"
+   }
+  ]
  },
  "tohpati-friends": {
   "name": "Tohpati & Friends"
@@ -2121,7 +2261,13 @@
   "name": "Under The Big Bright Yellow Sun"
  },
  "vierratale": {
-  "name": "Vierratale"
+  "name": "Vierratale",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0yz3hWDSRvBZ8V5HMYVWzp"
+   }
+  ]
  },
  "vika-chu": {
   "name": "Vika Chu"
@@ -2245,6 +2391,10 @@
   "bio_singkat": "Penyanyi dan penulis lagu asal Bukittinggi, Sumatera Barat. Debut lewat album Tulus (2011) di bawah label miliknya, TulusCompany.",
   "label": "TulusCompany",
   "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2iDVt6mFbtbDEZG5ax0dTi"
+   },
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/artist/1001681665"
