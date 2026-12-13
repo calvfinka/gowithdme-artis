@@ -68,9 +68,6 @@
  "edrea": {
   "name": "Edrea"
  },
- "endank-soekamti": {
-  "name": "Endank Soekamti"
- },
  "epitychia": {
   "name": "Epitychia"
  },
@@ -82,15 +79,6 @@
  },
  "gaor": {
   "name": "GAOR"
- },
- "grrrl-gang": {
-  "name": "Grrrl Gang",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/4GgA61hzcYno3GYTrjhZ6A"
-   }
-  ]
  },
  "hananto": {
   "name": "Hananto"
@@ -130,6 +118,24 @@
  },
  "kidnep-flanella": {
   "name": "Kidnep Flanella"
+ },
+ "grrrl-gang": {
+  "name": "Grrrl Gang",
+  "genre": "Indie pop",
+  "kota_asal": "Yogyakarta",
+  "bio_singkat": "Trio indie pop asal Yogyakarta yang beranggotakan Angeeta Sentana (vokal, gitar), Akbar Rumandung (bas, vokal), dan Edo Alventa (gitar, vokal). Rilisan mereka antara lain mini album “Not Sad, Not Fulfilled” (2018), EP “Honey, Baby” (2021), dan album “Spunky!” (September 2023).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4GgA61hzcYno3GYTrjhZ6A"
+   }
+  ]
+ },
+ "endank-soekamti": {
+  "name": "Endank Soekamti",
+  "kota_asal": "Yogyakarta",
+  "tahun_aktif_mulai": 2001,
+  "bio_singkat": "Grup asal Yogyakarta yang terbentuk pada Januari 2001, dikenal lewat lirik nyeleneh dengan humor khas Jawa. Personel intinya Erix (vokal, bas) dan Dory (gitar, vokal). Album mereka antara lain “Kelas 1” (2003) dengan single “Bau Mulut”, “Pejantan Tambun” (2004), dan “Sssttt...!!!” (2007)."
  },
  "falaci": {
   "name": "Falaci",
@@ -225,15 +231,6 @@
  "malcolm-todd": {
   "name": "Malcolm Todd"
  },
- "maliq-d-essentials": {
-  "name": "Maliq & D'Essentials",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/18PmEN8ZiHBQlDpxrgR2xs"
-   }
-  ]
- },
  "manjakani": {
   "name": "Manjakani"
  },
@@ -312,14 +309,8 @@
  "syndrama": {
   "name": "Syndrama"
  },
- "the-jansen": {
-  "name": "The Jansen"
- },
  "the-knck": {
   "name": "THE KNCK"
- },
- "the-panturas": {
-  "name": "The Panturas"
  },
  "thekick": {
   "name": "THEKICK"
@@ -357,19 +348,6 @@
  "zin-willy": {
   "name": "Zin Willy"
  },
- "last-child": {
-  "name": "Last Child",
-  "genre": "Pop punk, alternative rock, pop rock, power pop",
-  "kota_asal": "Jakarta Timur",
-  "tahun_aktif_mulai": 2006,
-  "label": "Fake Records, dr.m",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1v1khTmozNfxB2ET1Ep288"
-   }
-  ]
- },
  "percussion-soul": {
   "name": "PERCUSSION SOUL"
  },
@@ -378,6 +356,19 @@
  },
  "xodiac": {
   "name": "XODIAC"
+ },
+ "maliq-d-essentials": {
+  "name": "Maliq & D'Essentials",
+  "genre": "Jazz, soul, pop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2002,
+  "bio_singkat": "Grup musik asal Jakarta yang dibentuk pada 15 Mei 2002; nama MALIQ singkatan dari “Music And Live Instrumental Quality”. Dikenal lewat musik jazz, soul, dan pop berbahasa Inggris dan Indonesia, dengan formasi Angga Puradiredja, Indah Wisnuwardhana, Widi Puradiredja, Ilman, Jawa, dan Lale. Pada Mei 2023 mereka menggelar konser 20 tahun berkarya di JIExpo Kemayoran, Jakarta.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/18PmEN8ZiHBQlDpxrgR2xs"
+   }
+  ]
  },
  "ayu-ting-ting": {
   "name": "Ayu Ting Ting",
@@ -718,29 +709,6 @@
  "arief-kaka": {
   "name": "Arief Kaka"
  },
- "alkateri": {
-  "name": "Alkateri",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 2021,
-  "bio_singkat": "Alkateri adalah grup musik indie asal Bandung yang mengusung aliran indie pop, post‑rock, dan shoegaze. Band ini dibentuk pada pertengahan 2021 oleh enam musisi yang sebelumnya menjadi kru teknis band lain.",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/byalkateri"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/id/artist/alkateri/1642437416"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/2FBPSDAcymnyELCoVKgTcf"
-   }
-  ]
- },
- "ndx-aka": {
-  "name": "NDX AKA"
- },
  "slo": {
   "name": "Slo"
  },
@@ -788,9 +756,6 @@
  },
  "rando-sembiring": {
   "name": "Rando Sembiring"
- },
- "abinaya": {
-  "name": "Abinaya"
  },
  "della-nalurita": {
   "name": "Della Nalurita"
@@ -1072,8 +1037,41 @@
    }
   ]
  },
- "alpha-drive-one": {
-  "name": "ALPHA DRIVE ONE"
+ "lomba-sihir": {
+  "name": "Lomba Sihir",
+  "genre": "Alternative pop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2019,
+  "bio_singkat": "Band alternative pop asal Jakarta yang lahir pada 2019 sebagai band pengiring Hindia (Baskara Putra), lalu berkembang menjadi band sendiri. Personelnya Baskara Putra, Natasha Udu, Rayhan Noor, Tristan Juliano, dan Enrico Octaviano. Album debutnya “Selamat Datang di Ujung Dunia” (2021) disusul “Obrolan Jam 3 Pagi” (2025); mereka masuk nominasi Best Band from Asia di NME Awards 2022.",
+  "label": "Sun Eater",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6wD3vtAV0P3gWB9zLs7I4j"
+   }
+  ]
+ },
+ "abinaya": {
+  "name": "Abinaya",
+  "tahun_aktif_mulai": 2014,
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/abinaya_kandasamy"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/abinaya/317393756"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://m.youtube.com/@abinayax68"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4bguzlCrlpMMNUWrIwcTAl"
+   }
+  ]
  },
  "anggis-devaki": {
   "name": "Anggis Devaki",
@@ -1097,6 +1095,22 @@
    }
   ]
  },
+ "naykilla": {
+  "name": "Naykilla",
+  "genre": "Hipdut",
+  "kota_asal": "Surabaya",
+  "bio_singkat": "Penyanyi dan penulis lagu asal Surabaya, Jawa Timur, dari keluarga musisi dan adik penyanyi Sara Fajira. Dikenal lewat lagu bergenre hipdut, perpaduan hip hop dan dangdut, serta “Garam & Madu” (bersama Tenxi dan Jemsii) yang viral di TikTok sejak akhir 2024. Sebelumnya ia pernah mengikuti audisi Indonesian Idol Junior.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://instagram.com/naykillaaa"
+   }
+  ]
+ },
  "510": {
   "name": "510",
   "kota_asal": "Bandung",
@@ -1114,6 +1128,23 @@
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/id/artist/510/463857296"
+   }
+  ]
+ },
+ "alpha-drive-one": {
+  "name": "ALPHA DRIVE ONE",
+  "genre": "K-pop",
+  "kota_asal": "Seoul",
+  "tahun_aktif_mulai": 2026,
+  "label": "WakeOne",
+  "links": [
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/alpha-drive-one/1856090527"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/ald1.official"
    }
   ]
  },
@@ -1208,15 +1239,6 @@
  "the-hydra": {
   "name": "The Hydra"
  },
- "naykilla": {
-  "name": "Naykilla",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq"
-   }
-  ]
- },
  "suci-siren": {
   "name": "Suci Siren"
  },
@@ -1256,16 +1278,28 @@
  "minervaland": {
   "name": "MinervaLand"
  },
- "ali": {
-  "name": "Ali",
-  "kota_asal": "Jakarta",
-  "tahun_aktif_mulai": 2021,
-  "bio_singkat": "Ali adalah supergrup funk asal Jakarta yang dibentuk pada 2021. Mereka menggabungkan elemen funk, disco, dan psychedelic rock dengan pengaruh musik Timur Tengah.",
-  "label": "Anukara",
+ "amabel-odelia": {
+  "name": "Amabel Odelia",
   "links": [
    {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/amabelodelia_"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/amabel-odelia/1524490486"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/channel/UCYoIwgFUiGijbnPM7GjKCjA"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@odxlxx"
+   },
+   {
     "platform": "spotify",
-    "url": "https://open.spotify.com/artist/56D2unVPpW8wrlwCDXEW1A"
+    "url": "https://open.spotify.com/intl-id/artist/4PUkvkks3jURfv02pD0FKU"
    }
   ]
  },
@@ -1293,6 +1327,24 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/alditahe123"
+   }
+  ]
+ },
+ "ali": {
+  "name": "Ali",
+  "genre": "Funk; disco; psychedelic rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2021,
+  "bio_singkat": "Ali adalah supergrup funk asal Jakarta yang dibentuk pada 2021. Mereka menggabungkan elemen funk, disco, dan psychedelic rock dengan pengaruh musik Timur Tengah.",
+  "label": "Anukara",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/56D2unVPpW8wrlwCDXEW1A"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/ba/artist/ali/1622738181"
    }
   ]
  },
@@ -1410,26 +1462,11 @@
    }
   ]
  },
- "amabel-odelia": {
-  "name": "Amabel Odelia",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/amabelodelia_"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/amabel-odelia/1524490486"
-   },
-   {
-    "platform": "youtube",
-    "url": "https://www.youtube.com/channel/UCYoIwgFUiGijbnPM7GjKCjA"
-   },
-   {
-    "platform": "tiktok",
-    "url": "https://www.tiktok.com/@odxlxx"
-   }
-  ]
+ "biru-baru": {
+  "name": "Biru Baru",
+  "genre": "Ethnic art pop",
+  "tahun_aktif_mulai": 2018,
+  "bio_singkat": "Duo asal Indonesia beranggotakan Goldan Tambayong dan Talitha Belinda Esmeralda (Tata), yang terbentuk pada 2018. Keduanya awalnya berkarya sebagai komposer dan produser. Mereka sempat bernaung di JUNI Records dan merilis lagu-lagu seperti “Terbenam” dan “Benderang!”."
  },
  "badai": {
   "name": "Badai",
@@ -1491,9 +1528,6 @@
     "url": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
    }
   ]
- },
- "biru-baru": {
-  "name": "Biru Baru"
  },
  "blond-ish": {
   "name": "BLOND:ISH"
@@ -1659,15 +1693,6 @@
  "edcoustic": {
   "name": "Edcoustic"
  },
- "efek-rumah-kaca": {
-  "name": "Efek Rumah Kaca",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/3uSvD31crYEsBLuiAFD02b"
-   }
-  ]
- },
  "eka-annash": {
   "name": "Eka Annash"
  },
@@ -1695,35 +1720,14 @@
  "feel-koplo": {
   "name": "Feel Koplo"
  },
- "float": {
-  "name": "Float"
- },
  "fresly-nikijuluw": {
   "name": "Fresly Nikijuluw"
- },
- "fstvlst": {
-  "name": "FSTVLST",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1nqagRy1zxX6z9KtsfZhqf"
-   }
-  ]
  },
  "gochikara": {
   "name": "Gochikara"
  },
  "guu": {
   "name": "GUU"
- },
- "guyon-waton": {
-  "name": "Guyon Waton",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/5CROBjCskHMjRlerJor7Gx"
-   }
-  ]
  },
  "harvest": {
   "name": "Harvest"
@@ -1737,20 +1741,8 @@
  "himtep": {
   "name": "HIMTEP"
  },
- "hivi": {
-  "name": "Hivi"
- },
  "hlmn": {
   "name": "HLMN"
- },
- "idgitaf": {
-  "name": "Idgitaf",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/7pFWMC2E7h8eL3SZyHRsRq"
-   }
-  ]
  },
  "iga-mawarni": {
   "name": "Iga Mawarni"
@@ -1776,12 +1768,29 @@
  "enau": {
   "name": "Enau",
   "tahun_aktif_mulai": 2009,
+  "bio_singkat": "Musisi Indonesia yang dikenal lewat lagu “Sesi Potret” (feat. Ari Lesmana), yang memuncaki tangga lagu Top 50 Spotify Indonesia dan telah diputar ratusan juta kali. Ia menggelar tur ngamen intim “Sesi Potret” di Cirebon, Tasikmalaya, Bandung, dan Sukabumi, serta meraih empat penghargaan Spotify Wrapped 2026.",
   "links": [
    {
     "platform": "spotify",
     "url": "https://open.spotify.com/artist/0agUNq8PH1QSgm88EuhM1u"
    }
   ]
+ },
+ "fstvlst": {
+  "name": "FSTVLST",
+  "genre": "Rock, indie rock",
+  "kota_asal": "Yogyakarta",
+  "bio_singkat": "Band rock asal Yogyakarta yang bermula dari band kampus ISI Yogyakarta bernama Jenny pada 2003, lalu memakai nama FSTVLST (dibaca “Festivalist”) sejak 2011. Diperkuat Farid Stevy Asta (vokal), Roby Setiawan (gitar), Humam Mufid Arifin (bas), dan Danish Wisnu Nugraha (drum). Album debut “Hits Kitsch” (2014) disusul “FSTVLST II” (2020) dan “Paradoks Diametral”. Jargonnya: “Almost Rock Barely Art”.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1nqagRy1zxX6z9KtsfZhqf"
+   }
+  ]
+ },
+ "float": {
+  "name": "Float",
+  "bio_singkat": "Band Indonesia yang dimotori Hotma “Meng” Roni Simamora (vokal, gitar, pencipta lagu). Perjalanannya bermula sekitar 2004 dan karyanya yang paling dikenal adalah soundtrack film “Tiga Hari untuk Selamanya”. Pada Desember 2025 Float merilis single “Dimabuk Cahaya” dengan nuansa hangat dan organik."
  },
  "indahkus": {
   "name": "INDAHKUS"
@@ -1800,6 +1809,16 @@
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/artist/118204259"
+   }
+  ]
+ },
+ "idgitaf": {
+  "name": "Idgitaf",
+  "bio_singkat": "Penyanyi dan penulis lagu solo yang mulai dikenal lewat EP debut “Semoga Sembuh” (Januari 2022), disusul album penuh “Mengudara” (2023) dan “Berusaha di Bawah Hujan” (2026) yang bernuansa pop-country. “Satu-Satu” menjadi salah satu hit-nya. Ia masuk nominasi Festival Film Indonesia 2025 lewat “Berakhir di Aku” (OST Home Sweet Loan) dan meraih tiga penghargaan di AMI Awards 2026.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7pFWMC2E7h8eL3SZyHRsRq"
    }
   ]
  },
@@ -1822,15 +1841,6 @@
  },
  "kale": {
   "name": "Kale"
- },
- "kangen-band": {
-  "name": "Kangen Band",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/2I3STBPK1DymMXPCjg3UIT"
-   }
-  ]
  },
  "karibata": {
   "name": "Karibata"
@@ -1892,9 +1902,6 @@
  "mondo-gascaro": {
   "name": "Mondo Gascaro"
  },
- "morfem": {
-  "name": "Morfem"
- },
  "mr-jono-joni": {
   "name": "Mr. Jono & Joni"
  },
@@ -1928,9 +1935,6 @@
  "ndarboy-genk": {
   "name": "Ndarboy Genk"
  },
- "ndx-a-k-a": {
-  "name": "NDX A.K.A."
- },
  "new-pusat-dunia": {
   "name": "New Pusat Dunia"
  },
@@ -1957,15 +1961,6 @@
  },
  "padi-reborn": {
   "name": "Padi Reborn"
- },
- "pamungkas": {
-  "name": "Pamungkas",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C"
-   }
-  ]
  },
  "pasming-based": {
   "name": "Pasming Based"
@@ -1997,45 +1992,21 @@
  "marsada-band": {
   "name": "Marsada Band"
  },
- "nadin-amizah": {
-  "name": "Nadin Amizah",
-  "genre": "Indie folk",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 2016,
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/20zafXaLhm5IcXnSU93rNn"
-   }
-  ]
+ "ndx-a-k-a": {
+  "name": "NDX A.K.A.",
+  "genre": "Hip hop dangdut",
+  "kota_asal": "Yogyakarta",
+  "tahun_aktif_mulai": 2011,
+  "bio_singkat": "Grup hip hop dangdut asal Imogiri, Bantul, Yogyakarta, beranggotakan Yonanda Frisna Damara (Nanda) dan Fajar Ari (PJR). Mulai menyebarkan lagunya pada 2011 dan dikenal lewat “Kimcil Kepolen”, “Bojoku Digondol Bojone”, dan “Terminal Giwangan”. Sebelum terkenal, para anggotanya bekerja sebagai kuli bangunan."
  },
- "lomba-sihir": {
-  "name": "Lomba Sihir",
-  "genre": "Alternative pop",
+ "pamungkas": {
+  "name": "Pamungkas",
   "kota_asal": "Jakarta",
-  "tahun_aktif_mulai": 2019,
-  "label": "Sun Eater",
+  "bio_singkat": "Musisi pop kelahiran Jakarta, 14 April 1993, yang belajar musik sejak kecil dan sempat membentuk band Potenzio bersama dua kakaknya. Debut solonya lewat album “Walk The Talk”, disusul “Flying Solo” (2019), “Solipsism” (2020), “Birdy” (2022), dan “Hardcore Romance” (2024). Lagunya seperti “To The Bone”, “One Only”, dan “Kenangan Manis” populer di layanan streaming.",
   "links": [
    {
     "platform": "spotify",
-    "url": "https://open.spotify.com/artist/6wD3vtAV0P3gWB9zLs7I4j"
-   }
-  ]
- },
- "mahalini": {
-  "name": "Mahalini",
-  "genre": "Pop, pop ballad",
-  "kota_asal": "Denpasar",
-  "tahun_aktif_mulai": 2015,
-  "label": "Hits",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/3wOsYKZM0zcKNasi3I7fP4"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/artist/1523423348"
+    "url": "https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C"
    }
   ]
  },
@@ -2067,15 +2038,6 @@
  },
  "rainer-james": {
   "name": "Rainer James"
- },
- "raisa": {
-  "name": "Raisa",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://instagram.com/raisa6690"
-   }
-  ]
  },
  "ran": {
   "name": "RAN"
@@ -2164,15 +2126,6 @@
  "sor-zaband": {
   "name": "SOR ZaBand"
  },
- "sore": {
-  "name": "SORE",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/175PwHedjMlt2ujXwfX64A"
-   }
-  ]
- },
  "soundwave": {
   "name": "Soundwave"
  },
@@ -2215,15 +2168,6 @@
  "tenxi": {
   "name": "Tenxi"
  },
- "the-changcuters": {
-  "name": "The Changcuters",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1DZs8IjMvRQqB3i0uvgCc5"
-   }
-  ]
- },
  "the-cottons": {
   "name": "The Cottons"
  },
@@ -2241,6 +2185,29 @@
  },
  "the-lantuiras": {
   "name": "The Lantuiras"
+ },
+ "the-changcuters": {
+  "name": "The Changcuters",
+  "kota_asal": "Bandung",
+  "bio_singkat": "Band rock and roll asal Bandung yang dikenal lewat lagu seperti “I Love U Bibeh”, “Racun Dunia”, dan “Main Serong”. Personelnya Tria (vokal), Qibil (gitar), Alda (gitar), Dipa (bass), dan Erick (drum); sebagian dari mereka saling kenal sejak kuliah di Unpad Bandung. Pada Desember 2024 mereka menggelar konser 20 tahun berkarya bertajuk “20 Tahun Tangguh” di Ancol, Jakarta.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1DZs8IjMvRQqB3i0uvgCc5"
+   }
+  ]
+ },
+ "raisa": {
+  "name": "Raisa",
+  "genre": "Pop",
+  "kota_asal": "Jakarta",
+  "bio_singkat": "Penyanyi pop kelahiran Jakarta, 6 Juni 1990, yang sebelumnya menjadi vokalis band Andante (kini Vierratale). Namanya melejit lewat lagu “Serba Salah”. Album-albumnya antara lain “Raisa” (2011), “Heart to Heart” (2013), “Handmade” (2016), “It’s Personal” (2022), dan “ambiVert” (2025).",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://instagram.com/raisa6690"
+   }
+  ]
  },
  "the-jeblogs": {
   "name": "The Jeblogs",
@@ -2272,15 +2239,6 @@
  "tingz": {
   "name": "TINGZ!"
  },
- "tipe-x": {
-  "name": "Tipe-X",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/6Ta7YcldiJgmh6zy2HQJsd"
-   }
-  ]
- },
  "tohpati-friends": {
   "name": "Tohpati & Friends"
  },
@@ -2295,15 +2253,6 @@
  },
  "under-the-big-bright-yellow-sun": {
   "name": "Under The Big Bright Yellow Sun"
- },
- "vierratale": {
-  "name": "Vierratale",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/0yz3hWDSRvBZ8V5HMYVWzp"
-   }
-  ]
  },
  "vika-chu": {
   "name": "Vika Chu"
@@ -2441,6 +2390,19 @@
    }
   ]
  },
+ "vierratale": {
+  "name": "Vierratale",
+  "genre": "Pop rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2008,
+  "bio_singkat": "Band pop rock asal Jakarta yang terbentuk pada November 2008 dengan nama Vierra, lalu resmi berganti nama menjadi Vierratale pada 2013. Formasi saat ini terdiri dari Widy (vokal), Kevin Aprilio (keyboard), dan Raka (gitar). Album debutnya “My First Love” dirilis pada 2009, disusul “Love, Love and Love”.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0yz3hWDSRvBZ8V5HMYVWzp"
+   }
+  ]
+ },
  "afrojack": {
   "name": "Afrojack",
   "kota_asal": "Spijkenisse",
@@ -2459,6 +2421,172 @@
    {
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCmKm7HJdOfkWLyml-fzKlVg"
+   }
+  ]
+ },
+ "tipe-x": {
+  "name": "Tipe-X",
+  "genre": "Ska",
+  "tahun_aktif_mulai": 1995,
+  "bio_singkat": "Grup ska Indonesia yang awalnya bernama Head Master dan berganti nama menjadi Tipe-X pada September 1995. Vokalisnya Tresno Riadi, dan grup ini disebut sebagai salah satu pencetus musik ska di Indonesia serta sempat meramaikan industri musik tanah air pada 1990-an.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6Ta7YcldiJgmh6zy2HQJsd"
+   }
+  ]
+ },
+ "guyon-waton": {
+  "name": "Guyon Waton",
+  "genre": "Pop Jawa, dangdut",
+  "kota_asal": "Kulon Progo",
+  "tahun_aktif_mulai": 2015,
+  "bio_singkat": "Grup musik pop Jawa dan dangdut asal Kulon Progo, Daerah Istimewa Yogyakarta, yang berdiri pada 2015 dari sekumpulan remaja desa yang bermain musik di warung bakso. Namanya berarti “bercanda asal-asalan” dalam bahasa Jawa. Dikenal lewat lagu patah hati berbahasa Jawa yang memadukan nuansa pop atau akustik dengan irama dangdut; lagu “Korban Janji” (2018) membuat namanya viral. Kini digawangi enam personel.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5CROBjCskHMjRlerJor7Gx"
+   }
+  ]
+ },
+ "nadin-amizah": {
+  "name": "Nadin Amizah",
+  "genre": "Indie folk",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Penyanyi dan penulis lagu asal Bandung yang meniti karier dari video cover di media sosial dan menjadi juara ketiga ajang “Social Media Sensation” (Trans TV) pada 2016. Debut solonya lewat lagu “Rumpang” (2018), disusul album “Selamat Ulang Tahun” (2020), EP “Kalah Bertaruh” (2021), dan album “Untuk Dunia, Cinta, dan Kotornya” (2023). Lagu “Bertaut” viral di media sosial, dan ia menggelar konser tunggal perdana di GBK Basketball Hall pada Desember 2022.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/20zafXaLhm5IcXnSU93rNn"
+   }
+  ]
+ },
+ "the-jansen": {
+  "name": "The Jansen",
+  "genre": "Punk rock",
+  "kota_asal": "Bogor",
+  "bio_singkat": "Band punk rock asal Bogor, Jawa Barat, dengan nuansa punk melodik. Rilisan mereka antara lain mini album “From Bogor to Japan” (2016), “Present Continuous” (2017), “Say Say Say” (2019), dan “Banal Semakin Binal” (2022). The Jansen juga pernah menggelar tur konser di sejumlah negara Asia."
+ },
+ "ndx-aka": {
+  "name": "NDX AKA",
+  "genre": "Hip hop dangdut",
+  "kota_asal": "Yogyakarta",
+  "tahun_aktif_mulai": 2011,
+  "bio_singkat": "Grup hip hop dangdut asal Imogiri, Bantul, Yogyakarta, beranggotakan Yonanda Frisna Damara (Nanda) dan Fajar Ari (PJR). Mulai menyebarkan lagunya pada 2011 dan dikenal lewat “Kimcil Kepolen”, “Bojoku Digondol Bojone”, dan “Terminal Giwangan”. Sebelum terkenal, para anggotanya bekerja sebagai kuli bangunan."
+ },
+ "mahalini": {
+  "name": "Mahalini",
+  "genre": "Pop, pop ballad",
+  "kota_asal": "Denpasar",
+  "tahun_aktif_mulai": 2015,
+  "bio_singkat": "Penyanyi pop kelahiran Denpasar, Bali, 4 Maret 2000. Debut lewat single “Bawa Dia Kembali” (2015) dan mulai dikenal setelah masuk lima besar Indonesian Idol musim ke-10, lalu bergabung dengan Hits Records. Lagu seperti “Melawan Restu”, “Sisa Rasa”, “Kisah Sempurna”, dan “Sial” populer di layanan streaming, dan album debutnya “Fábula” dirilis pada Januari 2023.",
+  "label": "Hits",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3wOsYKZM0zcKNasi3I7fP4"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/artist/1523423348"
+   }
+  ]
+ },
+ "kangen-band": {
+  "name": "Kangen Band",
+  "genre": "Pop melayu",
+  "kota_asal": "Bandar Lampung",
+  "tahun_aktif_mulai": 2005,
+  "bio_singkat": "Band pop melayu asal Bandar Lampung yang terbentuk pada 2005, dimotori gitaris sekaligus pendiri Dodhy Hardiyanto dan vokalis Andika Mahesa. Pada 12 September 2026 Dodhy sempat mengumumkan band bubar lewat Instagram, namun beberapa hari kemudian band memutuskan melanjutkan perjalanan.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2I3STBPK1DymMXPCjg3UIT"
+   }
+  ]
+ },
+ "last-child": {
+  "name": "Last Child",
+  "genre": "Pop punk, alternative rock, pop rock, power pop",
+  "kota_asal": "Jakarta Timur",
+  "tahun_aktif_mulai": 2006,
+  "bio_singkat": "Band pop punk asal Jakarta Timur yang terbentuk pada 2006 dari teman sekolah. Personelnya Virgoun (vokal, gitar), Dimas Rangga (vokal, bass), dan Mamie (gitar). Dikenal lewat lagu “Diary Depresiku” dan “Seluruh Nafas Ini” (feat. Giselle); album kedua mereka, “Our Biggest Thing Ever”, dirilis pada 2012.",
+  "label": "Fake Records, dr.m",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1v1khTmozNfxB2ET1Ep288"
+   }
+  ]
+ },
+ "efek-rumah-kaca": {
+  "name": "Efek Rumah Kaca",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2001,
+  "bio_singkat": "Band asal Jakarta yang terbentuk pada 2001 dan menetap sebagai trio bernama Efek Rumah Kaca. Formasi intinya Cholil Mahmud (vokal, gitar), Adrian Yunan Faisal (bas, vokal latar), dan Akbar Bagus Sudibyo (drum, vokal latar). Album mereka antara lain “Kamar Gelap” (2008) dan “Sinestesia” (2015).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3uSvD31crYEsBLuiAFD02b"
+   }
+  ]
+ },
+ "hivi": {
+  "name": "Hivi",
+  "genre": "Pop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2009,
+  "bio_singkat": "Grup musik pop asal Jakarta yang dibentuk pada 2009; nama HiVi! berarti “hi victory”. Debut lewat single “Indahnya Dirimu” (2011), lalu album “Say Hi! To HiVi!” (2012), “Kereta Kencan” (2017), dan “Ceritera” (2019). Formasi saat ini antara lain Ilham Aditama (vokal) dan Febrian Nindyo (vokal, gitar)."
+ },
+ "morfem": {
+  "name": "Morfem",
+  "kota_asal": "Jakarta",
+  "bio_singkat": "Band rock dari Jakarta yang digawangi Jimi Multhazam (vokal, juga vokalis The Upstairs) dan Pandu Fuzztoni (gitar). Album perdananya, “INDONESIA”, dirilis pada Januari 2011, dan “Dramaturgi Underground” (2016) merupakan album studio ketiga mereka."
+ },
+ "sore": {
+  "name": "SORE",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2002,
+  "bio_singkat": "Band asal Jakarta yang berkarya sejak 2002, lahir dari persahabatan Ade Paloh, Mondo Gascaro, dan Awan Garnida sejak kecil. Awan Garnida dan Bemby Gusti termasuk personel asli yang masih bertahan. Album mereka antara lain “Centralismo”, “Ports of Lima”, dan “Quo Vadis, SORE?” (Februari 2023). Ade Paloh meninggal dunia pada Maret 2024, dan SORE tetap melanjutkan penampilan.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/175PwHedjMlt2ujXwfX64A"
+   }
+  ]
+ },
+ "the-panturas": {
+  "name": "The Panturas",
+  "genre": "Surf rock",
+  "kota_asal": "Jatinangor, Sumedang",
+  "bio_singkat": "Band surf rock asal Jatinangor, Sumedang, Jawa Barat, yang personelnya bertemu saat kuliah di Universitas Padjadjaran. Formasinya Abyan Nabilio (vokal, gitar), Rizal (gitar), Bagus Patria (bass), dan Surya Fikri (drum). Rilisan mereka antara lain album “Mabuk Laut” (2018), “Ombak Banyu Asmara” (2021), dan EP “Galura Tropikalia” (2024)."
+ },
+ "alkateri": {
+  "name": "Alkateri",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 2021,
+  "bio_singkat": "Alkateri adalah grup musik indie asal Bandung yang mengusung aliran indie pop, post‑rock, dan shoegaze. Band ini dibentuk pada pertengahan 2021 oleh enam musisi yang sebelumnya menjadi kru teknis band lain.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/byalkateri"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/alkateri/1642437416"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2FBPSDAcymnyELCoVKgTcf"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@nadalkateri"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/channel/UCmbhONogaBVkmd2TuC7wVAA"
    }
   ]
  }
