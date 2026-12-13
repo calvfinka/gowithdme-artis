@@ -9,6 +9,8 @@ import os,re,json,time,html as _h
 from datetime import date as _date, datetime as _dtm, timezone as _tzm, timedelta as _tdm
 import unicodedata as _ud
 import urllib.parse as _up
+# Kode Google AdSense (pub-8926061392028986). Auto ads diatur dari akun AdSense. Hapus isi konstanta ini ("") untuk mematikan di seluruh situs.
+ADSENSE='<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8926061392028986" crossorigin="anonymous"></script>'
 ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
 # Alamat situs ini (canonical, hreflang, sitemap) dan situs utama (halaman event, poster, gambar pratinjau).
 # Untuk uji lokal:  GWM_SITE=http://localhost:8000 python3 tools/build.py
@@ -301,7 +303,7 @@ def artist_page(l,a):
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
 <link rel="stylesheet" href="../css/artis-edit.css?v={VER}">
-<style>{ART_CSS}{EV_CSS}{HDR_CSS}{FTR_CSS}</style>{ldj(ld)}{ldj(bc)}{ldj(fld)}</head><body>
+<style>{ART_CSS}{EV_CSS}{HDR_CSS}{FTR_CSS}</style>{ldj(ld)}{ldj(bc)}{ldj(fld)}{ADSENSE}</head><body>
 {site_bar(l,f'../{o}/{esc(a["slug"])}')}
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
 <main id="m" data-slug="{esc(a['slug'])}" {data}>
@@ -446,7 +448,7 @@ def artist_index(l):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
-<style>{_read_src("artists-index.css")}{EV_CSS}{HDR_CSS}{FTR_CSS}</style><noscript><style>.ax-tools{{display:none}}</style></noscript></head>
+<style>{_read_src("artists-index.css")}{EV_CSS}{HDR_CSS}{FTR_CSS}</style><noscript><style>.ax-tools{{display:none}}</style></noscript>{ADSENSE}</head>
 <body>{site_bar(l,f'../{o}/')}<div class="ax ax-def" id="ax" data-sb="{esc(sbu)}" data-k="{esc(sbk)}" data-f1="{esc(t["a_found1"])}" data-fn="{esc(t["a_foundn"])}" data-more="{esc(t["a_more"])}" data-showing="{esc(t["a_showing"])}">
 <h1>{t["a_index_t"]}</h1><p class="ax-intro">{t["a_intro"].format(n=len(items))}</p>
 <div class="ax-tools"><div class="ax-row">
@@ -525,7 +527,7 @@ def ranking_page(l):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="../js/theme.js?v={VER}"></script>
-<style>{_read_src("artists-index.css")}{HDR_CSS}{RK_CSS}{FTR_CSS}</style>{ldj(ld)}{ldj(bc)}</head>
+<style>{_read_src("artists-index.css")}{HDR_CSS}{RK_CSS}{FTR_CSS}</style>{ldj(ld)}{ldj(bc)}{ADSENSE}</head>
 <body>{site_bar(l,f'../{o}/{RK_SLUG[o]}')}<main class="ax">
 <nav class="ax-crumb" aria-label="Breadcrumb"><a href="./">{t["a_index_t"]}</a> <span aria-hidden="true">›</span> <span aria-current="page">{esc(t["rk_t"])}</span></nav>
 <h1>{esc(t["rk_t"])}</h1><p class="ax-intro">{esc(intro)}</p>
