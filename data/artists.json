@@ -367,6 +367,18 @@
    {
     "platform": "spotify",
     "url": "https://open.spotify.com/artist/18PmEN8ZiHBQlDpxrgR2xs"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/maliqmusic"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/maliq-d-essentials/251554464"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/maliqdessentials"
    }
   ]
  },
@@ -395,7 +407,25 @@
   ]
  },
  "colorcode": {
-  "name": "COLORCODE"
+  "name": "COLORCODE",
+  "genre": "Pop punk",
+  "kota_asal": "Yogyakarta",
+  "bio_singkat": "Band pop punk asal Yogyakarta, terinspirasi Blink-182, The Story So Far, dan Joyce Manor. Sempat hiatus sejak akhir 2025, lalu kembali pada 2026 dengan single \"Submerge\" dan \"Trauma Response\" serta album \"Constant Change\" (4 September 2026), dengan vokalis Ichsan kembali ke formasi.",
+  "label": "Eclipse Time Records",
+  "links": [
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/channel/UCwjNSGxWpvaYBUfyDl9tOug"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/colorrrcode"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0Yu8Me9Dyw0KYL0Gg1uWSA"
+   }
+  ]
  },
  "perunggu": {
   "name": "Perunggu",
@@ -2468,13 +2498,6 @@
   "kota_asal": "Bogor",
   "bio_singkat": "Band punk rock asal Bogor, Jawa Barat, dengan nuansa punk melodik. Rilisan mereka antara lain mini album “From Bogor to Japan” (2016), “Present Continuous” (2017), “Say Say Say” (2019), dan “Banal Semakin Binal” (2022). The Jansen juga pernah menggelar tur konser di sejumlah negara Asia."
  },
- "ndx-aka": {
-  "name": "NDX AKA",
-  "genre": "Hip hop dangdut",
-  "kota_asal": "Yogyakarta",
-  "tahun_aktif_mulai": 2011,
-  "bio_singkat": "Grup hip hop dangdut asal Imogiri, Bantul, Yogyakarta, beranggotakan Yonanda Frisna Damara (Nanda) dan Fajar Ari (PJR). Mulai menyebarkan lagunya pada 2011 dan dikenal lewat “Kimcil Kepolen”, “Bojoku Digondol Bojone”, dan “Terminal Giwangan”. Sebelum terkenal, para anggotanya bekerja sebagai kuli bangunan."
- },
  "mahalini": {
   "name": "Mahalini",
   "genre": "Pop, pop ballad",
@@ -2587,6 +2610,47 @@
    {
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCmbhONogaBVkmd2TuC7wVAA"
+   }
+  ]
+ },
+ "kalarupa": {
+  "name": "Kalarupa",
+  "genre": "Alternative, shoegaze",
+  "kota_asal": "Jawa Tengah",
+  "bio_singkat": "Band alternative/shoegaze asal Jawa Tengah. Single perdana mereka, \"Afterna\", dirilis pada 12 April 2026 dan bercerita tentang awal kehidupan manusia setelah kematian.",
+  "links": [
+   {
+    "platform": "website",
+    "url": "https://kalarupa.bandcamp.com"
+   }
+  ]
+ },
+ "tears-dont-lie": {
+  "name": "Tears Don't Lie",
+  "genre": "Emo, post-hardcore, alternative rock",
+  "kota_asal": "Pekalongan",
+  "tahun_aktif_mulai": 2024,
+  "bio_singkat": "Band emo/alternative rock asal Pekalongan, Jawa Tengah, terbentuk pada 2024. Single debut \"Alone\" rilis 11 Januari 2025, disusul \"Black & White\" dan \"Hancur\" (feat. Savira Razak). Album penuh perdana \"Story So Far\" (13 lagu) dirilis 12 Februari 2026 lewat Polarity Records.",
+  "label": "Polarity Records"
+ },
+ "skobar": {
+  "name": "Skobar",
+  "genre": "Pop punk",
+  "kota_asal": "Tegal",
+  "bio_singkat": "Band pop punk asal Tegal, Jawa Tengah, yang berawal dari pertemanan sejak muda dan kembali produktif setelah vokalis Khaefal bergabung pada 2025. Single perdana \"Forsaken\" dirilis 6 Maret 2026 lewat Amplop Records, membawa nuansa nostalgia pop punk.",
+  "label": "Amplop Records",
+  "links": [
+   {
+    "platform": "linktree",
+    "url": "https://linktr.ee/haloskobar"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3lOEmu3zBUfmewkRVcA9Ex"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/skobarrrrrr"
    }
   ]
  }
