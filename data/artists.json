@@ -1103,6 +1103,12 @@
    }
   ]
  },
+ "portura": {
+  "name": "Portura"
+ },
+ "scaller": {
+  "name": "Scaller"
+ },
  "anggis-devaki": {
   "name": "Anggis Devaki",
   "genre": "Pop",
@@ -2665,5 +2671,14 @@
     "url": "https://www.instagram.com/skobarrrrrr"
    }
   ]
+ },
+ "bin-idris": {
+  "name": "Bin Idris"
+ },
+ "thee-marloes": {
+  "name": "Thee Marloes"
+ },
+ "jo-soegono": {
+  "name": "Jo Soegono"
  }
 }
