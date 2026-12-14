@@ -42,3 +42,24 @@ dialog.gd .meta{font-size:12.5px;color:var(--mute);margin:4px 0}
 .gd-pv{margin:6px 0 2px;padding:8px 10px;border:1px dashed var(--line);border-radius:10px;font-size:12.5px;color:var(--mute)}
 .gd-pv p{margin:0 0 4px}.gd-pv ul{margin:0;padding-left:18px}.gd-pv li{margin:2px 0}.gd-pv b{color:var(--ink,inherit)}
 .gd-pv .pv-h{font-weight:600}.gd-pv .pv-w{margin-top:6px;color:#b45309}
+/* form "Lengkapi profil" */
+.gd-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px}
+.gd-chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:5px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.gd-chip.on{background:var(--sel);border-color:var(--brand);color:var(--brand)}
+.gd-cnt{margin:2px 0 0;text-align:right;font-size:12px;color:var(--mute)}
+.gd-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 10px}
+.gd-lk{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:13px;font-weight:600;color:var(--mute)}
+.gd-lk img,.gd-lk .gd-ic{width:20px;height:20px;flex:none}
+.gd-lk>span:not(.gd-ic){min-width:74px}
+dialog.gd .gd-lk input{margin-top:0;flex:1;min-width:0}
+.gd-more{margin:12px 0 4px;border-top:1px solid var(--line);padding-top:8px}
+.gd-more summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--brand)}
+.gd-set{border:0;padding:0;margin:12px 0 0}
+.gd-set legend{font-size:13px;font-weight:700;color:var(--ink);padding:0}
+.gd-rows{display:grid;gap:8px;margin:6px 0 2px}
+.gd-ri{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding:8px 30px 8px 8px;border:1px solid var(--line);border-radius:10px}
+.gd-ri .w2{grid-column:1/-1}
+dialog.gd .gd-ri input,dialog.gd .gd-ri select{margin-top:0}
+.gd-del{position:absolute;top:2px;right:2px;border:0;background:transparent;color:var(--mute);font-size:20px;line-height:1;cursor:pointer;padding:2px 7px}
+.gd-sum{margin:10px 0 0;font-size:13px;font-weight:600;color:var(--mute)}
+.gd-trust{margin:4px 0 0;font-size:12.5px;color:var(--mute);line-height:1.5}
