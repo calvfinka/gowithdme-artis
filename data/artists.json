@@ -612,24 +612,6 @@
  "oliver-sykes": {
   "name": "Oliver Sykes"
  },
- "afgan": {
-  "name": "Afgan",
-  "genre": "Pop, R&B, Balada",
-  "kota_asal": "Jakarta",
-  "tahun_aktif_mulai": 2007,
-  "bio_singkat": "Afgan (Afgansyah Reza, lahir 27 Mei 1989) adalah penyanyi, penulis lagu, dan aktor Indonesia. Ia memulai karier musik pada tahun 2007 dan merilis debut album \"Confession No.1\" pada tahun 2008.",
-  "label": "Wanna B Music Production (2008–2010), Trinity Optima Production (2012–sekarang)",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/afgan__"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/4cgBCGxtlfap2g6jveB7du"
-   }
-  ]
- },
  "reality-club": {
   "name": "Reality Club",
   "genre": "Indie Rock, Alternative Rock, Indie Pop",
@@ -738,6 +720,44 @@
  },
  "arief-kaka": {
   "name": "Arief Kaka"
+ },
+ "afgan": {
+  "name": "Afgan",
+  "genre": "Pop, R&B, Balada",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2007,
+  "bio_singkat": "Afgan (Afgansyah Reza, lahir 27 Mei 1989) adalah penyanyi, penulis lagu, dan aktor Indonesia. Ia memulai karier musik pada tahun 2007 dan merilis debut album \"Confession No.1\" pada tahun 2008.",
+  "label": "Wanna B Music Production (2008–2010), Trinity Optima Production (2012–sekarang)",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/afgan__"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4cgBCGxtlfap2g6jveB7du"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@afganofficial"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@afgan2705"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/afgan___"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/afgan/545225739"
+   },
+   {
+    "platform": "linktree",
+    "url": "https://linktr.ee/afgan__"
+   }
+  ]
  },
  "slo": {
   "name": "Slo"
@@ -2680,5 +2700,43 @@
  },
  "jo-soegono": {
   "name": "Jo Soegono"
+ },
+ "rossa": {
+  "name": "Rossa",
+  "genre": "Pop, R&B, Balada",
+  "kota_asal": "Sumedang",
+  "tahun_aktif_mulai": 1988,
+  "bio_singkat": "Rossa (lahir 9 Oktober 1978 di Sumedang) adalah penyanyi Indonesia yang dijuluki Ratu Pop Indonesia. Memulai karier sejak kecil lewat album Gadis Ingusan (1988), namanya melejit lewat Nada-Nada Cinta (1996) dan Tegar (1999). Ia juga dikenal lewat lagu Ayat-Ayat Cinta.",
+  "label": "Trinity Optima Production, Inspire Music",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/itsrossa910"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0ygQsC5td2maGmglpzd7tp"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@rossaofficial"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@rossa.official"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/mynameisrossa"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/rossa/121494410"
+   },
+   {
+    "platform": "website",
+    "url": "https://rossaofficial.com"
+   }
+  ]
  }
 }
