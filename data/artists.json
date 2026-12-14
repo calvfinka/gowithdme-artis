@@ -2622,6 +2622,18 @@
    {
     "platform": "website",
     "url": "https://kalarupa.bandcamp.com"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0yaE3ClG0KGamfv3G1jy2j"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/kalarupa.band"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@kalarupa.band"
    }
   ]
  },
