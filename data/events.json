@@ -2379,7 +2379,7 @@
   "end_date": null,
   "lineup": "Mingse\nAkbar Chalay\nDJ Beby\nMidnight Mess\nDiva Dancers",
   "price_label": "Via paket menginap + buffet (harga belum diumumkan)",
-  "poster_url": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797257091745-604407.jpg",
   "ticket_url": null,
   "created_at": "2026-12-14T13:41:23.76218+00:00",
   "city": "Surabaya"
@@ -2520,6 +2520,36 @@
   "city": "Jakarta"
  },
  {
+  "slug": "sound-groove-vol-5-sgf-5-treasure-tangerang-2027-01-16",
+  "title": "Sound Groove Vol. 5: SGF 5 Treasure",
+  "title_en": "Sound Groove Vol. 5: SGF 5 Treasure",
+  "category": "festival",
+  "venue": "Uptown Park Summarecon Mall Serpong",
+  "event_date": "2027-01-16",
+  "end_date": null,
+  "lineup": ".Feast, Lomba Sihir, TULUS, IDGITAF, Rumah Sakit, The Panturas, Om Abidin",
+  "price_label": "Mulai Rp150.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796647101909-sound-groove-vol-5-sgf-5-treasure-auto.jpg",
+  "ticket_url": "https://www.goersapp.com/events/sound-groove-festival-vol-5--soundgroovefestivalvol5",
+  "created_at": "2026-12-07T12:38:23.11653+00:00",
+  "city": "Tangerang"
+ },
+ {
+  "slug": "bigbang-cosmos-jakarta-2027-01-16",
+  "title": "BIGBANG 2026-2027 World Tour <XX : COSMOS> in Jakarta — Hari 1",
+  "title_en": "BIGBANG 2026-2027 World Tour <XX : COSMOS> in Jakarta — Day 1",
+  "category": "konser",
+  "venue": "Jakarta International Stadium (JIS), Jakarta Utara",
+  "event_date": "2027-01-16",
+  "end_date": null,
+  "lineup": "BIGBANG (G-Dragon / Taeyang / Daesung)",
+  "price_label": "Terjual habis (show 16 Jan)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009981599-539661.jpg",
+  "ticket_url": "https://bigbanginjakarta.com/",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
+ },
+ {
   "slug": "bigbang-jakarta-2027-jakarta-2027-01-16",
   "title": "BIGBANG Jakarta 2027",
   "title_en": "BIGBANG Jakarta 2027",
@@ -2550,36 +2580,6 @@
   "city": "Palembang"
  },
  {
-  "slug": "bigbang-cosmos-jakarta-2027-01-16",
-  "title": "BIGBANG 2026-2027 World Tour <XX : COSMOS> in Jakarta — Hari 1",
-  "title_en": "BIGBANG 2026-2027 World Tour <XX : COSMOS> in Jakarta — Day 1",
-  "category": "konser",
-  "venue": "Jakarta International Stadium (JIS), Jakarta Utara",
-  "event_date": "2027-01-16",
-  "end_date": null,
-  "lineup": "BIGBANG (G-Dragon / Taeyang / Daesung)",
-  "price_label": "Terjual habis (show 16 Jan)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009981599-539661.jpg",
-  "ticket_url": "https://bigbanginjakarta.com/",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
-  "slug": "sound-groove-vol-5-sgf-5-treasure-tangerang-2027-01-16",
-  "title": "Sound Groove Vol. 5: SGF 5 Treasure",
-  "title_en": "Sound Groove Vol. 5: SGF 5 Treasure",
-  "category": "festival",
-  "venue": "Uptown Park Summarecon Mall Serpong",
-  "event_date": "2027-01-16",
-  "end_date": null,
-  "lineup": ".Feast, Lomba Sihir, TULUS, IDGITAF, Rumah Sakit, The Panturas, Om Abidin",
-  "price_label": "Mulai Rp150.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796647101909-sound-groove-vol-5-sgf-5-treasure-auto.jpg",
-  "ticket_url": "https://www.goersapp.com/events/sound-groove-festival-vol-5--soundgroovefestivalvol5",
-  "created_at": "2026-12-07T12:38:23.11653+00:00",
-  "city": "Tangerang"
- },
- {
   "slug": "hajatan-di-pontianak-2027-01-17",
   "title": "HAJATAN di Pontianak",
   "title_en": "HAJATAN di Pontianak",
@@ -2595,21 +2595,6 @@
   "city": "Pontianak"
  },
  {
-  "slug": "bigbang-cosmos-jakarta-2027-01-17",
-  "title": "BIGBANG 2026-2027 World Tour <XX : COSMOS>",
-  "title_en": "BIGBANG 2026-2027 World Tour <XX : COSMOS> in Jakarta — Day 2",
-  "category": "konser",
-  "venue": "Jakarta International Stadium (JIS), Jakarta Utara",
-  "event_date": "2027-01-17",
-  "end_date": null,
-  "lineup": "BIGBANG (G-Dragon / Taeyang / Daesung)",
-  "price_label": "Rp1.550.000 – Rp6.500.000 (belum termasuk pajak & biaya)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009908062-539661.jpg",
-  "ticket_url": "https://bigbanginjakarta.com/",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "lalala-festival-jakarta-2027",
   "title": "LaLaLa Festival 2027 — Jakarta (ICE BSD)",
   "title_en": "LaLaLa Festival 2027 — Jakarta (ICE BSD)",
@@ -2623,6 +2608,21 @@
   "ticket_url": "https://lalalafest.com/",
   "created_at": "2026-11-18T09:17:49.690377+00:00",
   "city": "Tangerang"
+ },
+ {
+  "slug": "bigbang-cosmos-jakarta-2027-01-17",
+  "title": "BIGBANG 2026-2027 World Tour <XX : COSMOS>",
+  "title_en": "BIGBANG 2026-2027 World Tour <XX : COSMOS> in Jakarta — Day 2",
+  "category": "konser",
+  "venue": "Jakarta International Stadium (JIS), Jakarta Utara",
+  "event_date": "2027-01-17",
+  "end_date": null,
+  "lineup": "BIGBANG (G-Dragon / Taeyang / Daesung)",
+  "price_label": "Rp1.550.000 – Rp6.500.000 (belum termasuk pajak & biaya)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009908062-539661.jpg",
+  "ticket_url": "https://bigbanginjakarta.com/",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "ruang-berpesta-2027-garut-2027-01-22",
@@ -2655,6 +2655,21 @@
   "city": "Jakarta"
  },
  {
+  "slug": "songlist-festival-cirebon-2027-01-23",
+  "title": "SONGLIST FESTIVAL",
+  "title_en": "SONGLIST FESTIVAL",
+  "category": "festival",
+  "venue": "AREA PARKIR, GRAGE CITY HUB CIREBON",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "510, INUL DARATISTA, Bernadya, King Nassar, Mahalini, Sal Priadi, Yono Bakrie",
+  "price_label": "Mulai dari Rp135.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795553045266-5Ocn3GtsUEVkOxoW-thumbnail1.png",
+  "ticket_url": "https://tikita.id/event/songlistfestival-2027",
+  "created_at": "2026-11-24T20:47:28.992487+00:00",
+  "city": "Cirebon"
+ },
+ {
   "slug": "sekitar-fest-2027-sumbawa-barat",
   "title": "Sekitar Fest 2027",
   "title_en": "Sekitar Fest 2027",
@@ -2670,21 +2685,6 @@
   "city": "Sumbawa Barat"
  },
  {
-  "slug": "westlife-anniversary-tour-jakarta-2027",
-  "title": "Westlife — The Anniversary World Tour (Jakarta)",
-  "title_en": "Westlife — The Anniversary World Tour (Jakarta)",
-  "category": "konser",
-  "venue": "Stadion Utama Gelora Bung Karno (GBK), Senayan, Jakarta",
-  "event_date": "2027-01-23",
-  "end_date": null,
-  "lineup": "Westlife",
-  "price_label": "Rp850.000 – Rp2.750.000 (belum termasuk pajak & biaya)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009350717-539636.jpg",
-  "ticket_url": "https://widget.loket.com/widget/ytuxagivpgcfvkxta",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "akmu-akdongdeul-jakarta-2027",
   "title": "AKMU Asia Tour 2027 [AKDONGDEUL] – Jakarta",
   "title_en": "AKMU Asia Tour 2027 [AKDONGDEUL] – Jakarta",
@@ -2697,6 +2697,21 @@
   "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795427028770-HXYLpUIa8AAyP0n.jpg",
   "ticket_url": "https://www.loket.com/event/akmu-asia-tour-2027-akdongdeul-in-jakarta_wJDg",
   "created_at": "2026-11-21T18:26:06.213664+00:00",
+  "city": "Jakarta"
+ },
+ {
+  "slug": "westlife-anniversary-tour-jakarta-2027",
+  "title": "Westlife — The Anniversary World Tour (Jakarta)",
+  "title_en": "Westlife — The Anniversary World Tour (Jakarta)",
+  "category": "konser",
+  "venue": "Stadion Utama Gelora Bung Karno (GBK), Senayan, Jakarta",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "Westlife",
+  "price_label": "Rp850.000 – Rp2.750.000 (belum termasuk pajak & biaya)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009350717-539636.jpg",
+  "ticket_url": "https://widget.loket.com/widget/ytuxagivpgcfvkxta",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
   "city": "Jakarta"
  },
  {
@@ -2730,19 +2745,19 @@
   "city": "Kapuas Hulu"
  },
  {
-  "slug": "songlist-festival-cirebon-2027-01-23",
-  "title": "SONGLIST FESTIVAL",
-  "title_en": "SONGLIST FESTIVAL",
-  "category": "festival",
-  "venue": "AREA PARKIR, GRAGE CITY HUB CIREBON",
-  "event_date": "2027-01-23",
+  "slug": "campur-campur-fest-makassar-2027",
+  "title": "Campur-Campur Fest",
+  "title_en": "Campur-Campur Fest",
+  "category": "konser",
+  "venue": "Parkiran Phinisi Point, Makassar",
+  "event_date": "2027-01-24",
   "end_date": null,
-  "lineup": "510, INUL DARATISTA, Bernadya, King Nassar, Mahalini, Sal Priadi, Yono Bakrie",
-  "price_label": "Mulai dari Rp135.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795553045266-5Ocn3GtsUEVkOxoW-thumbnail1.png",
-  "ticket_url": "https://tikita.id/event/songlistfestival-2027",
-  "created_at": "2026-11-24T20:47:28.992487+00:00",
-  "city": "Cirebon"
+  "lineup": "AFGAN",
+  "price_label": "Mulai Rp128.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009292946-539635.webp",
+  "ticket_url": "https://campurcampurfest.my.id/daftar/campur-campur-fest-2027",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Makassar"
  },
  {
   "slug": "kapal-api-rame-rame-radio-cakra-festival-nu-katilu-bersama-ajm-empire-bandung-2027-01-24",
@@ -2758,21 +2773,6 @@
   "ticket_url": "https://linktr.ee/radiocakrabandungfm?utm_source=linktree_profile_share&ltsid=b8d22b2a-f476-453d-9b56-aee727f24701",
   "created_at": "2026-12-07T20:16:54.494761+00:00",
   "city": "Bandung"
- },
- {
-  "slug": "campur-campur-fest-makassar-2027",
-  "title": "Campur-Campur Fest",
-  "title_en": "Campur-Campur Fest",
-  "category": "konser",
-  "venue": "Parkiran Phinisi Point, Makassar",
-  "event_date": "2027-01-24",
-  "end_date": null,
-  "lineup": "AFGAN",
-  "price_label": "Mulai Rp128.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009292946-539635.webp",
-  "ticket_url": "https://campurcampurfest.my.id/daftar/campur-campur-fest-2027",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Makassar"
  },
  {
   "slug": "post-order-party-jakarta-2027-01-27",
@@ -2805,21 +2805,6 @@
   "city": "Magelang"
  },
  {
-  "slug": "ruang-berpesta-2027-cirebon-2027-01-29",
-  "title": "Ruang Berpesta 2027 - Cirebon",
-  "title_en": "Ruang Berpesta 2027 - Cirebon",
-  "category": "konser",
-  "venue": "Grage City Hub, Cirebon",
-  "event_date": "2027-01-29",
-  "end_date": "2027-01-29",
-  "lineup": "Perunggu, Dongker, Alkateri, The Jeblogs, Super Girlies",
-  "price_label": "Mulai Rp115.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796104413752-579124.jpg",
-  "ticket_url": "https://linktr.ee/ruangberpesta",
-  "created_at": "2026-12-01T05:13:18.473707+00:00",
-  "city": "Cirebon"
- },
- {
   "slug": "post-order-party-yogyakarta-2027-01-29",
   "title": "Post Order Party Yogyakarta",
   "title_en": "Post Order Party Yogyakarta",
@@ -2835,18 +2820,33 @@
   "city": "Yogyakarta"
  },
  {
-  "slug": "exo-kase-silent-city-fancon-jakarta-2027",
-  "title": "EXO-KASE Fancon Tour \"SILENT CITY\" in Jakarta",
-  "title_en": "EXO-KASE Fancon Tour \"SILENT CITY\" in Jakarta",
+  "slug": "ruang-berpesta-2027-cirebon-2027-01-29",
+  "title": "Ruang Berpesta 2027 - Cirebon",
+  "title_en": "Ruang Berpesta 2027 - Cirebon",
   "category": "konser",
-  "venue": "Beach City International Stadium, Ancol",
+  "venue": "Grage City Hub, Cirebon",
+  "event_date": "2027-01-29",
+  "end_date": "2027-01-29",
+  "lineup": "Perunggu, Dongker, Alkateri, The Jeblogs, Super Girlies",
+  "price_label": "Mulai Rp115.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796104413752-579124.jpg",
+  "ticket_url": "https://linktr.ee/ruangberpesta",
+  "created_at": "2026-12-01T05:13:18.473707+00:00",
+  "city": "Cirebon"
+ },
+ {
+  "slug": "nancy-ajram-jakarta-2027",
+  "title": "Nancy Ajram Live in Jakarta 2027",
+  "title_en": "Nancy Ajram Live in Jakarta 2027",
+  "category": "konser",
+  "venue": "Istora Senayan, Jakarta",
   "event_date": "2027-01-30",
   "end_date": null,
-  "lineup": "EXO-KASE",
-  "price_label": "Rp1.200.000–Rp3.200.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643828996-589018.jpg",
-  "ticket_url": "https://www.kaisehunjakarta2027.com",
-  "created_at": "2026-12-07T05:10:55.990553+00:00",
+  "lineup": "Nancy Ajram",
+  "price_label": "Mulai Rp1.150.000 (cek situs resmi)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009000383-539631.jpg",
+  "ticket_url": "https://nancyajramjakarta.com/",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
   "city": "Jakarta"
  },
  {
@@ -2865,21 +2865,6 @@
   "city": "Malang"
  },
  {
-  "slug": "raya-fest-manado-2027",
-  "title": "Raya Fest Manado",
-  "title_en": "Raya Fest Manado",
-  "category": "konser",
-  "venue": "Pohon Kasih Megamas, Manado",
-  "event_date": "2027-01-30",
-  "end_date": null,
-  "lineup": "Shanna Shannon, Ecko Show, Fresly Nikijuluw, The Lantis, Enau",
-  "price_label": "Mulai Rp100.000",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6ZF84M5W8EK1RK7S7SE93MM/800w.webp",
-  "ticket_url": "https://infokonser.id/out/tickets/01M6ZSHEBDNZM4W2BH8XEVPNFC",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Manado"
- },
- {
   "slug": "grab-it-fast-2027-bogor",
   "title": "Grab It Fast 2027",
   "title_en": "Grab It Fast 2027",
@@ -2893,6 +2878,21 @@
   "ticket_url": "https://fasticket.id/acara/grab-it-fast-2027",
   "created_at": "2026-12-14T09:18:51.168754+00:00",
   "city": "Bogor"
+ },
+ {
+  "slug": "raya-fest-manado-2027",
+  "title": "Raya Fest Manado",
+  "title_en": "Raya Fest Manado",
+  "category": "konser",
+  "venue": "Pohon Kasih Megamas, Manado",
+  "event_date": "2027-01-30",
+  "end_date": null,
+  "lineup": "Shanna Shannon, Ecko Show, Fresly Nikijuluw, The Lantis, Enau",
+  "price_label": "Mulai Rp100.000",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6ZF84M5W8EK1RK7S7SE93MM/800w.webp",
+  "ticket_url": "https://infokonser.id/out/tickets/01M6ZSHEBDNZM4W2BH8XEVPNFC",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Manado"
  },
  {
   "slug": "kadinfest-2027-bekasi-2027-01-30",
@@ -2910,34 +2910,19 @@
   "city": "Bekasi"
  },
  {
-  "slug": "nancy-ajram-jakarta-2027",
-  "title": "Nancy Ajram Live in Jakarta 2027",
-  "title_en": "Nancy Ajram Live in Jakarta 2027",
+  "slug": "exo-kase-silent-city-fancon-jakarta-2027",
+  "title": "EXO-KASE Fancon Tour \"SILENT CITY\" in Jakarta",
+  "title_en": "EXO-KASE Fancon Tour \"SILENT CITY\" in Jakarta",
   "category": "konser",
-  "venue": "Istora Senayan, Jakarta",
+  "venue": "Beach City International Stadium, Ancol",
   "event_date": "2027-01-30",
   "end_date": null,
-  "lineup": "Nancy Ajram",
-  "price_label": "Mulai Rp1.150.000 (cek situs resmi)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009000383-539631.jpg",
-  "ticket_url": "https://nancyajramjakarta.com/",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "lineup": "EXO-KASE",
+  "price_label": "Rp1.200.000–Rp3.200.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643828996-589018.jpg",
+  "ticket_url": "https://www.kaisehunjakarta2027.com",
+  "created_at": "2026-12-07T05:10:55.990553+00:00",
   "city": "Jakarta"
- },
- {
-  "slug": "swarafest-cerita-penuh-makna-samarinda-2027",
-  "title": "SwaraFest: Cerita Penuh Makna",
-  "title_en": "SwaraFest: Cerita Penuh Makna",
-  "category": "konser",
-  "venue": "Lap. Parkir GOR Kadrie Oening, Sempaja, Samarinda",
-  "event_date": "2027-01-31",
-  "end_date": null,
-  "lineup": "Sal Priadi",
-  "price_label": "Rp130.000-Rp300.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795007095516-539591.webp",
-  "ticket_url": "https://www.yesplis.com/event/swarafest-cerita-penuh-makna",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Samarinda"
  },
  {
   "slug": "pestasic-2027-cirebon-2027-01-31",
@@ -2953,6 +2938,21 @@
   "ticket_url": "https://tunaipay.com/events/pestasic",
   "created_at": "2026-12-03T05:30:12.230321+00:00",
   "city": "Cirebon"
+ },
+ {
+  "slug": "swarafest-cerita-penuh-makna-samarinda-2027",
+  "title": "SwaraFest: Cerita Penuh Makna",
+  "title_en": "SwaraFest: Cerita Penuh Makna",
+  "category": "konser",
+  "venue": "Lap. Parkir GOR Kadrie Oening, Sempaja, Samarinda",
+  "event_date": "2027-01-31",
+  "end_date": null,
+  "lineup": "Sal Priadi",
+  "price_label": "Rp130.000-Rp300.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795007095516-539591.webp",
+  "ticket_url": "https://www.yesplis.com/event/swarafest-cerita-penuh-makna",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Samarinda"
  },
  {
   "slug": "maroon-5-jakarta-2027",
@@ -3030,21 +3030,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "gemaria-fest-singkawang-2027-03-20",
-  "title": "Gemaria Fest 2027 Singkawang",
-  "title_en": "Gemaria Fest 2027 Singkawang",
-  "category": "konser",
-  "venue": "Stadion Kridasana, Singkawang",
-  "event_date": "2027-03-20",
-  "end_date": null,
-  "lineup": "Dewa 19 feat. Ello\nMr. Jono & Joni",
-  "price_label": "Mulai Rp219.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904037583-599750.jpg",
-  "ticket_url": "https://snaptix.id/events/gemaria-fest-2027",
-  "created_at": "2026-12-10T11:58:37.481316+00:00",
-  "city": "Singkawang"
- },
- {
   "slug": "txt-steal-the-wind-jakarta-2027",
   "title": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
   "title_en": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
@@ -3058,6 +3043,21 @@
   "ticket_url": null,
   "created_at": "2026-11-18T09:17:49.690377+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "gemaria-fest-singkawang-2027-03-20",
+  "title": "Gemaria Fest 2027 Singkawang",
+  "title_en": "Gemaria Fest 2027 Singkawang",
+  "category": "konser",
+  "venue": "Stadion Kridasana, Singkawang",
+  "event_date": "2027-03-20",
+  "end_date": null,
+  "lineup": "Dewa 19 feat. Ello\nMr. Jono & Joni",
+  "price_label": "Mulai Rp219.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904037583-599750.jpg",
+  "ticket_url": "https://snaptix.id/events/gemaria-fest-2027",
+  "created_at": "2026-12-10T11:58:37.481316+00:00",
+  "city": "Singkawang"
  },
  {
   "slug": "neverland-bandung-2027-03-21",
@@ -3285,21 +3285,6 @@
   "city": "Purwokerto"
  },
  {
-  "slug": "vtrn-soundwave-yogyakarta-2027-05-08",
-  "title": "VTRN Soundwave 2027 — Forbidden Love",
-  "title_en": "VTRN Soundwave 2027 — Forbidden Love",
-  "category": "festival",
-  "venue": "Stadion Mandala krida",
-  "event_date": "2027-05-08",
-  "end_date": "2027-05-09",
-  "lineup": "Grrrl Gang\nKilling Me Inside Reunion\nFor Revenge\nMeowning\nThe Jeblogs\nPerunggu\n510\nNOIRE\nThreesixty",
-  "price_label": "Rp120.000-Rp200.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796565696469-587849.jpg",
-  "ticket_url": "https://tuktix.id/event/vtrn-soundwave-6ab4b8b0a6812",
-  "created_at": "2026-12-06T13:59:45.358765+00:00",
-  "city": "Yogyakarta"
- },
- {
   "slug": "iu-world-tour-concert-jakarta-2027",
   "title": "IU World Tour Concert 2027 – Jakarta",
   "title_en": "IU World Tour Concert 2027 – Jakarta",
@@ -3313,6 +3298,21 @@
   "ticket_url": "https://www.edam-ent.com/",
   "created_at": "2026-11-24T19:45:41.401095+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "vtrn-soundwave-yogyakarta-2027-05-08",
+  "title": "VTRN Soundwave 2027 — Forbidden Love",
+  "title_en": "VTRN Soundwave 2027 — Forbidden Love",
+  "category": "festival",
+  "venue": "Stadion Mandala krida",
+  "event_date": "2027-05-08",
+  "end_date": "2027-05-09",
+  "lineup": "Grrrl Gang\nKilling Me Inside Reunion\nFor Revenge\nMeowning\nThe Jeblogs\nPerunggu\n510\nNOIRE\nThreesixty",
+  "price_label": "Rp120.000-Rp200.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796565696469-587849.jpg",
+  "ticket_url": "https://tuktix.id/event/vtrn-soundwave-6ab4b8b0a6812",
+  "created_at": "2026-12-06T13:59:45.358765+00:00",
+  "city": "Yogyakarta"
  },
  {
   "slug": "ruang-berpesta-2027-sukabumi-2027-05-16",
@@ -3330,21 +3330,6 @@
   "city": "Sukabumi"
  },
  {
-  "slug": "music-in-paradise-2027-2027-05-22",
-  "title": "Music in Paradise 2027",
-  "title_en": "Music in Paradise 2027",
-  "category": "festival",
-  "venue": "Inter Continental Bali Resort, Jimbaran",
-  "event_date": "2027-05-22",
-  "end_date": "2027-05-29",
-  "lineup": "Birds of Tokyo, The Rubens, Pete Murray",
-  "price_label": null,
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904882578-599791.jpg",
-  "ticket_url": "https://www.ihg.com/intercontinental/hotels/us/en/bali/dpsha/hoteldetail",
-  "created_at": "2026-12-10T11:27:44.043393+00:00",
-  "city": "Badung"
- },
- {
   "slug": "jogjajanan-2027-2027-05-22",
   "title": "Jogjajanan 2027",
   "title_en": "Jogjajanan 2027",
@@ -3358,6 +3343,21 @@
   "ticket_url": "https://www.yesplis.com/event/jogjajanan2027",
   "created_at": "2026-12-10T11:27:44.043393+00:00",
   "city": "Yogyakarta"
+ },
+ {
+  "slug": "music-in-paradise-2027-2027-05-22",
+  "title": "Music in Paradise 2027",
+  "title_en": "Music in Paradise 2027",
+  "category": "festival",
+  "venue": "Inter Continental Bali Resort, Jimbaran",
+  "event_date": "2027-05-22",
+  "end_date": "2027-05-29",
+  "lineup": "Birds of Tokyo, The Rubens, Pete Murray",
+  "price_label": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904882578-599791.jpg",
+  "ticket_url": "https://www.ihg.com/intercontinental/hotels/us/en/bali/dpsha/hoteldetail",
+  "created_at": "2026-12-10T11:27:44.043393+00:00",
+  "city": "Badung"
  },
  {
   "slug": "cherrypop-2027-dunia-dalam-berita-yogyakarta",
