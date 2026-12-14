@@ -294,7 +294,7 @@ def artist_page(l,a):
     ogd=desc[:200]; ogi=f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"
     data=" ".join(f'data-{k}="{esc(v)}"' for k,v in (("l-ended",t["a_ended"]),("l-live",t["a_live"]),("l-today",t["a_today"]),("l-tmrw",t["a_tmrw"]),("l-in",t["a_in"]),("l-none",t["a_nosched"]),("l-lead",t["a_next"]),("l-none2",t["a_none"]),("l-all",t["a_all_ev"]),("l-less",t["a_less_ev"]),("l-more",t["a_more_links"])))
     return f"""<!DOCTYPE html>
-<html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="{l}" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)} | GoWithDME</title><meta name="description" content="{esc(desc[:300])}">
 <link rel="canonical" href="{u}"><link rel="alternate" hreflang="{l}" href="{u}"><link rel="alternate" hreflang="{o}" href="{BASE}/{o}/{a['slug']}"><link rel="alternate" hreflang="x-default" href="{BASE}/id/{a['slug']}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="GoWithDME"><meta property="og:locale" content="{"id_ID" if l=="id" else "en_US"}"><meta property="og:url" content="{u}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(ogd)}"><meta property="og:image" content="{ogi}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(ogd)}">
@@ -369,7 +369,6 @@ FT={"id":{"tag":"Direktori artis dan pengisi acara GoWithDME: jadwal tampil dan 
  "g_help":"Help & legal","h_about":"About","h_help":"Help","h_contact":"Contact","h_terms":"Terms","h_priv":"Privacy","h_copy":"Copyright","h_ig":"Instagram",
  "no_sell":"GoWithDME does not sell tickets. Buy through the organizer's official channel.","upd":"Data updated {d} (WIB)","rights":"All rights reserved."}}
 DOCS="https://docs.gowithdme.com"
-OWNER_NAME="Kalfin Agus Setiawan"  # sama dengan footer docs (hak cipta)
 def site_footer(l,base=""):
     # base="" untuk halaman di id/ atau en/ (tautan relatif); base="/id/" untuk halaman akar (404, pemilih bahasa).
     f=FT[l]; t=TX[l]
@@ -386,7 +385,7 @@ def site_footer(l,base=""):
     return (f'<footer class="gf" lang="{l}" aria-label="{esc(f["aria"])}"><div class="gf-in">'
       f'<div class="gf-top"><a class="gf-logo" href="{MAIN}/{l}/" aria-label="GoWithDME">{LOGO_MARK}{LOGO_WORD}</a><p>{esc(f["tag"])}</p></div>'
       f'<div class="gf-cols">{grp("a",f["g_art"],art)}{grp("e",f["g_exp"],exp)}{grp("t",f["g_tool"],tool)}{grp("s",f["g_svc"],svc)}{grp("h",f["g_help"],help_)}</div>'
-      f'<div class="gf-bot"><p>{esc(t["note"])}</p><p>{esc(f["no_sell"])}</p><p>{esc(f["upd"].format(d=fdate(l,_NOW)))} · <a href="https://www.instagram.com/gowithdme" rel="noopener">{esc(f["h_ig"])} @gowithdme</a></p><p>&copy; {yr} {OWNER_NAME} · <a href="{MAIN}/{l}/">GoWithDME</a>. {esc(f["rights"])}</p></div></div></footer>')
+      f'<div class="gf-bot"><p>{esc(t["note"])}</p><p>{esc(f["no_sell"])}</p><p>{esc(f["upd"].format(d=fdate(l,_NOW)))} · <a href="https://www.instagram.com/gowithdme" rel="noopener">{esc(f["h_ig"])} @gowithdme</a></p><p>&copy; {yr} <a href="{MAIN}/{l}/">GoWithDME</a>. {esc(f["rights"])}</p></div></div></footer>')
 
 def site_bar(l,lang_href=""):
     t=TX[l]; o="en" if l=="id" else "id"
@@ -441,7 +440,7 @@ def artist_index(l):
     cards="".join(_axcard(l,a,0,i<3) for i,a in enumerate(items))
     chips=f'<button type="button" data-l="" aria-pressed="true">{t["a_all_l"]}</button>'+"".join(f'<button type="button" data-l="{c}" aria-pressed="false">{c}</button>' for c in letters)
     return f"""<!DOCTYPE html>
-<html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="{l}" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{t["a_index_t"]} | GoWithDME</title><meta name="description" content="{esc(t["a_index_d"])}">
 <link rel="canonical" href="{u}"><link rel="alternate" hreflang="{l}" href="{u}"><link rel="alternate" hreflang="{o}" href="{BASE}/{o}/"><link rel="alternate" hreflang="x-default" href="{BASE}/id/">
 <meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -519,7 +518,7 @@ def ranking_page(l):
     ogi=f"{BASE}/og/{card}" if card else f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"
     ogw='<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' if card else ""
     return f"""<!DOCTYPE html>
-<html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="{l}" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(t["rk_t"])} | GoWithDME</title><meta name="description" content="{esc(t["rk_d"])}">
 <link rel="canonical" href="{u}"><link rel="alternate" hreflang="{l}" href="{u}"><link rel="alternate" hreflang="{o}" href="{BASE}/{o}/{RK_SLUG[o]}"><link rel="alternate" hreflang="x-default" href="{BASE}/id/{RK_SLUG['id']}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="GoWithDME"><meta property="og:locale" content="{"id_ID" if l=="id" else "en_US"}"><meta property="og:url" content="{u}"><meta property="og:title" content="{esc(t["rk_t"])}"><meta property="og:description" content="{esc(t["rk_d"])}"><meta property="og:image" content="{ogi}">{ogw}<meta name="twitter:card" content="{"summary_large_image" if card else "summary"}"><meta name="twitter:title" content="{esc(t["rk_t"])}"><meta name="twitter:description" content="{esc(t["rk_d"])}"><meta name="twitter:image" content="{ogi}">
@@ -557,7 +556,7 @@ _CSS=("*{box-sizing:border-box}:root{--ink:#1d1d1f;--mute:#6e6e73;--faint:#8e8e9
  "main p{margin:0 0 24px;color:#6e6e73;font-size:15px}main nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}"
  "main a{padding:12px 22px;border-radius:12px;border:1px solid #0e5a46;color:#0e5a46;text-decoration:none;font-weight:600;font-size:15px}"
  "main a.pri{background:#0e5a46;color:#fff}a:focus-visible{outline:3px solid #34d399;outline-offset:2px}.gf{margin-top:0}"
- "@media(prefers-color-scheme:dark){:root{--ink:#f5f5f7;--mute:#a1a1a6;--faint:#8e8e93;--line:#2c2c30;--brand:#4fc9a4;--card:#1a1a1d;--accent:#FF6A33}body{background:#111113;color:#f5f5f7}main p{color:#a1a1a6}main a{border-color:#4fc9a4;color:#4fc9a4}main a.pri{background:#4fc9a4;color:#062a20}}")
+ "")
 _T=TX_ROOT={"id":("Daftar Artis & Pengisi Acara","Daftar artis dan pengisi acara konser dan festival di Indonesia beserta jadwalnya."),
             "en":("Artists & Performers","Artists and performers at concerts and festivals in Indonesia, with their dates.")}
 _w(ROOT+"/index.html",f'''<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0E5A46">
