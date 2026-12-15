@@ -311,12 +311,6 @@
  "syndrama": {
   "name": "Syndrama"
  },
- "the-knck": {
-  "name": "THE KNCK"
- },
- "thekick": {
-  "name": "THEKICK"
- },
  "threesixty": {
   "name": "Threesixty"
  },
@@ -1177,12 +1171,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02763c9f9a15bce0d01af6f420"
- },
- "portura": {
-  "name": "Portura"
- },
- "scaller": {
-  "name": "Scaller"
  },
  "anggis-devaki": {
   "name": "Anggis Devaki",
@@ -2778,15 +2766,6 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517476ca0fc780547f501ef06ecd"
  },
- "bin-idris": {
-  "name": "Bin Idris"
- },
- "thee-marloes": {
-  "name": "Thee Marloes"
- },
- "jo-soegono": {
-  "name": "Jo Soegono"
- },
  "rossa": {
   "name": "Rossa",
   "genre": "Pop, R&B, Balada",
@@ -2907,5 +2886,181 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517441f3b91c5c5bf6651da98956"
+ },
+ "fanada": {
+  "name": "Fanada"
+ },
+ "nancy-band": {
+  "name": "Nancy Band"
+ },
+ "dj-dharma": {
+  "name": "DJ Dharma"
+ },
+ "pria-project": {
+  "name": "Pria Project"
+ },
+ "sarada-ethnic": {
+  "name": "Sarada Ethnic"
+ },
+ "mc-big-baby": {
+  "name": "MC Big Baby"
+ },
+ "gn-band": {
+  "name": "GN Band"
+ },
+ "fajar": {
+  "name": "Fajar"
+ },
+ "apiss": {
+  "name": "Apiss"
+ },
+ "portura": {
+  "name": "Portura",
+  "genre": "Rock alternatif",
+  "bio_singkat": "Unit rock alternatif beranggotakan lima musisi dari proyek musik berbeda: Iga Massardi, Fathia Izzati (vokal), John Paul Patton, Enrico Octaviano, dan Bilal Indrajaya. Debut lewat single \"Ye Ye Ye\" (18 September 2026) dengan dukungan Lintas Resonan, disusul mini album debut \"FRAMES\" pada Oktober 2026.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6imn87DXA6kYdRAVPs1rUG"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/por.tura"
+   }
+  ]
+ },
+ "thee-marloes": {
+  "name": "Thee Marloes",
+  "genre": "Soul, retro soul, jazz pop",
+  "kota_asal": "Surabaya",
+  "bio_singkat": "Trio soul asal Surabaya: Natassya Sianturi (vokal, keyboard), Sinatrya Dharaka (gitar, produser), dan Tommy Satwick (drum). Memadukan retro soul, jazz, dan pop dengan sentuhan Indonesia. Album debut \"Perak\" (2024) dan album kedua \"Di Hotel Malibu\" (22 Mei 2026) dirilis lewat Big Crown Records.",
+  "label": "Big Crown Records",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0rTTgwJUHLQWqQV9sNvcbE"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/theemarloes/"
+   },
+   {
+    "platform": "website",
+    "url": "https://theemarloes.bandcamp.com/"
+   }
+  ]
+ },
+ "scaller": {
+  "name": "Scaller",
+  "genre": "Alternative rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2012,
+  "bio_singkat": "Duo alternative rock asal Jakarta yang dibentuk Reney Karamoy dan Stella Gareth. Album debut \"Senses\" (2017) dan album kedua \"Noises & Clarity\" (2022, Archangel Records). Meraih penghargaan Rookie of the Year dari Rolling Stone Indonesia pada 2017.",
+  "label": "Archangel Records",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6IjWOreXe5zdIiRpDD4stM"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/scaller_id"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/scaller/637848886"
+   },
+   {
+    "platform": "x",
+    "url": "https://twitter.com/SCALLER_ID"
+   }
+  ]
+ },
+ "bin-idris": {
+  "name": "Bin Idris",
+  "genre": "Folk, folk rock",
+  "bio_singkat": "Nama solo Haikal Azizi, vokalis-gitaris band psychedelic rock Sigmun, dengan musik folk yang lebih tenang dan murung. Album: \"Bin Idris\" (2016), \"Anjing Tua\" (2018), dan \"III\" (2025).",
+  "label": "Orange Cliff Records",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1NWQaDr8SmaIKtiNz0GBG8"
+   }
+  ]
+ },
+ "the-kick": {
+  "name": "The Kick",
+  "genre": "Rock, indie",
+  "kota_asal": "Yogyakarta",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Band rock asal Kotagede, Yogyakarta, terbentuk 2016: Jiwe (vokal), Ammar (gitar), Adit (bass), dan Rizky (drum). Mengangkat keresahan anak muda pinggiran kota. Karya: \"Suburban Terror\" (2021), album \"Rangsang\" (2023), \"Renaisan\" (2024), dan single \"Ambang Batas\" (2026). Tampil beberapa kali di Cherrypop.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5acyN68XSrCN4Jl9miQE1O"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/thekick_"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/gh/artist/the-kick/1694022494"
+   }
+  ]
+ },
+ "jo-soegono": {
+  "name": "Jo Soegono",
+  "genre": "Samba, bossa nova, latin jazz",
+  "bio_singkat": "Penyanyi-penulis lagu yang berkarya di Jakarta, mengolah samba, bossa nova, dan latin jazz dengan lirik berbahasa Indonesia. Album \"Prof Jo\" (2025) dan EP \"Rasa&Rasa\" (2026) bersama PLP Records. Lagu \"Hujan Deras\" mencuri perhatian di kancah underground.",
+  "label": "PLP Records",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4g10GFwD6GAtYbugb9Ur7p"
+   },
+   {
+    "platform": "linktree",
+    "url": "https://linktr.ee/JoSoegono"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/jo-soegono/1572403656"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://music.youtube.com/channel/UC1DUNqRBwwV-jo2n73nrQSA"
+   }
+  ]
+ },
+ "raissa-anggiani": {
+  "name": "Raissa Anggiani",
+  "genre": "Folk-pop, bedroom pop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2020,
+  "bio_singkat": "Penyanyi-penulis lagu kelahiran Jakarta (21 Februari 2004). Debut 2020 lewat duet \"if u could see me cryin' in my room\" bersama Arash Buana. \"Kau Rumahku\" (2022) menembus 10 besar tangga lagu mingguan Spotify Indonesia dan ia menjadi artis Spotify RADAR Indonesia 2022.",
+  "label": "Alfa Records",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/11k3Y6uyixbyGfgPl8qZTZ"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/raissanggiani"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@anggianirai"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/anggianiraissa"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@Raissanggiani"
+   }
+  ]
  }
 }
