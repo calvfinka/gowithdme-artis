@@ -612,6 +612,40 @@
  "oliver-sykes": {
   "name": "Oliver Sykes"
  },
+ "dita-karang": {
+  "name": "Dita Karang",
+  "genre": "Pop",
+  "kota_asal": "Yogyakarta",
+  "tahun_aktif_mulai": 2020,
+  "bio_singkat": "Penyanyi dan penulis lagu asal Yogyakarta. Pada 2020 ia debut sebagai anggota Secret Number dan tercatat sebagai WNI pertama yang menjadi idol K-pop. Setelah meninggalkan grup pada April 2025, ia memulai karier solo lewat single “Love So Sweet” (Oktober 2025). Kini bernaung di HIGHBREED Entertainment dan merilis single “LOOK!” pada 27 November 2026.",
+  "label": "HIGHBREED Entertainment",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5GuhO36ekIQ6CLM3x22IiO"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/okaydeets"
+   },
+   {
+    "platform": "linktree",
+    "url": "https://linktr.ee/heydeets"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/hey__deets"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@hey__deets"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@ditadeets"
+   }
+  ]
+ },
  "reality-club": {
   "name": "Reality Club",
   "genre": "Indie Rock, Alternative Rock, Indie Pop",
@@ -836,9 +870,6 @@
  },
  "flanella": {
   "name": "Flanella"
- },
- "dita-karang": {
-  "name": "Dita Karang"
  },
  "weekenders-service-crew": {
   "name": "Weekenders Service Crew"
@@ -2639,30 +2670,6 @@
    }
   ]
  },
- "kalarupa": {
-  "name": "Kalarupa",
-  "genre": "Alternative, shoegaze",
-  "kota_asal": "Jawa Tengah",
-  "bio_singkat": "Band alternative/shoegaze asal Jawa Tengah. Single perdana mereka, \"Afterna\", dirilis pada 12 April 2026 dan bercerita tentang awal kehidupan manusia setelah kematian.",
-  "links": [
-   {
-    "platform": "website",
-    "url": "https://kalarupa.bandcamp.com"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/0yaE3ClG0KGamfv3G1jy2j"
-   },
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/kalarupa.band"
-   },
-   {
-    "platform": "tiktok",
-    "url": "https://www.tiktok.com/@kalarupa.band"
-   }
-  ]
- },
  "tears-dont-lie": {
   "name": "Tears Don't Lie",
   "genre": "Emo, post-hardcore, alternative rock",
@@ -2689,6 +2696,30 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/skobarrrrrr"
+   }
+  ]
+ },
+ "kalarupa": {
+  "name": "Kalarupa",
+  "genre": "Alternative, shoegaze",
+  "kota_asal": "Tegal",
+  "bio_singkat": "Band alternative/shoegaze asal Tegal, Jawa Tengah. Single perdana mereka, \"Afterna\", dirilis pada 12 April 2026 dan bercerita tentang awal kehidupan manusia setelah kematian.",
+  "links": [
+   {
+    "platform": "website",
+    "url": "https://kalarupa.bandcamp.com"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0yaE3ClG0KGamfv3G1jy2j"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/kalarupa.band"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@kalarupa.band"
    }
   ]
  },
@@ -2736,6 +2767,30 @@
    {
     "platform": "website",
     "url": "https://rossaofficial.com"
+   }
+  ]
+ },
+ "ybrap": {
+  "name": "YBRAP",
+  "genre": "Hip hop / Rap",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Rapper dan penulis lagu asal Indonesia bernama Reza Oktovian, juga dikenal sebagai Reza Arap. Pada 2016 ia membentuk grup elektronik Weird Genius bersama Eka Gustiwana dan Billy Taner, lalu berkarya solo sebagai YB lewat lagu seperti “Hello Goodbye” (2021, bersama Heiakim). Pada September 2026 ia berkolaborasi dengan for Revenge dan Tepe di single “Museum Duka”. Ia juga aktif sebagai kreator konten.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7u6eYMzlO7UGHY4qvd8NXu"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/ybrap"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/yourbae"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@ybrap"
    }
   ]
  }
