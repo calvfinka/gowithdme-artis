@@ -2439,7 +2439,7 @@
   "end_date": "2026-12-31",
   "lineup": "The Kick, Colorcode, Musuffer, Fanada, Nancy Band, DJ Dharma",
   "price_label": "Gratis",
-  "poster_url": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797339110329-605517.jpg",
   "ticket_url": null,
   "created_at": "2026-12-15T12:28:32.737656+00:00",
   "city": "Magelang"
@@ -2775,21 +2775,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "kaha-fest-kapuas-hulu-2027",
-  "title": "Kaha Fest",
-  "title_en": "Kaha Fest",
-  "category": "konser",
-  "venue": "Stadion Uncak Kapuas Hulu, Kabupaten Kapuas Hulu",
-  "event_date": "2027-01-23",
-  "end_date": null,
-  "lineup": "Ecko Show, Younglex",
-  "price_label": "Info menyusul",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009475416-539638.jpg",
-  "ticket_url": "https://kahafest2026.vercel.app/#tiket",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Kapuas Hulu"
- },
- {
   "slug": "radio-show-tvone-reborn-kuningan-2027",
   "title": "Radio Show tvOne Reborn 2026 - Kuningan",
   "title_en": null,
@@ -2803,6 +2788,21 @@
   "ticket_url": "https://artatix.co.id/event/radio_show_reborn_kuningan?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAafOpVTfGB2GCp0aSPFeXuDMncT28-h7sVqbp7WD1WmJg79wOHw3iirq361GIw_aem_2k7H5lrRbnbCZFLQDh0GMw",
   "created_at": "2026-12-14T04:48:52.960911+00:00",
   "city": "Kuningan"
+ },
+ {
+  "slug": "kaha-fest-kapuas-hulu-2027",
+  "title": "Kaha Fest",
+  "title_en": "Kaha Fest",
+  "category": "konser",
+  "venue": "Stadion Uncak Kapuas Hulu, Kabupaten Kapuas Hulu",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "Ecko Show, Younglex",
+  "price_label": "Info menyusul",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009475416-539638.jpg",
+  "ticket_url": "https://kahafest2026.vercel.app/#tiket",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Kapuas Hulu"
  },
  {
   "slug": "the-two-of-us-afgan-rossa-bandung-2027-01-23",
