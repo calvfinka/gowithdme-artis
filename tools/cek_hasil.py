@@ -7,6 +7,9 @@ LANGS=("id","en")
 def exists(path):
     p=os.path.join(ROOT,path.lstrip("/"))
     return os.path.isfile(p) or os.path.isfile(p+".html") or os.path.isfile(os.path.join(p,"index.html"))
+try:
+    import json as _json; PROF=_json.load(open(f"{ROOT}/data/artists.json",encoding="utf-8"))
+except Exception: PROF={}
 pages=[]
 for l in LANGS:
     for f in sorted(os.listdir(f"{ROOT}/{l}")):
@@ -20,6 +23,12 @@ for pg in pages:
     if "../../" in s: err.append(f"{pg}: sisa path '../../' dari struktur lama")
     if re.search(r'(?:href|src)="(?:\.\./)?a/',s): err.append(f"{pg}: sisa tautan ke a/")
     if "{{" in s or "@@" in s: err.append(f"{pg}: ada penanda yang belum diganti")
+    # pratinjau tautan: og:image harus https; twitter:image (halaman artis) harus sama; foto artis dari data/artists.json wajib terpakai
+    _o=re.search(r'<meta property="og:image" content="([^"]*)"',s); _t=re.search(r'<meta name="twitter:image" content="([^"]*)"',s)
+    if _o and not _o.group(1).startswith("https://"): err.append(f"{pg}: og:image bukan https")
+    if _o and _t and _o.group(1)!=_t.group(1): err.append(f"{pg}: og:image dan twitter:image berbeda")
+    _sl=os.path.splitext(os.path.basename(pg))[0]; _ph=(PROF.get(_sl) or {}).get("photo","")
+    if _t and _ph.startswith("https://") and (not _o or _o.group(1)!=_ph): err.append(f"{pg}: foto artis ada di data/artists.json tetapi tidak dipakai di og:image")
     if '<footer class="gf"' not in s and "<footer hidden" not in s: err.append(f"{pg}: tidak ada footer terklasifikasi (site_footer)")
     elif s.count("</footer>")<(2 if pg=="404.html" else 1): err.append(f"{pg}: footer tidak lengkap")
     d=os.path.dirname(pg)

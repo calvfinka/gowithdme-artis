@@ -21,6 +21,15 @@ Tiap nama di kolom `lineup` sebuah event menjadi satu halaman artis (`/id/<slug>
 
 **Sinkron** (`.github/workflows/sinkron.yml`): sehari sekali (status "H-n" ikut segar), segera setelah event berline-up terbit (pemicu Supabase), saat `src/tools/js/css` diubah, atau manual di Actions > "Sinkron artis" > Run workflow. Workflow mengambil data, membangun, memeriksa hasil (`cek_hasil.py`), lalu commit bila berubah.
 
+## Pratinjau tautan (Twitter/X, Facebook, WhatsApp)
+Crawler media sosial tidak menjalankan JavaScript, jadi foto artis harus sudah ada di HTML. `tools/gen_events.py` mengambil foto tiap artis aktif ke
+`data/artists.json` (kunci `photo`), lalu `tools/build.py` memakainya untuk `og:image`, `twitter:image`, dan `image` di JSON-LD. Urutannya sama dengan halaman:
+foto Spotify (`artist_spotify_photo`, status `ok`) dulu, lalu foto unggahan utama yang sudah disetujui (`artist_photos`, bucket `artist-photos`).
+Hanya host yang dikenal yang diterima (Spotify CDN dan Supabase Storage milik kita), selebihnya diabaikan. Artis tanpa foto memakai gambar umum situs
+(1200x630, kartu `summary_large_image`); artis berfoto memakai foto persegi (kartu `summary`). Foto baru muncul di pratinjau setelah sinkron berikutnya
+(harian 04.17 WIB, atau Actions > "Sinkron artis" > Run workflow). `tools/cek_hasil.py` menghentikan workflow bila `og:image` bukan https, berbeda dari `twitter:image`,
+atau foto yang ada di data tidak terpakai. Media sosial menyimpan pratinjau lama; paksa segar lewat Facebook Sharing Debugger ("Scrape Again").
+
 ## Uji lokal
 ```
 python3 tools/gen_events.py          # ambil data terbaru (butuh internet)

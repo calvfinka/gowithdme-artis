@@ -291,13 +291,18 @@ def artist_page(l,a):
         {"@type":"ListItem","position":2,"name":t["a_all"],"item":f"{BASE}/{l}/"},
         {"@type":"ListItem","position":3,"name":nm,"item":u}]}
     fld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":ans}} for q,ans in qa]}
-    ogd=desc[:200]; ogi=f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"
+    # Pratinjau tautan: foto artis bila ada (dari data/artists.json, diisi gen_events.py), kalau tidak gambar umum situs.
+    # Foto persegi -> kartu Twitter "summary"; gambar umum 1200x630 -> "summary_large_image".
+    ph=pf.get("photo") or ""; ph=ph if ph.startswith("https://") else ""
+    if ph: ld["image"]=ph
+    ogd=desc[:200]; ogi=ph or f"{MAIN}/assets/og-image{'' if l=='id' else '-en'}.png"; tcard="summary" if ph else "summary_large_image"
+    ogwh="" if ph else '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
     data=" ".join(f'data-{k}="{esc(v)}"' for k,v in (("l-ended",t["a_ended"]),("l-live",t["a_live"]),("l-today",t["a_today"]),("l-tmrw",t["a_tmrw"]),("l-in",t["a_in"]),("l-none",t["a_nosched"]),("l-lead",t["a_next"]),("l-none2",t["a_none"]),("l-all",t["a_all_ev"]),("l-less",t["a_less_ev"]),("l-more",t["a_more_links"])))
     return f"""<!DOCTYPE html>
 <html lang="{l}" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)} | GoWithDME</title><meta name="description" content="{esc(desc[:300])}">
 <link rel="canonical" href="{u}"><link rel="alternate" hreflang="{l}" href="{u}"><link rel="alternate" hreflang="{o}" href="{BASE}/{o}/{a['slug']}"><link rel="alternate" hreflang="x-default" href="{BASE}/id/{a['slug']}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="GoWithDME"><meta property="og:locale" content="{"id_ID" if l=="id" else "en_US"}"><meta property="og:url" content="{u}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(ogd)}"><meta property="og:image" content="{ogi}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(ogd)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="GoWithDME"><meta property="og:locale" content="{"id_ID" if l=="id" else "en_US"}"><meta property="og:url" content="{u}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(ogd)}"><meta property="og:image" content="{ogi}">{ogwh}<meta property="og:image:alt" content="{esc(nm)}"><meta name="twitter:card" content="{tcard}"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(ogd)}"><meta name="twitter:image" content="{ogi}"><meta name="twitter:image:alt" content="{esc(nm)}">
 <meta name="theme-color" content="#0E5A46"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
