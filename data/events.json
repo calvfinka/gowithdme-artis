@@ -1644,7 +1644,7 @@
   "end_date": "2026-12-19",
   "lineup": "Raissa Anggiani, Pria Project, Sarada Ethnic, MC Big Baby, GN Band, Fajar, Apiss",
   "price_label": "Couple Rp199.000 · Paket 4 orang Rp399.000 (Rp99.750/tiket)",
-  "poster_url": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797338853600-605512.jpg",
   "ticket_url": "https://febfest.unsap.ac.id/",
   "created_at": "2026-12-15T12:28:32.737656+00:00",
   "city": "Sumedang"
@@ -2730,19 +2730,34 @@
   "city": "Garut"
  },
  {
-  "slug": "the-two-of-us-afgan-rossa-bandung-2027-01-23",
-  "title": "The Two of Us: Afgan Rossa Intimate Concert - Bandung",
-  "title_en": "The Two of Us: Afgan Rossa Intimate Concert - Bandung",
+  "slug": "enhypen-blood-saga-jakarta-2027",
+  "title": "ENHYPEN World Tour \"Blood Saga\" in Jakarta",
+  "title_en": "ENHYPEN World Tour \"Blood Saga\" in Jakarta",
   "category": "konser",
-  "venue": "Trans Convention Centre (TCC), Jl. Gatot Subroto No. 289, Bandung",
+  "venue": "Jakarta International Stadium (JIS), Jakarta Utara",
   "event_date": "2027-01-23",
   "end_date": null,
-  "lineup": "Afgan\nRossa",
-  "price_label": "Mulai Rp280.000 · Diamond Plus s.d. Rp5.000.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797273316757-604547.webp",
-  "ticket_url": "https://inspiretix.id",
-  "created_at": "2026-12-14T18:28:29.674316+00:00",
-  "city": "Bandung"
+  "lineup": "ENHYPEN",
+  "price_label": "Rp1.450.000 – Rp3.650.000 (belum termasuk pajak & biaya)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009410631-539637.jpg",
+  "ticket_url": "https://enhypeninjakarta.com/",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
+ },
+ {
+  "slug": "westlife-anniversary-tour-jakarta-2027",
+  "title": "Westlife — The Anniversary World Tour (Jakarta)",
+  "title_en": "Westlife — The Anniversary World Tour (Jakarta)",
+  "category": "konser",
+  "venue": "Stadion Utama Gelora Bung Karno (GBK), Senayan, Jakarta",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "Westlife",
+  "price_label": "Rp850.000 – Rp2.750.000 (belum termasuk pajak & biaya)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009350717-539636.jpg",
+  "ticket_url": "https://widget.loket.com/widget/ytuxagivpgcfvkxta",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "akmu-akdongdeul-jakarta-2027",
@@ -2758,6 +2773,36 @@
   "ticket_url": "https://www.loket.com/event/akmu-asia-tour-2027-akdongdeul-in-jakarta_wJDg",
   "created_at": "2026-11-21T18:26:06.213664+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "the-two-of-us-afgan-rossa-bandung-2027-01-23",
+  "title": "The Two of Us: Afgan Rossa Intimate Concert - Bandung",
+  "title_en": "The Two of Us: Afgan Rossa Intimate Concert - Bandung",
+  "category": "konser",
+  "venue": "Trans Convention Centre (TCC), Jl. Gatot Subroto No. 289, Bandung",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "Afgan\nRossa",
+  "price_label": "Mulai Rp280.000 · Diamond Plus s.d. Rp5.000.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797273316757-604547.webp",
+  "ticket_url": "https://inspiretix.id",
+  "created_at": "2026-12-14T18:28:29.674316+00:00",
+  "city": "Bandung"
+ },
+ {
+  "slug": "songlist-festival-cirebon-2027-01-23",
+  "title": "SONGLIST FESTIVAL",
+  "title_en": "SONGLIST FESTIVAL",
+  "category": "festival",
+  "venue": "AREA PARKIR, GRAGE CITY HUB CIREBON",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "510, INUL DARATISTA, Bernadya, King Nassar, Mahalini, Sal Priadi, Yono Bakrie",
+  "price_label": "Mulai dari Rp135.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795553045266-5Ocn3GtsUEVkOxoW-thumbnail1.png",
+  "ticket_url": "https://tikita.id/event/songlistfestival-2027",
+  "created_at": "2026-11-24T20:47:28.992487+00:00",
+  "city": "Cirebon"
  },
  {
   "slug": "kaha-fest-kapuas-hulu-2027",
@@ -2790,21 +2835,6 @@
   "city": "Sumbawa Barat"
  },
  {
-  "slug": "enhypen-blood-saga-jakarta-2027",
-  "title": "ENHYPEN World Tour \"Blood Saga\" in Jakarta",
-  "title_en": "ENHYPEN World Tour \"Blood Saga\" in Jakarta",
-  "category": "konser",
-  "venue": "Jakarta International Stadium (JIS), Jakarta Utara",
-  "event_date": "2027-01-23",
-  "end_date": null,
-  "lineup": "ENHYPEN",
-  "price_label": "Rp1.450.000 – Rp3.650.000 (belum termasuk pajak & biaya)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009410631-539637.jpg",
-  "ticket_url": "https://enhypeninjakarta.com/",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "radio-show-tvone-reborn-kuningan-2027",
   "title": "Radio Show tvOne Reborn 2026 - Kuningan",
   "title_en": null,
@@ -2820,34 +2850,19 @@
   "city": "Kuningan"
  },
  {
-  "slug": "westlife-anniversary-tour-jakarta-2027",
-  "title": "Westlife — The Anniversary World Tour (Jakarta)",
-  "title_en": "Westlife — The Anniversary World Tour (Jakarta)",
+  "slug": "campur-campur-fest-makassar-2027",
+  "title": "Campur-Campur Fest",
+  "title_en": "Campur-Campur Fest",
   "category": "konser",
-  "venue": "Stadion Utama Gelora Bung Karno (GBK), Senayan, Jakarta",
-  "event_date": "2027-01-23",
+  "venue": "Parkiran Phinisi Point, Makassar",
+  "event_date": "2027-01-24",
   "end_date": null,
-  "lineup": "Westlife",
-  "price_label": "Rp850.000 – Rp2.750.000 (belum termasuk pajak & biaya)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009350717-539636.jpg",
-  "ticket_url": "https://widget.loket.com/widget/ytuxagivpgcfvkxta",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
-  "slug": "songlist-festival-cirebon-2027-01-23",
-  "title": "SONGLIST FESTIVAL",
-  "title_en": "SONGLIST FESTIVAL",
-  "category": "festival",
-  "venue": "AREA PARKIR, GRAGE CITY HUB CIREBON",
-  "event_date": "2027-01-23",
-  "end_date": null,
-  "lineup": "510, INUL DARATISTA, Bernadya, King Nassar, Mahalini, Sal Priadi, Yono Bakrie",
-  "price_label": "Mulai dari Rp135.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795553045266-5Ocn3GtsUEVkOxoW-thumbnail1.png",
-  "ticket_url": "https://tikita.id/event/songlistfestival-2027",
-  "created_at": "2026-11-24T20:47:28.992487+00:00",
-  "city": "Cirebon"
+  "lineup": "AFGAN",
+  "price_label": "Mulai Rp128.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009292946-539635.webp",
+  "ticket_url": "https://campurcampurfest.my.id/daftar/campur-campur-fest-2027",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Makassar"
  },
  {
   "slug": "kapal-api-rame-rame-radio-cakra-festival-nu-katilu-bersama-ajm-empire-bandung-2027-01-24",
@@ -2863,21 +2878,6 @@
   "ticket_url": "https://linktr.ee/radiocakrabandungfm?utm_source=linktree_profile_share&ltsid=b8d22b2a-f476-453d-9b56-aee727f24701",
   "created_at": "2026-12-07T20:16:54.494761+00:00",
   "city": "Bandung"
- },
- {
-  "slug": "campur-campur-fest-makassar-2027",
-  "title": "Campur-Campur Fest",
-  "title_en": "Campur-Campur Fest",
-  "category": "konser",
-  "venue": "Parkiran Phinisi Point, Makassar",
-  "event_date": "2027-01-24",
-  "end_date": null,
-  "lineup": "AFGAN",
-  "price_label": "Mulai Rp128.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009292946-539635.webp",
-  "ticket_url": "https://campurcampurfest.my.id/daftar/campur-campur-fest-2027",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Makassar"
  },
  {
   "slug": "post-order-party-jakarta-2027-01-27",
@@ -2910,21 +2910,6 @@
   "city": "Magelang"
  },
  {
-  "slug": "ruang-berpesta-2027-cirebon-2027-01-29",
-  "title": "Ruang Berpesta 2027 - Cirebon",
-  "title_en": "Ruang Berpesta 2027 - Cirebon",
-  "category": "konser",
-  "venue": "Grage City Hub, Cirebon",
-  "event_date": "2027-01-29",
-  "end_date": "2027-01-29",
-  "lineup": "Perunggu, Dongker, Alkateri, The Jeblogs, Super Girlies",
-  "price_label": "Mulai Rp115.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796104413752-579124.jpg",
-  "ticket_url": "https://linktr.ee/ruangberpesta",
-  "created_at": "2026-12-01T05:13:18.473707+00:00",
-  "city": "Cirebon"
- },
- {
   "slug": "post-order-party-yogyakarta-2027-01-29",
   "title": "Post Order Party Yogyakarta",
   "title_en": "Post Order Party Yogyakarta",
@@ -2940,19 +2925,34 @@
   "city": "Yogyakarta"
  },
  {
-  "slug": "raya-fest-manado-2027",
-  "title": "Raya Fest Manado",
-  "title_en": "Raya Fest Manado",
+  "slug": "ruang-berpesta-2027-cirebon-2027-01-29",
+  "title": "Ruang Berpesta 2027 - Cirebon",
+  "title_en": "Ruang Berpesta 2027 - Cirebon",
   "category": "konser",
-  "venue": "Pohon Kasih Megamas, Manado",
+  "venue": "Grage City Hub, Cirebon",
+  "event_date": "2027-01-29",
+  "end_date": "2027-01-29",
+  "lineup": "Perunggu, Dongker, Alkateri, The Jeblogs, Super Girlies",
+  "price_label": "Mulai Rp115.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796104413752-579124.jpg",
+  "ticket_url": "https://linktr.ee/ruangberpesta",
+  "created_at": "2026-12-01T05:13:18.473707+00:00",
+  "city": "Cirebon"
+ },
+ {
+  "slug": "kadinfest-2027-bekasi-2027-01-30",
+  "title": "KADINFEST 2027",
+  "title_en": "KADINFEST 2027",
+  "category": "konser",
+  "venue": "Transera Waterpark, Bekasi",
   "event_date": "2027-01-30",
-  "end_date": null,
-  "lineup": "Shanna Shannon, Ecko Show, Fresly Nikijuluw, The Lantis, Enau",
-  "price_label": "Mulai Rp100.000",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6ZF84M5W8EK1RK7S7SE93MM/800w.webp",
-  "ticket_url": "https://infokonser.id/out/tickets/01M6ZSHEBDNZM4W2BH8XEVPNFC",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Manado"
+  "end_date": "2027-01-31",
+  "lineup": "Kotak, Tipe-X, Pasha Ungu, Kangen Band, Last Child, Slank, Vierratale, The Changcuters",
+  "price_label": "Festival Rp200.000/hari · VIP Rp250.000/hari",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795782832145-lineup-hari-1.webp",
+  "ticket_url": "https://kadinfest.id",
+  "created_at": "2026-11-27T12:14:42.95493+00:00",
+  "city": "Bekasi"
  },
  {
   "slug": "exo-kase-silent-city-fancon-jakarta-2027",
@@ -2967,21 +2967,6 @@
   "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643828996-589018.jpg",
   "ticket_url": "https://www.kaisehunjakarta2027.com",
   "created_at": "2026-12-07T05:10:55.990553+00:00",
-  "city": "Jakarta"
- },
- {
-  "slug": "nancy-ajram-jakarta-2027",
-  "title": "Nancy Ajram Live in Jakarta 2027",
-  "title_en": "Nancy Ajram Live in Jakarta 2027",
-  "category": "konser",
-  "venue": "Istora Senayan, Jakarta",
-  "event_date": "2027-01-30",
-  "end_date": null,
-  "lineup": "Nancy Ajram",
-  "price_label": "Mulai Rp1.150.000 (cek situs resmi)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009000383-539631.jpg",
-  "ticket_url": "https://nancyajramjakarta.com/",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
   "city": "Jakarta"
  },
  {
@@ -3000,21 +2985,6 @@
   "city": "Malang"
  },
  {
-  "slug": "kadinfest-2027-bekasi-2027-01-30",
-  "title": "KADINFEST 2027",
-  "title_en": "KADINFEST 2027",
-  "category": "konser",
-  "venue": "Transera Waterpark, Bekasi",
-  "event_date": "2027-01-30",
-  "end_date": "2027-01-31",
-  "lineup": "Kotak, Tipe-X, Pasha Ungu, Kangen Band, Last Child, Slank, Vierratale, The Changcuters",
-  "price_label": "Festival Rp200.000/hari · VIP Rp250.000/hari",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795782832145-lineup-hari-1.webp",
-  "ticket_url": "https://kadinfest.id",
-  "created_at": "2026-11-27T12:14:42.95493+00:00",
-  "city": "Bekasi"
- },
- {
   "slug": "grab-it-fast-2027-bogor",
   "title": "Grab It Fast 2027",
   "title_en": "Grab It Fast 2027",
@@ -3028,6 +2998,36 @@
   "ticket_url": "https://fasticket.id/acara/grab-it-fast-2027",
   "created_at": "2026-12-14T09:18:51.168754+00:00",
   "city": "Bogor"
+ },
+ {
+  "slug": "nancy-ajram-jakarta-2027",
+  "title": "Nancy Ajram Live in Jakarta 2027",
+  "title_en": "Nancy Ajram Live in Jakarta 2027",
+  "category": "konser",
+  "venue": "Istora Senayan, Jakarta",
+  "event_date": "2027-01-30",
+  "end_date": null,
+  "lineup": "Nancy Ajram",
+  "price_label": "Mulai Rp1.150.000 (cek situs resmi)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009000383-539631.jpg",
+  "ticket_url": "https://nancyajramjakarta.com/",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
+ },
+ {
+  "slug": "raya-fest-manado-2027",
+  "title": "Raya Fest Manado",
+  "title_en": "Raya Fest Manado",
+  "category": "konser",
+  "venue": "Pohon Kasih Megamas, Manado",
+  "event_date": "2027-01-30",
+  "end_date": null,
+  "lineup": "Shanna Shannon, Ecko Show, Fresly Nikijuluw, The Lantis, Enau",
+  "price_label": "Mulai Rp100.000",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6ZF84M5W8EK1RK7S7SE93MM/800w.webp",
+  "ticket_url": "https://infokonser.id/out/tickets/01M6ZSHEBDNZM4W2BH8XEVPNFC",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Manado"
  },
  {
   "slug": "pestasic-2027-cirebon-2027-01-31",
@@ -3135,21 +3135,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "txt-steal-the-wind-jakarta-2027",
-  "title": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
-  "title_en": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
-  "category": "konser",
-  "venue": "Venue diumumkan menyusul (Jakarta)",
-  "event_date": "2027-03-20",
-  "end_date": null,
-  "lineup": "TOMORROW X TOGETHER",
-  "price_label": "Harga belum diumumkan",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795004058851-539556.jpg",
-  "ticket_url": null,
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "gemaria-fest-singkawang-2027-03-20",
   "title": "Gemaria Fest 2027 Singkawang",
   "title_en": "Gemaria Fest 2027 Singkawang",
@@ -3163,6 +3148,21 @@
   "ticket_url": "https://snaptix.id/events/gemaria-fest-2027",
   "created_at": "2026-12-10T11:58:37.481316+00:00",
   "city": "Singkawang"
+ },
+ {
+  "slug": "txt-steal-the-wind-jakarta-2027",
+  "title": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
+  "title_en": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
+  "category": "konser",
+  "venue": "Venue diumumkan menyusul (Jakarta)",
+  "event_date": "2027-03-20",
+  "end_date": null,
+  "lineup": "TOMORROW X TOGETHER",
+  "price_label": "Harga belum diumumkan",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795004058851-539556.jpg",
+  "ticket_url": null,
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "neverland-bandung-2027-03-21",
@@ -3300,19 +3300,19 @@
   "city": "Cirebon"
  },
  {
-  "slug": "nct-wish-face-our-wish-jakarta-2027",
-  "title": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
-  "title_en": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
-  "category": "konser",
-  "venue": "ICE BSD Hall 5",
+  "slug": "tesyafest-vol-4-2027-04-10",
+  "title": "Tesyafest Vol. 4",
+  "title_en": "Tesyafest Vol. 4",
+  "category": "festival",
+  "venue": "PRPP Jawa Tengah, Semarang",
   "event_date": "2027-04-10",
-  "end_date": null,
-  "lineup": "NCT WISH",
-  "price_label": null,
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643492809-589012.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-07T05:10:55.990553+00:00",
-  "city": "Tangerang"
+  "end_date": "2027-04-11",
+  "lineup": "For Revenge, Perunggu, Alkateri, The Jeblogs, Dongker, Naykilla",
+  "price_label": "Mulai Rp149.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796903240156-599744.jpg",
+  "ticket_url": "https://saytix.id/tesyafest/tiket",
+  "created_at": "2026-12-10T11:27:44.043393+00:00",
+  "city": "Semarang"
  },
  {
   "slug": "m2m-two-tour-jakarta-2027",
@@ -3330,19 +3330,19 @@
   "city": "Jakarta"
  },
  {
-  "slug": "tesyafest-vol-4-2027-04-10",
-  "title": "Tesyafest Vol. 4",
-  "title_en": "Tesyafest Vol. 4",
-  "category": "festival",
-  "venue": "PRPP Jawa Tengah, Semarang",
+  "slug": "nct-wish-face-our-wish-jakarta-2027",
+  "title": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
+  "title_en": "NCT WISH – INTO THE WISH: Face Our WISH (Jakarta)",
+  "category": "konser",
+  "venue": "ICE BSD Hall 5",
   "event_date": "2027-04-10",
-  "end_date": "2027-04-11",
-  "lineup": "For Revenge, Perunggu, Alkateri, The Jeblogs, Dongker, Naykilla",
-  "price_label": "Mulai Rp149.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796903240156-599744.jpg",
-  "ticket_url": "https://saytix.id/tesyafest/tiket",
-  "created_at": "2026-12-10T11:27:44.043393+00:00",
-  "city": "Semarang"
+  "end_date": null,
+  "lineup": "NCT WISH",
+  "price_label": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643492809-589012.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-07T05:10:55.990553+00:00",
+  "city": "Tangerang"
  },
  {
   "slug": "soundria-vol-4-batam-2027-04-16",
