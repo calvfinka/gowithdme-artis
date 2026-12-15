@@ -2927,7 +2927,8 @@
     "platform": "instagram",
     "url": "https://www.instagram.com/por.tura"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174347b5f4a502ff4717e60deed"
  },
  "thee-marloes": {
   "name": "Thee Marloes",
@@ -2948,7 +2949,8 @@
     "platform": "website",
     "url": "https://theemarloes.bandcamp.com/"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174a7c1546afecb0959978454c2"
  },
  "scaller": {
   "name": "Scaller",
@@ -2974,7 +2976,8 @@
     "platform": "x",
     "url": "https://twitter.com/SCALLER_ID"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174aa445dc7da5c1da6cdc3aa0a"
  },
  "bin-idris": {
   "name": "Bin Idris",
@@ -2986,7 +2989,8 @@
     "platform": "spotify",
     "url": "https://open.spotify.com/artist/1NWQaDr8SmaIKtiNz0GBG8"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517417f20a145451dfdb483bc9eb"
  },
  "the-kick": {
   "name": "The Kick",
@@ -3007,7 +3011,8 @@
     "platform": "applemusic",
     "url": "https://music.apple.com/gh/artist/the-kick/1694022494"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174020a68bb22b44f62eb0b62be"
  },
  "jo-soegono": {
   "name": "Jo Soegono",
@@ -3031,7 +3036,8 @@
     "platform": "youtube",
     "url": "https://music.youtube.com/channel/UC1DUNqRBwwV-jo2n73nrQSA"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174901050e740a6f67b0f37ea50"
  },
  "raissa-anggiani": {
   "name": "Raissa Anggiani",
@@ -3061,6 +3067,7 @@
     "platform": "youtube",
     "url": "https://www.youtube.com/@Raissanggiani"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ccd57766ce41b90fac2703d3"
  }
 }
