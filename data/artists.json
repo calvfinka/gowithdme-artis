@@ -1235,6 +1235,13 @@
    }
   ]
  },
+ "toto": {
+  "name": "TOTO",
+  "genre": "Rock, pop rock, jazz fusion",
+  "kota_asal": "Los Angeles",
+  "tahun_aktif_mulai": 1977,
+  "bio_singkat": "Band rock asal Los Angeles yang dirintis David Paich dan Jeff Porcaro, dengan album debut pada 1978. Terkenal lewat “Hold the Line”, “Rosanna”, dan “Africa” (No. 1 Hot 100). Meraih enam Grammy pada 1983 lewat album Toto IV, termasuk Album of the Year dan Record of the Year, dengan penjualan lebih dari 50 juta rekaman. Kini diperkuat Steve Lukather, Joseph Williams, dan David Paich."
+ },
  "hindia": {
   "name": "Hindia",
   "genre": "Pop, Rock",
@@ -1352,9 +1359,6 @@
  },
  "meowning": {
   "name": "Meowning"
- },
- "toto": {
-  "name": "TOTO"
  },
  "hope": {
   "name": "HOPE!"
@@ -1606,15 +1610,6 @@
  },
  "berlin": {
   "name": "Berlin"
- },
- "bigbang": {
-  "name": "BIGBANG",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
-   }
-  ]
  },
  "blond-ish": {
   "name": "BLOND:ISH"
@@ -2791,6 +2786,62 @@
    {
     "platform": "youtube",
     "url": "https://www.youtube.com/@ybrap"
+   }
+  ]
+ },
+ "g-dragon": {
+  "name": "G-Dragon",
+  "genre": "K-pop, hip hop, dance-pop, R&B",
+  "kota_asal": "Seoul",
+  "tahun_aktif_mulai": 2006,
+  "bio_singkat": "Kwon Ji-yong, musisi K-pop asal Seoul (lahir 18 Agustus 1988) dan anggota BIGBANG yang debut pada 2006. Karya solonya antara lain “Heartbreaker” (2009), “That XX” (2012), “Who You?” (2013), dan EP “Kwon Ji Yong” (2017). Meninggalkan YG Entertainment pada 2023, bergabung dengan Galaxy Corporation pada Desember 2023, lalu merilis album “Übermensch” pada 2025.",
+  "label": "Galaxy Corporation"
+ },
+ "daesung": {
+  "name": "Daesung",
+  "genre": "K-pop, R&B, trot, rock",
+  "kota_asal": "Seoul",
+  "tahun_aktif_mulai": 2006,
+  "bio_singkat": "Kang Dae-sung (lahir 26 April 1989, Seoul), anggota BIGBANG sejak debut 2006 yang juga berkarier solo. Debut solo lewat single trot “Look at Me, Gwisoon” (2008), lalu “Cotton Candy” (2010) dan album Jepang “D’scover” (2013). Di Jepang dikenal sebagai D-Lite, serta aktif di acara TV dan teater musikal."
+ },
+ "taeyang": {
+  "name": "Taeyang",
+  "genre": "K-pop, hip hop, R&B, EDM",
+  "kota_asal": "Uijeongbu",
+  "tahun_aktif_mulai": 2006,
+  "bio_singkat": "Dong Young-bae (lahir 18 Mei 1988, Uijeongbu), anggota BIGBANG sejak debut 2006 dan penyanyi solo. Debut solo lewat EP “Hot” (2008), disusul album “Solar” (2010), “Rise” (2014) dengan single “Eyes, Nose, Lips”, dan “White Night” (2017). Pada 2023 ia merilis single “Vibe” bersama Jimin.",
+  "label": "The Black Label"
+ },
+ "joseph-williams": {
+  "name": "Joseph Williams",
+  "genre": "Hard rock, pop rock, film score",
+  "kota_asal": "Santa Monica",
+  "tahun_aktif_mulai": 1977,
+  "bio_singkat": "Joseph Stanley Williams (lahir 1 September 1960, Santa Monica, California), vokalis utama Toto pada 1986–1988 dan kembali sejak 2010. Juga penyanyi solo dan komposer musik film/TV. Menyanyikan Simba dewasa di film The Lion King (1994) lewat “Can You Feel the Love Tonight” dan “Hakuna Matata”, serta masuk nominasi Emmy 2003 untuk tema serial Miracles."
+ },
+ "steve-lukather": {
+  "name": "Steve Lukather",
+  "genre": "Hard rock, pop rock, jazz fusion",
+  "kota_asal": "Los Angeles",
+  "tahun_aktif_mulai": 1974,
+  "bio_singkat": "Steven Lee Lukather (lahir 21 Oktober 1957, Los Angeles), gitaris dan satu-satunya anggota pendiri Toto yang bertahan sejak awal. Meraih lima Grammy dan tercatat bermain di lebih dari 1.500 rekaman sebagai musisi sesi, termasuk album Thriller Michael Jackson (1982). Album solonya antara lain “I Found the Sun Again” (2021) dan “Bridges” (2023)."
+ },
+ "atmosphere-borneo": {
+  "name": "Atmosphere Borneo",
+  "genre": "Reggae",
+  "bio_singkat": "Band reggae yang tampil dengan nama Atmosphere Borneo Reggae. Terlibat dalam lagu “Mengapa” bersama Rey Savero dan tampil di rangkaian Lebaran Reggae. Dijadwalkan tampil di Pengasinan Bersatu Vol.3 – Rukun Semesta pada 9 Januari 2027 di Gunung Sindur, Bogor."
+ },
+ "bigbang": {
+  "name": "BIGBANG",
+  "genre": "K-pop, hip hop, dance, R&B",
+  "kota_asal": "Seoul",
+  "tahun_aktif_mulai": 2006,
+  "bio_singkat": "Grup K-pop asal Seoul bentukan YG Entertainment yang debut pada 19 Agustus 2006. Kini beranggotakan G-Dragon, Taeyang, dan Daesung setelah Seungri mundur (2019) dan T.O.P keluar (2023). Hits mereka antara lain “Lies”, “Haru Haru”, “Fantastic Baby”, “Bang Bang Bang”, dan “Still Life” (2022). Reuni sebagai trio di MAMA 2024; YG mengumumkan tur global 20 tahun pada Maret 2026.",
+  "label": "YG Entertainment",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX"
    }
   ]
  }
