@@ -1,0 +1,18 @@
+name: Cari Spotify via MusicBrainz
+on:
+  workflow_dispatch:
+    inputs:
+      jumlah: {description: "Berapa artis (kosong = semua, sekitar 15-20 menit)", default: "30"}
+permissions:
+  contents: read
+jobs:
+  cari:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 tools/spotify_dari_musicbrainz.py "${{ inputs.jumlah }}"
+      - uses: actions/upload-artifact@v4
+        with: {name: usulan-spotify, path: "usulan_spotify.*"}
