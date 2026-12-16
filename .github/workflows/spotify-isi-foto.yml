@@ -1,0 +1,23 @@
+name: Isi foto Spotify
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: "cek = tidak menulis, isi = tulis ke database", type: choice, options: [cek, isi], default: cek}
+permissions:
+  contents: read
+jobs:
+  isi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Cari dan isi foto
+        env:
+          SPOTIFY_ID: ${{ secrets.SPOTIFY_ID }}
+          SPOTIFY_SECRET: ${{ secrets.SPOTIFY_SECRET }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: python3 tools/spotify_isi_foto.py ${{ inputs.mode == 'isi' && '--isi' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: laporan-foto, path: laporan_foto.csv}
