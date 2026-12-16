@@ -108,6 +108,11 @@ def _ainitials(nm):
     w=[re.sub(r"^[^0-9A-Za-zÀ-￿]+","",x) for x in w]
     s="".join(x[0] for x in w[:2]) if len(w)>1 else (w[0][:2] if w else "?")
     return s.upper()
+def _avatar(slug,name):
+    # inisial + foto artis (data/artists.json) menimpanya; foto gagal dimuat -> inisial tetap tampil
+    ph=(PROF.get(slug) or {}).get("photo") or ""
+    img=f'<img src="{esc(ph)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">' if ph.startswith("https://") else ""
+    return esc(_ainitials(name))+img
 def _atitle(l,x): return x.get("title_en") if l=="en" and x.get("title_en") else x["title"]
 def _awhere(x):
     v=(x.get("venue") or "").strip(); c=(x.get("city") or "").strip()
@@ -236,7 +241,7 @@ def artist_page(l,a):
             +f'<div class="jj-c"><h3>{t["a_foot_cat"]}</h3><div class="hinfo">{catc}</div><p class="jj-s">{esc(t["a_foot_span"].format(a=span))}</p></div>'
             +(f'<div class="jj-c"><h3>{t["a_foot_price"]}</h3><p class="jj-p">{esc(prr)}</p></div>' if prr else "")+'</div></section>')
     rl=_arelated(a,comp)
-    relh=(f'<section class="sec"><h2>{t["a_rel_h"]}</h2><div class="rel">'+"".join(f'<a class="rc" href="{esc(b["slug"])}"><span class="mi" style="--h:{sum(map(ord,b["slug"]))%360}" aria-hidden="true">{esc(_ainitials(b["name"]))}</span><span><strong>{esc(b["name"])}</strong><small>{esc(t["a_rel_why"].format(c=c))}</small></span></a>' for b,c in rl)+'</div></section>') if rl else ""
+    relh=(f'<section class="sec"><h2>{t["a_rel_h"]}</h2><div class="rel">'+"".join(f'<a class="rc" href="{esc(b["slug"])}"><span class="mi" style="--h:{sum(map(ord,b["slug"]))%360}" aria-hidden="true">{_avatar(b["slug"],b["name"])}</span><span><strong>{esc(b["name"])}</strong><small>{esc(t["a_rel_why"].format(c=c))}</small></span></a>' for b,c in rl)+'</div></section>') if rl else ""
     lst=cur[1:] if nxe else cur
     up_h=(f'<section class="sec" id="sec-up"{"" if lst else " hidden"}><h2>{t["a_up"]} <em id="n-up">{len(cur)}</em></h2>'
           f'<ul class="evl" id="up">{cards(lst)}</ul>{all_btn("up-all",len(lst))}</section>')
@@ -256,7 +261,7 @@ def artist_page(l,a):
            f'<div><dd id="st-up">{len(cur)}</dd> <dt>{t["a_stat_up"]}</dt></div>'
            f'<div><dd>{len(cities)}</dd> <dt>{t["a_stat_city"]}</dt></div>'
            f'<div><dd>{nco}</dd> <dt>{t["a_stat_co"]}</dt></div></dl>')
-    withh=(f'<section class="sec"><h2>{t["a_with_h"]} {esc(nm)}</h2><div class="with">'+"".join(f'<a href="{esc(b["slug"])}"><span class="wa" style="--h:{sum(map(ord,b["slug"]))%360}" aria-hidden="true">{esc(_ainitials(b["name"]))}</span>{esc(b["name"])} <small>{t["a_with_n"].format(n=n)}</small></a>' for b,n in comp)+'</div></section>') if comp else ""
+    withh=(f'<section class="sec"><h2>{t["a_with_h"]} {esc(nm)}</h2><div class="with">'+"".join(f'<a href="{esc(b["slug"])}"><span class="wa" style="--h:{sum(map(ord,b["slug"]))%360}" aria-hidden="true">{_avatar(b["slug"],b["name"])}</span>{esc(b["name"])} <small>{t["a_with_n"].format(n=n)}</small></a>' for b,n in comp)+'</div></section>') if comp else ""
     # ---- FAQ: hanya pertanyaan yang jawabannya benar-benar ada di data ----
     qa=[(t["a_qwhen"].format(a=nm),(t["a_f_live_a"].format(t=_atitle(l,nxe),d=fdate(l,_aend(nxe))) if (nxe and _ast(nxe)=="live") else (nx if cur else t["a_qnone"].format(a=nm))))]
     ucity=[]
@@ -600,7 +605,9 @@ for a in ARTISTS.values():
     if all((x.get("end_date") or x["event_date"])[:10]<_OLD for x in a["events"]): continue
     alt="".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}/{x}/{a["slug"]}"/>' for x in LANGS)
     lm=max((x.get("created_at") or x["event_date"])[:10] for x in a["events"])
-    for l in LANGS: rows.append(f"<url><loc>{BASE}/{l}/{a['slug']}</loc><lastmod>{lm}</lastmod>{alt}</url>")
-_w(ROOT+"/sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'+"".join(rows)+"</urlset>\n")
+    ph=(PROF.get(a["slug"]) or {}).get("photo") or ""
+    img=f"<image:image><image:loc>{esc(ph)}</image:loc></image:image>" if ph.startswith("https://") else ""
+    for l in LANGS: rows.append(f"<url><loc>{BASE}/{l}/{a['slug']}</loc><lastmod>{lm}</lastmod>{alt}{img}</url>")
+_w(ROOT+"/sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+f'<xhtml:script src="js/sitemap-view.js?v={VER}" defer="defer"></xhtml:script>'+"".join(rows)+"</urlset>\n")
 _w(ROOT+"/robots.txt",f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print("selesai ->",BASE,"|",len(EV),"event,",len(ARTISTS),"artis,",len(rows),"URL di sitemap")
