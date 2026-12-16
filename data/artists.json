@@ -1950,9 +1950,6 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c06c47690751b5d442ef35bf"
  },
- "kale": {
-  "name": "Kale"
- },
  "karibata": {
   "name": "Karibata"
  },
@@ -2175,7 +2172,14 @@
   "name": "Rood and The Monroe"
  },
  "rrag": {
-  "name": "Rrag"
+  "name": "Rrag",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6tTVXxmZWe3xiWFNl2l1eV"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174dce7f167afc2e53d6a041178"
  },
  "rub-of-rub": {
   "name": "Rub of Rub"
@@ -3069,5 +3073,85 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ccd57766ce41b90fac2703d3"
+ },
+ "kale": {
+  "name": "Kale",
+  "genre": "Alternative rock",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 2017,
+  "bio_singkat": "Trio alternative rock asal Bandung yang terbentuk pada awal 2017 dan merilis single perdana “Happysad” pada April 2017. Dikenal lewat “Sermon”, “Brood”, “Dismal”, dan “Selamanya?”, serta EP debut “MISTAKE” (2024) yang bercerita tentang karakter fiktif bernama Jéms.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5yNF3n8SacvZy5i5zK7ERv"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cd6b310a9a83b2d82f39c37f"
+ },
+ "themilo": {
+  "name": "Themilo",
+  "genre": "Shoegaze, dream pop",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 1996,
+  "bio_singkat": "Band shoegaze/dream pop asal Bandung yang berawal pada 1996 sebagai proyek sampingan Ajie Gergaji. Merilis album penuh debut “Let Me Begin” (2003) dan kompilasi “Wasted Parts” (2017) lewat Anoa Records.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/59sKn5XeA4AI4WdrlW25aS"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174579d840b64b8997c3932daad"
+ },
+ "starrducc": {
+  "name": "starrducc",
+  "genre": "Indie pop",
+  "kota_asal": "Bogor",
+  "tahun_aktif_mulai": 2023,
+  "bio_singkat": "Band indie pop asal Bogor yang terbentuk pada 2023, digawangi kakak beradik dari The Jansen dengan Mirakei sebagai vokalis. Dua EP awalnya dirilis ulang di Jepang oleh P-Vine Records.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0nUXjxScWvmUE4Jkd1Uh2Y"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743418de2cc6397aaf055f1fb6"
+ },
+ "girl-and-her-bad-mood": {
+  "name": "Girl and Her Bad Mood",
+  "genre": "Shoegaze, dream pop",
+  "kota_asal": "Malang",
+  "bio_singkat": "Band shoegaze/dream pop asal Malang. Merilis dua lagu pada 2020, disusul EP “Bluest Year” pada akhir 2022.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6OrXXlULRd9rXVeFIzLbFr"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517464dc4ab60615d78ee30d3fa9"
+ },
+ "liburan-dirumah": {
+  "name": "Liburan Dirumah",
+  "genre": "Indie emo",
+  "kota_asal": "Yogyakarta",
+  "bio_singkat": "Band indie emo beranggotakan lima orang asal Yogyakarta, dengan nuansa musim panas yang lembut namun menyimpan amarah dan emosi.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0ejWqjQssQbcDtfhw0mx1m"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f16e9f28a856ca204a0dc418"
+ },
+ "hermione": {
+  "name": "Hermione",
+  "genre": "Alternatif",
+  "kota_asal": "Tangerang",
+  "bio_singkat": "Grup musik alternatif asal Ciledug, Tangerang. Merilis EP “Mellowness” (2024) dan single “I Do Believe Love at the First Sight” (2025).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1T467lyC5sHN4DQnV5AIuW"
+   }
+  ]
  }
 }
