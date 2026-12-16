@@ -212,9 +212,6 @@
  "lips-up": {
   "name": "Lips Up"
  },
- "littlefingers": {
-  "name": "Littlefingers"
- },
  "lixxy": {
   "name": "Lixxy"
  },
@@ -268,9 +265,6 @@
  },
  "radio-pak-macan": {
   "name": "Radio Pak Macan"
- },
- "raim-laode": {
-  "name": "Raim Laode"
  },
  "rangr": {
   "name": "Rangr"
@@ -344,6 +338,23 @@
  "zin-willy": {
   "name": "Zin Willy"
  },
+ "raim-laode": {
+  "name": "Raim Laode",
+  "genre": "Pop",
+  "kota_asal": "Wakatobi",
+  "tahun_aktif_mulai": 2014,
+  "bio_singkat": "Komika, aktor, dan penyanyi asal Wakatobi, Sulawesi Tenggara. Memulai karier sebagai komika di Stand Up Indo Kendari pada 2014 dan dikenal lewat Stand Up Comedy Academy 2 (Indosiar). Lagu \"Komang\" (2022) membuat namanya dikenal luas sebagai penyanyi.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/raimlaode"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN"
+   }
+  ]
+ },
  "percussion-soul": {
   "name": "PERCUSSION SOUL"
  },
@@ -379,30 +390,16 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174b82fda5641231b2d41a6a747"
  },
- "ayu-ting-ting": {
-  "name": "Ayu Ting Ting",
-  "genre": "Dangdut, pop",
-  "kota_asal": "Depok",
-  "tahun_aktif_mulai": 2006,
+ "littlefingers": {
+  "name": "Littlefingers",
+  "genre": "Jazz, electronic (jazztronica)",
+  "bio_singkat": "Trio jazztronica Indonesia yang memadukan jazz fusion dan musik elektronik, beranggotakan Chika Olivia (keyboard), Tjdika (bass), dan David Halim (drum). Album debut EUPHORIA dirilis 28 Januari 2022, terinspirasi band seperti Hiatus Kaiyote dan Moonchild.",
   "links": [
    {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/ayutingting92"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/ayu-ting-ting/1469437280"
-   },
-   {
-    "platform": "tiktok",
-    "url": "https://www.tiktok.com/@ayutingting"
-   },
-   {
     "platform": "spotify",
-    "url": "https://open.spotify.com/artist/3TKrakVauUGuCb4rqTvLSG/discography/all"
+    "url": "https://open.spotify.com/artist/7lNcVBJDzjh6sKNIiuh9kU"
    }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174de5faf5f15ea3cb20e14b5ad"
+  ]
  },
  "colorcode": {
   "name": "COLORCODE",
@@ -425,6 +422,32 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742ff157ebc4c4b78685ed5282"
+ },
+ "banda-neira": {
+  "name": "Banda Neira",
+  "genre": "folk",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 2012,
+  "bio_singkat": "Duo folk akustik asal Bandung yang dibentuk Ananda Badudu dan Rara Sekar pada 2012, dikenal dengan sebutan \"nelangsa pop\". Album Berjalan Lebih Jauh (2013) dan Yang Patah Tumbuh, Yang Hilang Berganti (2016) membesarkan namanya. Bubar Desember 2016, lalu kembali bersama vokalis baru Sasha Iguana lewat single Tak Apa Akui Lelah.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3f49JTIdjQTVVx2Y6ifVLc"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/bandaneira_official/"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/banda-neira/956115239"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/dibandaneira"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741b60759fc037d4155431e541"
  },
  "perunggu": {
   "name": "Perunggu",
@@ -466,6 +489,48 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174aacf892228a322f1415e168f"
  },
+ "ayu-ting-ting": {
+  "name": "Ayu Ting Ting",
+  "genre": "Dangdut, pop",
+  "kota_asal": "Depok",
+  "tahun_aktif_mulai": 2006,
+  "bio_singkat": "Penyanyi dangdut asal Depok bernama asli Ayu Rosmalina. Mulai bernyanyi di panggung kampung dan pernikahan sejak usia 14 tahun, lalu melejit pada 2011 lewat lagu \"Alamat Palsu\". Kini juga dikenal sebagai aktris dan pembawa acara.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/ayutingting92"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/ayu-ting-ting/1469437280"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@ayutingting"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3TKrakVauUGuCb4rqTvLSG/discography/all"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174de5faf5f15ea3cb20e14b5ad"
+ },
+ "ari-lesmana": {
+  "name": "Ari Lesmana",
+  "genre": "Indie, pop",
+  "kota_asal": "Pekanbaru",
+  "bio_singkat": "Musisi, vokalis, dan pencipta lagu asal Pekanbaru, Riau, yang dikenal sebagai vokalis band indie Fourtwnty (album debut Lelaku, 2015; kini hiatus). Berkarya juga sebagai solois dan kolaborator, antara lain lagu \"Sesi Potret\" bersama adiknya, enau, yang dirilis 30 Januari 2026.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/ari_lesmana"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3MMDw11m6HJrXlGOE3honc"
+   }
+  ]
+ },
  "the-adams": {
   "name": "The Adams",
   "genre": "Rock, Alternative rock, Indie rock, Power pop, Progressive rock, Pop rock",
@@ -484,31 +549,6 @@
    }
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f55137cc85ac67b73669ab4a"
- },
- "banda-neira": {
-  "name": "Banda Neira",
-  "genre": "folk",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 2012,
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/3f49JTIdjQTVVx2Y6ifVLc"
-   },
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/bandaneira_official/"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/banda-neira/956115239"
-   },
-   {
-    "platform": "x",
-    "url": "https://x.com/dibandaneira"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741b60759fc037d4155431e541"
  },
  "ajeng-febria": {
   "name": "Ajeng Febria",
@@ -583,9 +623,6 @@
  },
  "ava-brewok": {
   "name": "Ava Brewok"
- },
- "ari-lesmana": {
-  "name": "Ari Lesmana"
  },
  "the-calling": {
   "name": "The Calling"
