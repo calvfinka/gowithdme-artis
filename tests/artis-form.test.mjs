@@ -104,3 +104,13 @@ test("alur: form dibuka tanpa login; login baru diminta saat kirim; draf disimpa
   assert.match(src, /if \(k === "complete"\) return submitComplete\(f\);/);
   assert.match(src, /artist_replace_edit/); assert.match(src, /from\("artist_edits"\)\.insert/);
 });
+
+test("diskografi: teks <-> daftar, baris kosong dilewati, jenis dan tahun divalidasi", () => {
+  const r = parseList("discography", "MISTAKE | ep | 2024 | EP debut\nSermon");
+  assert.deepEqual(r.arr, [{ judul: "MISTAKE", jenis: "ep", tahun: 2024, catatan: "EP debut" }, { judul: "Sermon", jenis: "single", tahun: null, catatan: null }]);
+  assert.equal(parseList("discography", "X | mixtape").ok, false);
+  assert.deepEqual(rowsToList("discography", [{ judul: "", jenis: "single" }]), { ok: true, arr: [] });
+  assert.equal(rowsToList("discography", [{ judul: "X", jenis: "album", tahun: "24" }]).why, "tahun");
+  const P = { nama_panggung: "A", artist_discography: r.arr };
+  assert.equal(planEdits(P, {}, { nama_panggung: "A", discography: r.arr }).ops.filter((o) => o.field === "discography").length, 0);
+});
