@@ -205,7 +205,18 @@
   "name": "JPBS"
  },
  "kelompok-penerbang-roket": {
-  "name": "Kelompok Penerbang Roket"
+  "name": "Kelompok Penerbang Roket",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4CrAgvXjMysuImxrwMqXSG"
+   },
+   {
+    "platform": "website",
+    "url": "https://kelompokpenerbangroket.bandcamp.com"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174562672e902a5f730a8d81c4c"
  },
  "kidnep-flanella": {
   "name": "Kidnep Flanella"
@@ -219,6 +230,10 @@
    {
     "platform": "spotify",
     "url": "https://open.spotify.com/artist/4GgA61hzcYno3GYTrjhZ6A"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/grrrlgang"
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517493ac462a5b6d001c4e6f55f8"
@@ -673,6 +688,36 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174b1b5d0173103b735ac5e074e"
  },
+ "ajeng-febria": {
+  "name": "Ajeng Febria",
+  "genre": "Dangdut Jawa, Koplo",
+  "kota_asal": "Blitar",
+  "bio_singkat": "Ajeng Febria adalah penyanyi dangdut asal Blitar, Jawa Timur, yang dikenal lewat dangdut Jawa dan koplo modern. Namanya sering viral di TikTok dan YouTube lewat cover seperti \"Lintang Ati\". Pada 2026 ia merilis \"Angel 2 (Mendem Mletre Asyik)\" dan \"Terbelah Jadi Dua\", serta duet \"Siapa di Hatimu\" bersama Maulana Ardiansyah yang ditonton lebih dari 7 juta kali di YouTube.",
+  "label": "Maska Music Digital",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/ajeng_febriaa"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/ajeng-febria/1594916302"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@ajengfebriaofficiall"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@ajengfebria01"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7fSK1XqTJMwzDw6zwjK8Sg"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174b0f3c8252e877f0b7913403b"
+ },
  "the-adams": {
   "name": "The Adams",
   "genre": "Rock, Alternative rock, Indie rock, Power pop, Progressive rock, Pop rock",
@@ -691,23 +736,6 @@
    }
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f55137cc85ac67b73669ab4a"
- },
- "ajeng-febria": {
-  "name": "Ajeng Febria",
-  "genre": "Dangdut",
-  "kota_asal": "Blitar",
-  "bio_singkat": "Ajeng Febria adalah penyanyi dangdut asal Blitar, Jawa Timur. Ia dikenal dengan lagu-lagu dangdut Jawa dan koplo.",
-  "label": "Maska Music Digital",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/ajeng_febriaa"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/id/artist/ajeng-febria/1594916302"
-   }
-  ]
  },
  "burgerkill": {
   "name": "Burgerkill",
@@ -3065,6 +3093,10 @@
    {
     "platform": "spotify",
     "url": "https://open.spotify.com/artist/20zafXaLhm5IcXnSU93rNn"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/cakecaine"
    }
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744d660de1fb435119dfc4adbf"
