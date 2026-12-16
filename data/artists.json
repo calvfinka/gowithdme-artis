@@ -1,18 +1,46 @@
 {
  "ll": {
-  "name": "LØLØ"
+  "name": "LØLØ",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743ceb9366df3440fc68e1359e"
  },
  "alaikat": {
   "name": "Alaikat"
  },
  "basboi": {
-  "name": "Basboi"
+  "name": "Basboi",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0mmlthXmJKSeIhvmXso3z9"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517467211279fea42c49748b92f2"
  },
  "begundal-lowokwaru": {
-  "name": "Begundal Lowokwaru"
+  "name": "Begundal Lowokwaru",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6nmUuAsuNpXMgtu1FXFcoL"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743f048a9d2060c352a679e4c0"
  },
  "bilal-indrajaya": {
-  "name": "Bilal Indrajaya"
+  "name": "Bilal Indrajaya",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4OqbMdJwZnREH8Kc3pi0De"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051749e63ad49626ff6f89f881c5a"
  },
  "bjorn-again": {
   "name": "Bjorn Again"
@@ -27,19 +55,47 @@
   "name": "Caribou"
  },
  "chanpan": {
-  "name": "Chanpan"
+  "name": "Chanpan",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1fWoiW6kTjrVDoRc4ba3kh"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d929fb535c844ceba4274762"
  },
  "cho-co-pa-co-cho-co-quin-quin": {
-  "name": "Cho Co Pa Co Cho Co Quin Quin"
+  "name": "Cho Co Pa Co Cho Co Quin Quin",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3mWeBqMtDhKO66qel3iO2C"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743b789e10a5e16a3bc465a2b1"
  },
  "d-masiv": {
-  "name": "D'MASIV"
+  "name": "D'MASIV",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1hioeMAsVwJ3bvcb9lxBpB"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e60fbad04994ed9a646918f8"
  },
  "dance-after": {
   "name": "Dance After"
  },
  "danilla": {
-  "name": "Danilla"
+  "name": "Danilla",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4ENwZ2XzXvduM5ELgXbIvH"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02298cb933cc3624df1b4c9796"
  },
  "defodio": {
   "name": "Defodio"
@@ -54,7 +110,14 @@
   "name": "DNA x MC Parkz"
  },
  "domi-jd-beck": {
-  "name": "DOMi & JD BECK"
+  "name": "DOMi & JD BECK",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4UpA1KitN1RgIZVyWDbZ0U"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051749e5003ce9038efb48bd9176f"
  },
  "dpr": {
   "name": "DPR"
@@ -72,7 +135,14 @@
   "name": "Epitychia"
  },
  "fazerdaze": {
-  "name": "Fazerdaze"
+  "name": "Fazerdaze",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2awB7Ol181cocZcLLNBBAh"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742f1cf7bedd227926b39216b5"
  },
  "flaas": {
   "name": "Flaas"
@@ -84,7 +154,14 @@
   "name": "Hananto"
  },
  "ichiko-aoba": {
-  "name": "Ichiko Aoba"
+  "name": "Ichiko Aoba",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6ignRjbPmLvKdtMLj9a5Xs"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748f67ef079ccb17cef1ce180b"
  },
  "in-deck-we-trust": {
   "name": "In Deck We Trust"
@@ -96,7 +173,14 @@
   "name": "IU"
  },
  "j-rocks": {
-  "name": "J-Rocks"
+  "name": "J-Rocks",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3zkqzEu0nHPDeP93vvY49U"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743c32d76daa3935fcad81a141"
  },
  "jauza-kamilla": {
   "name": "Jauza Kamilla"
@@ -108,7 +192,14 @@
   "name": "Jisoo"
  },
  "jkt48": {
-  "name": "JKT48"
+  "name": "JKT48",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2l8I5pWUnfF7bMK1z6EJRk"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ee2c7b3f032161c668e8119b"
  },
  "jpbs": {
   "name": "JPBS"
@@ -136,7 +227,14 @@
   "name": "Endank Soekamti",
   "kota_asal": "Yogyakarta",
   "tahun_aktif_mulai": 2001,
-  "bio_singkat": "Grup asal Yogyakarta yang terbentuk pada Januari 2001, dikenal lewat lirik nyeleneh dengan humor khas Jawa. Personel intinya Erix (vokal, bas) dan Dory (gitar, vokal). Album mereka antara lain “Kelas 1” (2003) dengan single “Bau Mulut”, “Pejantan Tambun” (2004), dan “Sssttt...!!!” (2007)."
+  "bio_singkat": "Grup asal Yogyakarta yang terbentuk pada Januari 2001, dikenal lewat lirik nyeleneh dengan humor khas Jawa. Personel intinya Erix (vokal, bas) dan Dory (gitar, vokal). Album mereka antara lain “Kelas 1” (2003) dengan single “Bau Mulut”, “Pejantan Tambun” (2004), dan “Sssttt...!!!” (2007).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0sde8hCXe4RhPihKuFmxhk"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174869efe8aa865195be1b264fe"
  },
  "falaci": {
   "name": "Falaci",
@@ -201,10 +299,24 @@
   "name": "Koil"
  },
  "kotak": {
-  "name": "Kotak"
+  "name": "Kotak",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6oMp2cGzP3Bw86ssV7hjyu"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174061c659b3118d52e68788439"
  },
  "kunto-aji": {
-  "name": "Kunto Aji"
+  "name": "Kunto Aji",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7dfFM5cBUOBmOH08sGNDcy"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742712f3c20fe585380c79846a"
  },
  "lala-widy": {
   "name": "Lala Widy"
@@ -225,16 +337,37 @@
   "name": "Magicpie Oasis Tribute"
  },
  "magnolia-celebration": {
-  "name": "Magnolia Celebration"
+  "name": "Magnolia Celebration",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3YfBnmHPOhPA3uEb0BxIHK"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743f8536c0de04ac7eca51dde4"
  },
  "malcolm-todd": {
-  "name": "Malcolm Todd"
+  "name": "Malcolm Todd",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749f6f7c2d12975d2a4b3a0fd8"
  },
  "manjakani": {
   "name": "Manjakani"
  },
  "mcpr": {
-  "name": "MCPR"
+  "name": "MCPR",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0JX4nadze0ObmrvJR2u1xk"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742d84d8fea366d4247248178f"
  },
  "misanthropic": {
   "name": "Misanthropic"
@@ -246,7 +379,14 @@
   "name": "Mouz"
  },
  "naufal-syachreza": {
-  "name": "Naufal Syachreza"
+  "name": "Naufal Syachreza",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3x1vHC0kthfGxbY5w8AiRE"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742778d1ee88c3711d1eabcbd8"
  },
  "navicula": {
   "name": "Navicula"
@@ -570,7 +710,14 @@
   ]
  },
  "burgerkill": {
-  "name": "Burgerkill"
+  "name": "Burgerkill",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/77X41f0zoHXGhC3a3UvdJk"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745ec55d6885bc466915d9ff1f"
  },
  "evan": {
   "name": "EVAN"
@@ -588,10 +735,24 @@
   "name": "Simone Prattico & The Java Collective"
  },
  "eleanor-whisper": {
-  "name": "Eleanor Whisper"
+  "name": "Eleanor Whisper",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3EQ7f2bfZCs8Twd8dFdH3R"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174de8dafdfbee6fe6e24fd3d05"
  },
  "eleventwelfth": {
-  "name": "Eleventwelfth"
+  "name": "Eleventwelfth",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2obLLc4blv37GYbFwqyE3t"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517497497f10e16ec54ae48bc766"
  },
  "aelea": {
   "name": "Aelea"
@@ -606,7 +767,14 @@
   "name": "dia"
  },
  "pas-band": {
-  "name": "PAS Band"
+  "name": "PAS Band",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3B5lpTyCi94AQaqrw1UvLs"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d2782d25ef298ee16c4bde26"
  },
  "the-billy-blues": {
   "name": "The Billy Blues"
@@ -633,7 +801,14 @@
   "name": "New Starter"
  },
  "pee-wee-gaskins": {
-  "name": "Pee Wee Gaskins"
+  "name": "Pee Wee Gaskins",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/62USA8ccl2yj1sSVyqL2LR"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051749e7714320f0253bc0eaf0f1d"
  },
  "radja-k-rock": {
   "name": "Radja K-Rock"
@@ -648,10 +823,24 @@
   "name": "Duo Anggel"
  },
  "nct-wish": {
-  "name": "NCT WISH"
+  "name": "NCT WISH",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4FqmqIspLaUGtxAFFLsZxc"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c5ffa9e2409db88ab156b843"
  },
  "oliver-sykes": {
-  "name": "Oliver Sykes"
+  "name": "Oliver Sykes",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1UXEXWWOTTZNlyFapwHDbW"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d832a249380414ac3cbfc854"
  },
  "dita-karang": {
   "name": "Dita Karang",
@@ -859,7 +1048,14 @@
   "name": "RIKA RAFIKA"
  },
  "bian-gindas": {
-  "name": "BIAN GINDAS"
+  "name": "BIAN GINDAS",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2nTDgZWrVklTJxy4ywW0un"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745f01b9d045bd7891622059d9"
  },
  "bungsu-bandung": {
   "name": "BUNGSU BANDUNG"
@@ -907,13 +1103,27 @@
   "name": "Tigapagi"
  },
  "l-arc-en-ciel": {
-  "name": "L'Arc-en-Ciel"
+  "name": "L'Arc-en-Ciel",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6jTjjAjvYvMYfaqi837p5x"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174aca8e5ff6666f21a688a54b6"
  },
  "richie-ren": {
   "name": "Richie Ren"
  },
  "bondan-prakoso": {
-  "name": "Bondan Prakoso"
+  "name": "Bondan Prakoso",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7b4mucf6X53D3pEaY1jWl6"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174be18ed12bf0a490bfe48c633"
  },
  "flanella": {
   "name": "Flanella"
@@ -974,7 +1184,14 @@
   "name": "Rooftop Band"
  },
  "birds-of-tokyo": {
-  "name": "Birds of Tokyo"
+  "name": "Birds of Tokyo",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/25ou7Y6W7L1fcMoCZMbf86"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517473bbb02da134535990a3f883"
  },
  "the-rubens": {
   "name": "The Rubens"
@@ -1005,8 +1222,13 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/5sos"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5Rl15oVamLq7FbSb0NNBNy"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517487cde49a53cfbdbecf68fe02"
  },
  "aku-jeje": {
   "name": "Aku Jeje",
@@ -1101,8 +1323,13 @@
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/artist/644243050"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0UtZ0DRiE8usRg9GyjCPCr"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c05956ad9e427e0ff0248544"
  },
  "esoterica-groove": {
   "name": "Esoterica Groove",
@@ -1286,8 +1513,13 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/ald1.official"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1Sal7hVz3weo0mvYZPiWHT"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e0cfa6eb1ccda9098befb2ce"
  },
  "toto": {
   "name": "TOTO",
@@ -1399,10 +1631,24 @@
   "name": "Las"
  },
  "ghea-indrawari": {
-  "name": "Ghea Indrawari"
+  "name": "Ghea Indrawari",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3qL7BzwJOXq3EzAio36aLX"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743c94534cb2c972bb7ea82770"
  },
  "andien": {
-  "name": "Andien"
+  "name": "Andien",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/75FhU39jo2xmyiObiDGXAo"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748409655878d4b75e218c2d1e"
  },
  "bluesmates": {
   "name": "BluesMates"
@@ -1456,7 +1702,14 @@
   "genre": "Rock",
   "kota_asal": "Jakarta",
   "tahun_aktif_mulai": 2012,
-  "bio_singkat": "Band .Feast dibentuk pada tahun 2012 di Jakarta dan mengusung genre rock dengan variasi progresif dan elektronik. Mereka telah merilis beberapa album dan EP, serta aktif hingga kini."
+  "bio_singkat": "Band .Feast dibentuk pada tahun 2012 di Jakarta dan mengusung genre rock dengan variasi progresif dan elektronik. Mereka telah merilis beberapa album dan EP, serta aktif hingga kini.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7Gy1PxqrgsiqWF6JNYPHeB"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517416f030ca05d4d917cdc2eb5e"
  },
  "bendaridesa": {
   "name": "BENDARIDESA"
@@ -1619,7 +1872,13 @@
   "name": "Biru Baru",
   "genre": "Ethnic art pop",
   "tahun_aktif_mulai": 2018,
-  "bio_singkat": "Duo asal Indonesia beranggotakan Goldan Tambayong dan Talitha Belinda Esmeralda (Tata), yang terbentuk pada 2018. Keduanya awalnya berkarya sebagai komposer dan produser. Mereka sempat bernaung di JUNI Records dan merilis lagu-lagu seperti “Terbenam” dan “Benderang!”."
+  "bio_singkat": "Duo asal Indonesia beranggotakan Goldan Tambayong dan Talitha Belinda Esmeralda (Tata), yang terbentuk pada 2018. Keduanya awalnya berkarya sebagai komposer dan produser. Mereka sempat bernaung di JUNI Records dan merilis lagu-lagu seperti “Terbenam” dan “Benderang!”.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2m5lPrO08Wn9rze4bwmGFB"
+   }
+  ]
  },
  "badai": {
   "name": "Badai",
@@ -1668,19 +1927,40 @@
   "name": "Batavia Madrigal Singers"
  },
  "beijing-connection": {
-  "name": "Beijing Connection"
+  "name": "Beijing Connection",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1T7oAKo10EwQ2XmK7raEi4"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517413d17ed8627cd289fa045af7"
  },
  "berlin": {
   "name": "Berlin"
  },
  "blond-ish": {
-  "name": "BLOND:ISH"
+  "name": "BLOND:ISH",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517416b7cd752dbdfb9d18d5fc63"
  },
  "bmkg": {
   "name": "BMKG"
  },
  "boyz-ii-men": {
-  "name": "Boyz II Men"
+  "name": "Boyz II Men",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6O74knDqdv3XaWtkII7Xjp"
+   }
+  ],
+  "photo": "https://i.scdn.co/image/db9713492df7fdf105b12cf2833d273797421c48"
  },
  "bravesboy-jazz-version": {
   "name": "Bravesboy Jazz Version"
@@ -1813,7 +2093,14 @@
   "name": "Dimension"
  },
  "dimitri-vegas": {
-  "name": "Dimitri Vegas"
+  "name": "Dimitri Vegas",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2HkAI0YrEcgoR8QdaURqhO"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174784b217707f1cd849149d58e"
  },
  "dj-alexandria": {
   "name": "DJ Alexandria"
@@ -1828,13 +2115,27 @@
   "name": "Dt09"
  },
  "duff-mckagan": {
-  "name": "Duff McKagan"
+  "name": "Duff McKagan",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3KEe5d2p5jKihMMvuXVhr1"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c10c456ef52562dc54636970"
  },
  "eastcape": {
   "name": "Eastcape"
  },
  "ecko-show": {
-  "name": "Ecko Show"
+  "name": "Ecko Show",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3oh5PUaDZkd57Yp1jsA6gp"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174a9b1ae0343d127efdef08d0e"
  },
  "edcoustic": {
   "name": "Edcoustic"
@@ -1852,7 +2153,14 @@
   "name": "Endah Laras"
  },
  "enhypen": {
-  "name": "ENHYPEN"
+  "name": "ENHYPEN",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5t5FqBwTcgKTaWmfEbwQY9"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174438090a3f5fb824adebcae4a"
  },
  "falling-doves": {
   "name": "Falling Doves"
@@ -1864,10 +2172,24 @@
   "name": "Farrel Hilal"
  },
  "feel-koplo": {
-  "name": "Feel Koplo"
+  "name": "Feel Koplo",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1I7J7ZNNQne6VhffsSECR4"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ef479e6edcf36896ed08a01b"
  },
  "fresly-nikijuluw": {
-  "name": "Fresly Nikijuluw"
+  "name": "Fresly Nikijuluw",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/27CTGmSgvs2cUMSErJ1Thc"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517475e2de32384a8f8f76b41bce"
  },
  "gochikara": {
   "name": "Gochikara"
@@ -1879,7 +2201,14 @@
   "name": "Harvest"
  },
  "havinhell": {
-  "name": "Havinhell"
+  "name": "Havinhell",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0xYUw2YOp8aKCsnCBHsKpL"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174855bd4008b763aa4b22b3bda"
  },
  "hfdzkhr": {
   "name": "HFDZKHR"
@@ -1941,7 +2270,14 @@
   "bio_singkat": "Band Indonesia yang dimotori Hotma “Meng” Roni Simamora (vokal, gitar, pencipta lagu). Perjalanannya bermula sekitar 2004 dan karyanya yang paling dikenal adalah soundtrack film “Tiga Hari untuk Selamanya”. Pada Desember 2025 Float merilis single “Dimabuk Cahaya” dengan nuansa hangat dan organik."
  },
  "indahkus": {
-  "name": "INDAHKUS"
+  "name": "INDAHKUS",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1O4yyjVsY0VUpGMZiK7zNB"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741b6a09da6cb2e9d21e2d614e"
  },
  "dewa-19": {
   "name": "Dewa 19",
@@ -1957,8 +2293,13 @@
    {
     "platform": "applemusic",
     "url": "https://music.apple.com/artist/118204259"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/48bKH1ugFBhERC1rdojP9d"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174efb8b90eac43e5e9a3c0c887"
  },
  "idgitaf": {
   "name": "Idgitaf",
@@ -1999,7 +2340,14 @@
   "name": "King Nassar"
  },
  "kings-of-convenience": {
-  "name": "Kings of Convenience"
+  "name": "Kings of Convenience",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/41AbNVba2ccpmcc9QtOJE7"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ee085e8fca475f2b6a318df9"
  },
  "kompazz-25": {
   "name": "Kompazz 25"
@@ -2063,25 +2411,60 @@
   "name": "Murphy Radio"
  },
  "my-chemical-romance": {
-  "name": "My Chemical Romance"
+  "name": "My Chemical Romance",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051740c55e74e435910793888f7cf"
  },
  "n-flying": {
-  "name": "N.Flying"
+  "name": "N.Flying",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2ZmXexIJAD7PgABrj0qQRb"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174625c748c36c04547d9e16d47"
  },
  "namoy-budaya": {
-  "name": "Namoy Budaya"
+  "name": "Namoy Budaya",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/52Jp7JFsa3gRL7uPq59oXn"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051747dcf2f2ff77c01055d6bb558"
  },
  "nana": {
   "name": "Nana"
  },
  "nancy-ajram": {
-  "name": "Nancy Ajram"
+  "name": "Nancy Ajram",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0LnHdW6HMPoOlNdhG3DHjE"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d4bd333fb48f25236478fa3e"
  },
  "nara": {
   "name": "NARA"
  },
  "ndarboy-genk": {
-  "name": "Ndarboy Genk"
+  "name": "Ndarboy Genk",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7FHGSpmUoIkL2hG6T0qvrJ"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e57cd905106f0f7ffb3eab67"
  },
  "new-pusat-dunia": {
   "name": "New Pusat Dunia"
@@ -2093,7 +2476,14 @@
   "name": "Noord"
  },
  "normatif": {
-  "name": "Normatif"
+  "name": "Normatif",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4WWtpEd8AB8RBkyGlpJnG1"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e8720fddead0717dd302be39"
  },
  "not-for-child": {
   "name": "Not For Child"
@@ -2108,7 +2498,14 @@
   "name": "Operet.Nusantara"
  },
  "padi-reborn": {
-  "name": "Padi Reborn"
+  "name": "Padi Reborn",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6PL8FkAt5nOZwYpPIhuAJg"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051740fda2a28bf280b2f5f11783c"
  },
  "pasming-based": {
   "name": "Pasming Based"
@@ -2123,7 +2520,14 @@
   "name": "PMV"
  },
  "polyester-embassy": {
-  "name": "Polyester Embassy"
+  "name": "Polyester Embassy",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2jbc5JbKhDkmzXj1LlmEq4"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051746992546de10fbde841118230"
  },
  "poris": {
   "name": "PORIS"
@@ -2145,7 +2549,14 @@
   "genre": "Hip hop dangdut",
   "kota_asal": "Yogyakarta",
   "tahun_aktif_mulai": 2011,
-  "bio_singkat": "Grup hip hop dangdut asal Imogiri, Bantul, Yogyakarta, beranggotakan Yonanda Frisna Damara (Nanda) dan Fajar Ari (PJR). Mulai menyebarkan lagunya pada 2011 dan dikenal lewat “Kimcil Kepolen”, “Bojoku Digondol Bojone”, dan “Terminal Giwangan”. Sebelum terkenal, para anggotanya bekerja sebagai kuli bangunan."
+  "bio_singkat": "Grup hip hop dangdut asal Imogiri, Bantul, Yogyakarta, beranggotakan Yonanda Frisna Damara (Nanda) dan Fajar Ari (PJR). Mulai menyebarkan lagunya pada 2011 dan dikenal lewat “Kimcil Kepolen”, “Bojoku Digondol Bojone”, dan “Terminal Giwangan”. Sebelum terkenal, para anggotanya bekerja sebagai kuli bangunan.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1IDBhlpDyKr53UKKxXRHXD"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748398c5a4735d08bc7b23206c"
  },
  "pamungkas": {
   "name": "Pamungkas",
@@ -2184,7 +2595,14 @@
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e8b3eb71335b453ac794067e"
  },
  "r3hab": {
-  "name": "R3HAB"
+  "name": "R3HAB",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174adc7d14bfd40daa7972fa0c2"
  },
  "rainer-james": {
   "name": "Rainer James"
@@ -2364,8 +2782,13 @@
    {
     "platform": "instagram",
     "url": "https://instagram.com/raisa6690"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5OZXWMwDhlYBRvoOfcX0sk"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e7e88d24bae4d8bdebdf8ae4"
  },
  "the-jeblogs": {
   "name": "The Jeblogs",
@@ -2502,13 +2925,27 @@
   "name": "Herodotvs"
  },
  "crayon-case": {
-  "name": "Crayon Case"
+  "name": "Crayon Case",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5vjmcREJLxyDVkcb0KjNz9"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d838f0cac6e9948473768199"
  },
  "yeni-musik": {
   "name": "Yeni Musik"
  },
  "power-metal": {
-  "name": "Power Metal"
+  "name": "Power Metal",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/71YuTfeIt3p0jHnd9xfKh6"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0261e1a8f2d641a428f1a70f90"
  },
  "antea-turk": {
   "name": "Antea Turk"
@@ -2583,8 +3020,13 @@
    {
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UCmKm7HJdOfkWLyml-fzKlVg"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517456591d5d8219e6e506096c41"
  },
  "tipe-x": {
   "name": "Tipe-X",
@@ -2699,12 +3141,26 @@
   "genre": "Pop",
   "kota_asal": "Jakarta",
   "tahun_aktif_mulai": 2009,
-  "bio_singkat": "Grup musik pop asal Jakarta yang dibentuk pada 2009; nama HiVi! berarti “hi victory”. Debut lewat single “Indahnya Dirimu” (2011), lalu album “Say Hi! To HiVi!” (2012), “Kereta Kencan” (2017), dan “Ceritera” (2019). Formasi saat ini antara lain Ilham Aditama (vokal) dan Febrian Nindyo (vokal, gitar)."
+  "bio_singkat": "Grup musik pop asal Jakarta yang dibentuk pada 2009; nama HiVi! berarti “hi victory”. Debut lewat single “Indahnya Dirimu” (2011), lalu album “Say Hi! To HiVi!” (2012), “Kereta Kencan” (2017), dan “Ceritera” (2019). Formasi saat ini antara lain Ilham Aditama (vokal) dan Febrian Nindyo (vokal, gitar).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4ubEZ6sMsrrbQChueyouCC"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051740983fdc2d8594e7621e8ea15"
  },
  "morfem": {
   "name": "Morfem",
   "kota_asal": "Jakarta",
-  "bio_singkat": "Band rock dari Jakarta yang digawangi Jimi Multhazam (vokal, juga vokalis The Upstairs) dan Pandu Fuzztoni (gitar). Album perdananya, “INDONESIA”, dirilis pada Januari 2011, dan “Dramaturgi Underground” (2016) merupakan album studio ketiga mereka."
+  "bio_singkat": "Band rock dari Jakarta yang digawangi Jimi Multhazam (vokal, juga vokalis The Upstairs) dan Pandu Fuzztoni (gitar). Album perdananya, “INDONESIA”, dirilis pada Januari 2011, dan “Dramaturgi Underground” (2016) merupakan album studio ketiga mereka.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3JoyBiTkzGqZCWwq07no59"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174a186f770672e2802bb5056d1"
  },
  "sore": {
   "name": "SORE",
@@ -2879,14 +3335,28 @@
   "kota_asal": "Seoul",
   "tahun_aktif_mulai": 2006,
   "bio_singkat": "Kwon Ji-yong, musisi K-pop asal Seoul (lahir 18 Agustus 1988) dan anggota BIGBANG yang debut pada 2006. Karya solonya antara lain “Heartbreaker” (2009), “That XX” (2012), “Who You?” (2013), dan EP “Kwon Ji Yong” (2017). Meninggalkan YG Entertainment pada 2023, bergabung dengan Galaxy Corporation pada Desember 2023, lalu merilis album “Übermensch” pada 2025.",
-  "label": "Galaxy Corporation"
+  "label": "Galaxy Corporation",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/30b9WulBM8sFuBo17nNq9c"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174783a6a578e8eb992bfd74765"
  },
  "daesung": {
   "name": "Daesung",
   "genre": "K-pop, R&B, trot, rock",
   "kota_asal": "Seoul",
   "tahun_aktif_mulai": 2006,
-  "bio_singkat": "Kang Dae-sung (lahir 26 April 1989, Seoul), anggota BIGBANG sejak debut 2006 yang juga berkarier solo. Debut solo lewat single trot “Look at Me, Gwisoon” (2008), lalu “Cotton Candy” (2010) dan album Jepang “D’scover” (2013). Di Jepang dikenal sebagai D-Lite, serta aktif di acara TV dan teater musikal."
+  "bio_singkat": "Kang Dae-sung (lahir 26 April 1989, Seoul), anggota BIGBANG sejak debut 2006 yang juga berkarier solo. Debut solo lewat single trot “Look at Me, Gwisoon” (2008), lalu “Cotton Candy” (2010) dan album Jepang “D’scover” (2013). Di Jepang dikenal sebagai D-Lite, serta aktif di acara TV dan teater musikal.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1OQxmfKN9UG5C7nr4MkasO"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cebb44ed3b29601d68cac28a"
  },
  "taeyang": {
   "name": "Taeyang",
