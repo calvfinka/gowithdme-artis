@@ -1830,21 +1830,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "weird-genius-album-tour-black-owl-pik-2026-12-16",
-  "title": "Weird Genius ALBUM. Tour - Black Owl PIK",
-  "title_en": "Weird Genius ALBUM. Tour - Black Owl PIK",
-  "category": "konser",
-  "venue": "Black Owl PIK, Jakarta",
-  "event_date": "2026-12-16",
-  "end_date": "2026-12-16",
-  "lineup": "Weird Genius, YBRAP",
-  "price_label": "Harga belum diumumkan",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797023447397-601343.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-11T21:07:55.585228+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "falling-doves-gimme-shelter-bali-2026-12-16",
   "title": "Falling Doves — Gimme Shelter, Bali (16 Des)",
   "title_en": "Falling Doves — Gimme Shelter, Bali (16 Dec)",
@@ -1858,6 +1843,21 @@
   "ticket_url": "https://www.songkick.com/concerts/43499886-falling-doves-at-gimme-shelter",
   "created_at": "2026-11-18T09:17:49.690377+00:00",
   "city": "Badung"
+ },
+ {
+  "slug": "weird-genius-album-tour-black-owl-pik-2026-12-16",
+  "title": "Weird Genius ALBUM. Tour - Black Owl PIK",
+  "title_en": "Weird Genius ALBUM. Tour - Black Owl PIK",
+  "category": "konser",
+  "venue": "Black Owl PIK, Jakarta",
+  "event_date": "2026-12-16",
+  "end_date": "2026-12-16",
+  "lineup": "Weird Genius, YBRAP",
+  "price_label": "Harga belum diumumkan",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797023447397-601343.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-11T21:07:55.585228+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "sounium-fest-vol-3-bali-2026-12-17",
@@ -1875,21 +1875,6 @@
   "city": "Bali"
  },
  {
-  "slug": "musicverse-live-in-concert-vol-6-kuningan-city-ballroom-2026-12-18",
-  "title": "Musicverse Live in Concert Vol.6",
-  "title_en": "Musicverse Live in Concert Vol.6",
-  "category": "konser",
-  "venue": "Kuningan City Ballroom, Jakarta Selatan",
-  "event_date": "2026-12-18",
-  "end_date": "2026-12-18",
-  "lineup": "SORE (Ports of Lima), Elephant Kind (The Greatest Ever), Stars and Rabbit (Constellation)",
-  "price_label": "Presale 2 Rp150.000 (Presale 1 sold out), tiket reguler menyusul",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797024824364-601344.jpg",
-  "ticket_url": "https://megatix.co.id/events/musicverse-live-in-concert-6",
-  "created_at": "2026-12-11T21:27:42.939994+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "weird-genius-album-tour-mizu-solo-2026-12-18",
   "title": "Weird Genius ALBUM. Tour - Mizu Solo",
   "title_en": "Weird Genius ALBUM. Tour - Mizu Solo",
@@ -1903,21 +1888,6 @@
   "ticket_url": null,
   "created_at": "2026-12-11T21:07:55.585228+00:00",
   "city": "Solo"
- },
- {
-  "slug": "melepas-penat-akhir-tahun-2026-purwokerto-2026-12-18",
-  "title": "Melepas Penat: Akhir Tahun 2026",
-  "title_en": "Melepas Penat: Akhir Tahun 2026",
-  "category": "konser",
-  "venue": "GOR Satria Purwokerto",
-  "event_date": "2026-12-18",
-  "end_date": "2026-12-18",
-  "lineup": "NDX AKA, Denny Caknan, Difarina Indra, Ajeng Febria",
-  "price_label": "Mulai Rp100.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797185817708-603678.webp",
-  "ticket_url": "https://www.goersapp.com/events/melepas-penat-akhir-tahun-2026--mppwt2026",
-  "created_at": "2026-12-13T17:55:21.033741+00:00",
-  "city": "Purwokerto"
  },
  {
   "slug": "enthufest-2026-depok",
@@ -1935,19 +1905,34 @@
   "city": "Depok"
  },
  {
-  "slug": "darurat-pesta",
-  "title": "Darurat Pesta",
-  "title_en": "Darurat Pesta",
+  "slug": "melepas-penat-akhir-tahun-2026-purwokerto-2026-12-18",
+  "title": "Melepas Penat: Akhir Tahun 2026",
+  "title_en": "Melepas Penat: Akhir Tahun 2026",
   "category": "konser",
-  "venue": "Bikasoga Indoor Hall, Bandung",
-  "event_date": "2026-12-19",
-  "end_date": "2026-12-19",
-  "lineup": "Dongker, Skandal, The Jeblogs",
-  "price_label": "Rp35.000 – Rp120.000",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6CBG95WFYY0DHFT1R4GNSBV/800w.webp",
-  "ticket_url": "https://www.yesplis.com/event/darurat-pesta",
-  "created_at": "2026-11-16T11:18:26.043616+00:00",
-  "city": "Bandung"
+  "venue": "GOR Satria Purwokerto",
+  "event_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "lineup": "NDX AKA, Denny Caknan, Difarina Indra, Ajeng Febria",
+  "price_label": "Mulai Rp100.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797185817708-603678.webp",
+  "ticket_url": "https://www.goersapp.com/events/melepas-penat-akhir-tahun-2026--mppwt2026",
+  "created_at": "2026-12-13T17:55:21.033741+00:00",
+  "city": "Purwokerto"
+ },
+ {
+  "slug": "musicverse-live-in-concert-vol-6-kuningan-city-ballroom-2026-12-18",
+  "title": "Musicverse Live in Concert Vol.6",
+  "title_en": "Musicverse Live in Concert Vol.6",
+  "category": "konser",
+  "venue": "Kuningan City Ballroom, Jakarta Selatan",
+  "event_date": "2026-12-18",
+  "end_date": "2026-12-18",
+  "lineup": "SORE (Ports of Lima), Elephant Kind (The Greatest Ever), Stars and Rabbit (Constellation)",
+  "price_label": "Presale 2 Rp150.000 (Presale 1 sold out), tiket reguler menyusul",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797024824364-601344.jpg",
+  "ticket_url": "https://megatix.co.id/events/musicverse-live-in-concert-6",
+  "created_at": "2026-12-11T21:27:42.939994+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "bercanda-bersama-2026-kotawaringin-barat",
@@ -1965,6 +1950,51 @@
   "city": "Kotawaringin Barat"
  },
  {
+  "slug": "weird-genius-album-tour-platinum-yogyakarta-2026-12-19",
+  "title": "Weird Genius ALBUM. Tour - Platinum Yogyakarta",
+  "title_en": "Weird Genius ALBUM. Tour - Platinum Yogyakarta",
+  "category": "konser",
+  "venue": "Platinum, Yogyakarta",
+  "event_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "lineup": "Weird Genius, YBRAP",
+  "price_label": "Harga belum diumumkan",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797023432482-601343.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-11T21:07:55.585228+00:00",
+  "city": "Yogyakarta"
+ },
+ {
+  "slug": "refestoria-kediri-2026",
+  "title": "Refestoria",
+  "title_en": "Refestoria",
+  "category": "konser",
+  "venue": "Taman Wisata Tirtayasa Park, Kediri",
+  "event_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "lineup": "Idgitaf, Nadin Amizah, Coldiac, Kiara Kelana, Renjana, Assoy Entertainment, DJ ADXM ft. MC EZGoo",
+  "price_label": "Mulai Rp125.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796125648491-579504.jpg",
+  "ticket_url": "https://artatix.co.id/event/refestoria",
+  "created_at": "2026-11-17T01:34:13.932935+00:00",
+  "city": "Kediri"
+ },
+ {
+  "slug": "richie-ren-jakarta-2026",
+  "title": "Richie Ren Live in Jakarta",
+  "title_en": "Richie Ren Live in Jakarta",
+  "category": "konser",
+  "venue": "Indonesia Arena",
+  "event_date": "2026-12-19",
+  "end_date": null,
+  "lineup": "Richie Ren",
+  "price_label": "Rp1.250.000-Rp4.450.000",
+  "poster_url": "https://richierenjakarta2026.com/uploads/30a96e249fb776a8abf9dfd37c30f060.png",
+  "ticket_url": "https://richierenjakarta2026.com",
+  "created_at": "2026-11-16T08:17:26.475021+00:00",
+  "city": "Jakarta"
+ },
+ {
   "slug": "dbotanica-3rd-anniversary-evolution-bandung-2026-12-19",
   "title": "d'botanica 3rd Anniversary: Celebration of Evolution",
   "title_en": "d'botanica 3rd Anniversary: Celebration of Evolution",
@@ -1977,6 +2007,21 @@
   "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797274898331-604573.jpg",
   "ticket_url": null,
   "created_at": "2026-12-14T18:57:59.385843+00:00",
+  "city": "Bandung"
+ },
+ {
+  "slug": "darurat-pesta",
+  "title": "Darurat Pesta",
+  "title_en": "Darurat Pesta",
+  "category": "konser",
+  "venue": "Bikasoga Indoor Hall, Bandung",
+  "event_date": "2026-12-19",
+  "end_date": "2026-12-19",
+  "lineup": "Dongker, Skandal, The Jeblogs",
+  "price_label": "Rp35.000 – Rp120.000",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6CBG95WFYY0DHFT1R4GNSBV/800w.webp",
+  "ticket_url": "https://www.yesplis.com/event/darurat-pesta",
+  "created_at": "2026-11-16T11:18:26.043616+00:00",
   "city": "Bandung"
  },
  {
@@ -2025,51 +2070,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "refestoria-kediri-2026",
-  "title": "Refestoria",
-  "title_en": "Refestoria",
-  "category": "konser",
-  "venue": "Taman Wisata Tirtayasa Park, Kediri",
-  "event_date": "2026-12-19",
-  "end_date": "2026-12-19",
-  "lineup": "Idgitaf, Nadin Amizah, Coldiac, Kiara Kelana, Renjana, Assoy Entertainment, DJ ADXM ft. MC EZGoo",
-  "price_label": "Mulai Rp125.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796125648491-579504.jpg",
-  "ticket_url": "https://artatix.co.id/event/refestoria",
-  "created_at": "2026-11-17T01:34:13.932935+00:00",
-  "city": "Kediri"
- },
- {
-  "slug": "richie-ren-jakarta-2026",
-  "title": "Richie Ren Live in Jakarta",
-  "title_en": "Richie Ren Live in Jakarta",
-  "category": "konser",
-  "venue": "Indonesia Arena",
-  "event_date": "2026-12-19",
-  "end_date": null,
-  "lineup": "Richie Ren",
-  "price_label": "Rp1.250.000-Rp4.450.000",
-  "poster_url": "https://richierenjakarta2026.com/uploads/30a96e249fb776a8abf9dfd37c30f060.png",
-  "ticket_url": "https://richierenjakarta2026.com",
-  "created_at": "2026-11-16T08:17:26.475021+00:00",
-  "city": "Jakarta"
- },
- {
-  "slug": "weird-genius-album-tour-platinum-yogyakarta-2026-12-19",
-  "title": "Weird Genius ALBUM. Tour - Platinum Yogyakarta",
-  "title_en": "Weird Genius ALBUM. Tour - Platinum Yogyakarta",
-  "category": "konser",
-  "venue": "Platinum, Yogyakarta",
-  "event_date": "2026-12-19",
-  "end_date": "2026-12-19",
-  "lineup": "Weird Genius, YBRAP",
-  "price_label": "Harga belum diumumkan",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797023432482-601343.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-11T21:07:55.585228+00:00",
-  "city": "Yogyakarta"
- },
- {
   "slug": "pendopo-music-series-sounds-of-christmas-bogor-2026",
   "title": "Pendopo Music Series: Sounds of Christmas",
   "title_en": "Pendopo Music Series: Sounds of Christmas",
@@ -2085,19 +2085,19 @@
   "city": "Bogor"
  },
  {
-  "slug": "kanan-kiri-festival-chapter-3-karawang-2026-12-20",
-  "title": "Kanan Kiri Festival Chapter 3 - Karawang",
-  "title_en": "Kanan Kiri Festival Chapter 3 - Karawang",
-  "category": "festival",
-  "venue": "Galuh Mas, Karawang",
+  "slug": "dita-look-mini-fan-meeting-jakarta-2026",
+  "title": "Dita 'LOOK!' Mini Fan-Meeting in Jakarta",
+  "title_en": "Dita 'LOOK!' Mini Fan-Meeting in Jakarta",
+  "category": "meetup",
+  "venue": "Glitz Inclusive, Kuningan City Mall, Jakarta Selatan",
   "event_date": "2026-12-20",
-  "end_date": "2026-12-20",
-  "lineup": "Tulus, Denny Caknan, Reality Club, The Panturas, Lomba Sihir, FSTVLST, Bungsu Bandung, DJ Panda, Threesixty, Om Abidin",
-  "price_label": "Mulai Rp100.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797338962102-605515.jpg",
-  "ticket_url": "https://www.goersapp.com/events/kanan-kiri-festival-chapter-3-karawang-by-sound-groove--kanankirifestivalchapter3karawang",
-  "created_at": "2026-12-15T12:28:32.737656+00:00",
-  "city": "Karawang"
+  "end_date": null,
+  "lineup": "Dita Karang",
+  "price_label": "Penjualan tiket segera diumumkan",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796662194587-589311.jpg",
+  "ticket_url": "https://www.instagram.com/highbreed.certified",
+  "created_at": "2026-12-07T16:46:29.700073+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "bambimboom-fest-mojokerto-2026-12-20",
@@ -2130,19 +2130,34 @@
   "city": "Bandung"
  },
  {
-  "slug": "dita-look-mini-fan-meeting-jakarta-2026",
-  "title": "Dita 'LOOK!' Mini Fan-Meeting in Jakarta",
-  "title_en": "Dita 'LOOK!' Mini Fan-Meeting in Jakarta",
-  "category": "meetup",
-  "venue": "Glitz Inclusive, Kuningan City Mall, Jakarta Selatan",
+  "slug": "kanan-kiri-festival-chapter-3-karawang-2026-12-20",
+  "title": "Kanan Kiri Festival Chapter 3 - Karawang",
+  "title_en": "Kanan Kiri Festival Chapter 3 - Karawang",
+  "category": "festival",
+  "venue": "Galuh Mas, Karawang",
+  "event_date": "2026-12-20",
+  "end_date": "2026-12-20",
+  "lineup": "Tulus, Denny Caknan, Reality Club, The Panturas, Lomba Sihir, FSTVLST, Bungsu Bandung, DJ Panda, Threesixty, Om Abidin",
+  "price_label": "Mulai Rp100.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797338962102-605515.jpg",
+  "ticket_url": "https://www.goersapp.com/events/kanan-kiri-festival-chapter-3-karawang-by-sound-groove--kanankirifestivalchapter3karawang",
+  "created_at": "2026-12-15T12:28:32.737656+00:00",
+  "city": "Karawang"
+ },
+ {
+  "slug": "maliki-festival-vol-4-malang-2026-12-20",
+  "title": "Maliki Festival Vol. 4",
+  "title_en": null,
+  "category": "festival",
+  "venue": "Lapangan Utama Kampus 1 UIN Malang, Kota Malang",
   "event_date": "2026-12-20",
   "end_date": null,
-  "lineup": "Dita Karang",
-  "price_label": "Penjualan tiket segera diumumkan",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796662194587-589311.jpg",
-  "ticket_url": "https://www.instagram.com/highbreed.certified",
-  "created_at": "2026-12-07T16:46:29.700073+00:00",
-  "city": "Jakarta"
+  "lineup": "Fiersa Besari, The Jansen, Hal Stage, Enamore",
+  "price_label": "Mulai Rp35.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797427931034-606441.jpg",
+  "ticket_url": "https://www.yesplis.com/event/maliki-festival-vol4",
+  "created_at": "2026-12-16T13:31:28.310379+00:00",
+  "city": "Malang"
  },
  {
   "slug": "weird-genius-album-tour-black-owl-surabaya-2026-12-22",
@@ -2175,21 +2190,6 @@
   "city": "Bangka Barat"
  },
  {
-  "slug": "konser-kita-dharmasraya-2026",
-  "title": "Konser Kita",
-  "title_en": "Konser Kita",
-  "category": "konser",
-  "venue": "GOR Dharmasraya, Kabupaten Dharmasraya",
-  "event_date": "2026-12-23",
-  "end_date": null,
-  "lineup": "NDX AKA\nD'ALDIM\nTari KDI\nDwi Bintang Pantura\nRooftop Band",
-  "price_label": "Mulai Rp75.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795010423493-539672.jpg",
-  "ticket_url": "https://artatix.co.id/event/konser_kita",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Dharmasraya"
- },
- {
   "slug": "weird-genius-album-tour-black-owl-serpong-2026-12-23",
   "title": "Weird Genius ALBUM. Tour - Black Owl Serpong",
   "title_en": "Weird Genius ALBUM. Tour - Black Owl Serpong",
@@ -2205,19 +2205,19 @@
   "city": "Tangerang"
  },
  {
-  "slug": "flex-con-2026-bandung",
-  "title": "FLEX-CON 2026",
-  "title_en": "FLEX-CON 2026",
-  "category": "festival",
-  "venue": "TCC, Trans Studio Mall, Bandung",
-  "event_date": "2026-12-24",
-  "end_date": "2026-12-27",
-  "lineup": "Littlefingers, Diniyah, Dongker, Alkateri, Perfect Friday Afternoon, Tactile, Matter Halo, Jurassic Phunk, Vai & Atria, ITS, Jo Soegono, Love As Punishment, Aldi & Alfi",
-  "price_label": "Gratis",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797406709490-606152.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-14T07:12:10.221422+00:00",
-  "city": "Bandung"
+  "slug": "konser-kita-dharmasraya-2026",
+  "title": "Konser Kita",
+  "title_en": "Konser Kita",
+  "category": "konser",
+  "venue": "GOR Dharmasraya, Kabupaten Dharmasraya",
+  "event_date": "2026-12-23",
+  "end_date": null,
+  "lineup": "NDX AKA\nD'ALDIM\nTari KDI\nDwi Bintang Pantura\nRooftop Band",
+  "price_label": "Mulai Rp75.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795010423493-539672.jpg",
+  "ticket_url": "https://artatix.co.id/event/konser_kita",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Dharmasraya"
  },
  {
   "slug": "jakarta-art-festival-2026-jakarta-2026-12-24",
@@ -2233,6 +2233,21 @@
   "ticket_url": "https://rri.co.id/hiburan/2936651/enam-event-kesenian-di-jakarta-sepanjang-desember-2026-catat-tanggalnya",
   "created_at": "2026-12-02T05:01:27.489206+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "flex-con-2026-bandung",
+  "title": "FLEX-CON 2026",
+  "title_en": "FLEX-CON 2026",
+  "category": "festival",
+  "venue": "TCC, Trans Studio Mall, Bandung",
+  "event_date": "2026-12-24",
+  "end_date": "2026-12-27",
+  "lineup": "Littlefingers, Diniyah, Dongker, Alkateri, Perfect Friday Afternoon, Tactile, Matter Halo, Jurassic Phunk, Vai & Atria, ITS, Jo Soegono, Love As Punishment, Aldi & Alfi",
+  "price_label": "Gratis",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797406709490-606152.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-14T07:12:10.221422+00:00",
+  "city": "Bandung"
  },
  {
   "slug": "weird-genius-album-tour-black-owl-scbd-2026-12-24",
@@ -2280,18 +2295,18 @@
   "city": "Serang"
  },
  {
-  "slug": "lokala-fest-2026-jakarta",
-  "title": "Lokala Fest 2026",
-  "title_en": "Lokala Fest 2026",
+  "slug": "hey-43-tahun-slank-jakarta-2026-12-26",
+  "title": "HEY… 43 Tahun Slank: Utopia Pulaubiru",
+  "title_en": null,
   "category": "konser",
-  "venue": "Lapangan Buperta, Cibubur, Jakarta",
+  "venue": "Eco Park Ancol, Jakarta",
   "event_date": "2026-12-26",
-  "end_date": "2026-12-27",
-  "lineup": "The Changcuters, Kangen Band, Tipe-X, Mr. Jono & Joni, Dewi Perssik, Arlida Putri, NDX A.K.A, Denny Caknan, Guyon Waton, Shaggydog, PAS Band (x Bondan Prakoso)",
-  "price_label": "Day Pass Rp107.000 · 2 Day Pass Rp192.600",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795192421954-Screenshot-20261120-233258-Samsung-Browser.jpg",
-  "ticket_url": "https://cube-experience.com/",
-  "created_at": "2026-11-20T16:17:12.256773+00:00",
+  "end_date": null,
+  "lineup": "Slank",
+  "price_label": "Mulai Rp57.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797060759494-601939.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-12T07:31:25.763984+00:00",
   "city": "Jakarta"
  },
  {
@@ -2308,6 +2323,21 @@
   "ticket_url": "https://www.instagram.com/p/DhAQhv3ueAg/?evlk=MTNicXNza3JvZWdibg==",
   "created_at": "2026-12-16T13:01:15.625523+00:00",
   "city": "Kutai Timur"
+ },
+ {
+  "slug": "lokala-fest-2026-jakarta",
+  "title": "Lokala Fest 2026",
+  "title_en": "Lokala Fest 2026",
+  "category": "konser",
+  "venue": "Lapangan Buperta, Cibubur, Jakarta",
+  "event_date": "2026-12-26",
+  "end_date": "2026-12-27",
+  "lineup": "The Changcuters, Kangen Band, Tipe-X, Mr. Jono & Joni, Dewi Perssik, Arlida Putri, NDX A.K.A, Denny Caknan, Guyon Waton, Shaggydog, PAS Band (x Bondan Prakoso)",
+  "price_label": "Day Pass Rp107.000 · 2 Day Pass Rp192.600",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795192421954-Screenshot-20261120-233258-Samsung-Browser.jpg",
+  "ticket_url": "https://cube-experience.com/",
+  "created_at": "2026-11-20T16:17:12.256773+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "bts-arirang-jakarta-2026",
@@ -2352,21 +2382,6 @@
   "poster_url": "https://assets.loket.com/neo/production/images/banner/20261013190844_6ace1f4c007e9.jpg",
   "ticket_url": "https://www.loket.com/event/rawamangun-festival-2026",
   "created_at": "2026-11-24T20:25:55.430281+00:00",
-  "city": "Jakarta"
- },
- {
-  "slug": "hey-43-tahun-slank-jakarta-2026-12-26",
-  "title": "HEY… 43 Tahun Slank: Utopia Pulaubiru",
-  "title_en": null,
-  "category": "konser",
-  "venue": "Eco Park Ancol, Jakarta",
-  "event_date": "2026-12-26",
-  "end_date": null,
-  "lineup": "Slank",
-  "price_label": "Mulai Rp57.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797060759494-601939.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-12T07:31:25.763984+00:00",
   "city": "Jakarta"
  },
  {
@@ -2475,21 +2490,6 @@
   "city": "Magelang"
  },
  {
-  "slug": "nye-harbour-fest-bakauheni-2026",
-  "title": "New Year's Eve Harbour Fest",
-  "title_en": "New Year's Eve Harbour Fest",
-  "category": "konser",
-  "venue": "Bakauheni Harbour City, Kabupaten Lampung Selatan",
-  "event_date": "2026-12-31",
-  "end_date": null,
-  "lineup": "Gilga Sahid\nBatas Senja",
-  "price_label": "Mulai Rp49.999",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011705703-539701.jpg",
-  "ticket_url": "https://yesplis.com/event/harbour-fest-2026",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Lampung Selatan"
- },
- {
   "slug": "weird-genius-album-tour-fyne-jakarta-2026-12-31",
   "title": "RE:SET NYE 2027 of MAZE ft. Weird Genius - FYNE Jakarta",
   "title_en": "RE:SET NYE 2027 of MAZE ft. Weird Genius - FYNE Jakarta",
@@ -2503,6 +2503,21 @@
   "ticket_url": null,
   "created_at": "2026-12-11T21:07:55.585228+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "nye-harbour-fest-bakauheni-2026",
+  "title": "New Year's Eve Harbour Fest",
+  "title_en": "New Year's Eve Harbour Fest",
+  "category": "konser",
+  "venue": "Bakauheni Harbour City, Kabupaten Lampung Selatan",
+  "event_date": "2026-12-31",
+  "end_date": null,
+  "lineup": "Gilga Sahid\nBatas Senja",
+  "price_label": "Mulai Rp49.999",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011705703-539701.jpg",
+  "ticket_url": "https://yesplis.com/event/harbour-fest-2026",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Lampung Selatan"
  },
  {
   "slug": "the-grand-2027-new-years-celebration-morazen-surabaya-2026",
@@ -2565,21 +2580,6 @@
   "city": "Surabaya"
  },
  {
-  "slug": "tiba-tiba-ada-lhokseumawe-2027",
-  "title": "Tiba Tiba Ada",
-  "title_en": "Tiba Tiba Ada",
-  "category": "konser",
-  "venue": "Lapangan Jenderal Sudirman, Lhokseumawe",
-  "event_date": "2027-01-09",
-  "end_date": null,
-  "lineup": "Ello\nThe Changcuters\nYuke",
-  "price_label": "Mulai Rp199.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011327836-539698.jpg",
-  "ticket_url": "https://infokonser.id/konser/tiba-tiba-ada",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Lhokseumawe"
- },
- {
   "slug": "pengasinan-bersatu-vol-3-rukun-semesta-bogor-2027-01-09",
   "title": "Pengasinan Bersatu Vol.3 - Rukun Semesta",
   "title_en": null,
@@ -2593,6 +2593,21 @@
   "ticket_url": null,
   "created_at": "2026-12-14T05:11:59.417453+00:00",
   "city": "Bogor"
+ },
+ {
+  "slug": "tiba-tiba-ada-lhokseumawe-2027",
+  "title": "Tiba Tiba Ada",
+  "title_en": "Tiba Tiba Ada",
+  "category": "konser",
+  "venue": "Lapangan Jenderal Sudirman, Lhokseumawe",
+  "event_date": "2027-01-09",
+  "end_date": null,
+  "lineup": "Ello\nThe Changcuters\nYuke",
+  "price_label": "Mulai Rp199.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011327836-539698.jpg",
+  "ticket_url": "https://infokonser.id/konser/tiba-tiba-ada",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Lhokseumawe"
  },
  {
   "slug": "ruang-bermusik-2027-tasikmalaya-2027-01-09",
