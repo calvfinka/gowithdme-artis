@@ -1143,16 +1143,6 @@
  "richie-ren": {
   "name": "Richie Ren"
  },
- "bondan-prakoso": {
-  "name": "Bondan Prakoso",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/7b4mucf6X53D3pEaY1jWl6"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174be18ed12bf0a490bfe48c633"
- },
  "flanella": {
   "name": "Flanella"
  },
@@ -3695,5 +3685,20 @@
    }
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741a848eab30c29ffa9346532c"
+ },
+ "bondan-prakoso": {
+  "name": "Bondan Prakoso",
+  "genre": "Hip-hop, rap rock, funk, rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 1988,
+  "bio_singkat": "Bondan Prakoso (lahir 8 Mei 1984, Jakarta) adalah penyanyi, pencipta lagu, bassis, dan produser musik Indonesia. Ia memulai karier sebagai penyanyi cilik dan merilis 8 album pada 1988–1995. Ia dikenal sebagai mantan bassis Funky Kopral (1999–2003) dan vokalis kolaborasi rap rock Bondan Prakoso & Fade 2 Black bersama Titz, Santoz, dan Lezzano, dengan hit seperti \"Ya Sudahlah\" dan \"Kita Slamanya\".",
+  "label": "VOLD Record",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7b4mucf6X53D3pEaY1jWl6"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174be18ed12bf0a490bfe48c633"
  }
 }
