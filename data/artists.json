@@ -737,6 +737,23 @@
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f55137cc85ac67b73669ab4a"
  },
+ "aelea": {
+  "name": "Aelea",
+  "genre": "Pop",
+  "kota_asal": "Mamuju",
+  "tahun_aktif_mulai": 2024,
+  "bio_singkat": "Aelea debut pada 2024 dan berasal dari Mamuju, West Sulawesi. Band ini berupaya menghidupkan kembali semangat kolektif dalam skena musik lokal.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/beraelea"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/aelea/1741796334"
+   }
+  ]
+ },
  "burgerkill": {
   "name": "Burgerkill",
   "links": [
@@ -781,9 +798,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517497497f10e16ec54ae48bc766"
- },
- "aelea": {
-  "name": "Aelea"
  },
  "javajive": {
   "name": "JavaJive"
@@ -1551,7 +1565,7 @@
   "genre": "Pop, Rock",
   "kota_asal": "Jakarta",
   "tahun_aktif_mulai": 2012,
-  "bio_singkat": "Daniel Baskara Putra, yang dikenal dengan nama panggung Hindia, adalah penyanyi‑penulis lagu, produser rekaman, dan komposer Indonesia. Ia memulai karier solo pada 2018 setelah menjadi vokalis grup .Feast dan telah merilis dua album studio serta satu mixtape.",
+  "bio_singkat": "Hindia adalah nama panggung Daniel Baskara Putra, penyanyi-penulis lagu asal Jakarta sekaligus vokalis .Feast. Namanya diambil dari sebutan Belanda untuk tanah airnya. Berkarier solo sejak 2018, ia merilis album debut \"Menari dengan Bayangan\" (2019) dan banyak menulis dalam bahasa Indonesia. Pada 2026, lagu \"everything u are\" meraih Special Award: Indonesian Popular Music di Music Awards Japan. Ia juga kolektor piringan hitam dan kaset.",
   "label": "Sun Eater",
   "links": [
    {
@@ -2905,6 +2919,36 @@
  "wijaya-80": {
   "name": "Wijaya 80"
  },
+ "afrojack": {
+  "name": "Afrojack",
+  "kota_asal": "Spijkenisse",
+  "tahun_aktif_mulai": 2007,
+  "bio_singkat": "Afrojack adalah seorang DJ, produser rekaman, dan remixer asal Spijkenisse yang lahir dengan nama Nick Leonardus van de Wall pada 9 September 1987. Ia dikenal melalui singel \"Take Over Control\" dan mendirikan label rekaman Wall Recordings pada tahun 2007.",
+  "label": "Wall, Armada, Island, Def Jam, Spinnin', Revealed, LDH",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/afrojack"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/afrojack/211210469"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/channel/UCmKm7HJdOfkWLyml-fzKlVg"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@afrojack"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517456591d5d8219e6e506096c41"
+ },
  "alone-at-last": {
   "name": "Alone At Last",
   "genre": "Emo / Rock / Hardcore",
@@ -3019,32 +3063,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745be50c33ed754c4bdebe0fd9"
- },
- "afrojack": {
-  "name": "Afrojack",
-  "kota_asal": "Spijkenisse",
-  "tahun_aktif_mulai": 2007,
-  "bio_singkat": "Afrojack adalah seorang DJ, produser rekaman, dan remixer asal Spijkenisse yang lahir dengan nama Nick Leonardus van de Wall pada 9 September 1987. Ia dikenal melalui singel \"Take Over Control\" dan mendirikan label rekaman Wall Recordings pada tahun 2007.",
-  "label": "Wall, Armada, Island, Def Jam, Spinnin', Revealed, LDH",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/afrojack"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/us/artist/afrojack/211210469"
-   },
-   {
-    "platform": "youtube",
-    "url": "https://www.youtube.com/channel/UCmKm7HJdOfkWLyml-fzKlVg"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517456591d5d8219e6e506096c41"
  },
  "tipe-x": {
   "name": "Tipe-X",
