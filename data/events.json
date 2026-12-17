@@ -2445,21 +2445,6 @@
   "city": "Semarang"
  },
  {
-  "slug": "lokala-fest-2026-jakarta",
-  "title": "Lokala Fest 2026",
-  "title_en": "Lokala Fest 2026",
-  "category": "konser",
-  "venue": "Lapangan Buperta, Cibubur, Jakarta",
-  "event_date": "2026-12-26",
-  "end_date": "2026-12-27",
-  "lineup": "The Changcuters, Kangen Band, Tipe-X, Mr. Jono & Joni, Dewi Perssik, Arlida Putri, NDX A.K.A, Denny Caknan, Guyon Waton, Shaggydog, PAS Band (x Bondan Prakoso)",
-  "price_label": "Day Pass Rp107.000 · 2 Day Pass Rp192.600",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795192421954-Screenshot-20261120-233258-Samsung-Browser.jpg",
-  "ticket_url": "https://cube-experience.com/",
-  "created_at": "2026-11-20T16:17:12.256773+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "hey-43-tahun-slank-jakarta-2026-12-26",
   "title": "HEY… 43 Tahun Slank: Utopia Pulaubiru",
   "title_en": null,
@@ -2472,6 +2457,21 @@
   "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797060759494-601939.jpg",
   "ticket_url": null,
   "created_at": "2026-12-12T07:31:25.763984+00:00",
+  "city": "Jakarta"
+ },
+ {
+  "slug": "lokala-fest-2026-jakarta",
+  "title": "Lokala Fest 2026",
+  "title_en": "Lokala Fest 2026",
+  "category": "konser",
+  "venue": "Lapangan Buperta, Cibubur, Jakarta",
+  "event_date": "2026-12-26",
+  "end_date": "2026-12-27",
+  "lineup": "The Changcuters, Kangen Band, Tipe-X, Mr. Jono & Joni, Dewi Perssik, Arlida Putri, NDX A.K.A, Denny Caknan, Guyon Waton, Shaggydog, PAS Band (x Bondan Prakoso)",
+  "price_label": "Day Pass Rp107.000 · 2 Day Pass Rp192.600",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795192421954-Screenshot-20261120-233258-Samsung-Browser.jpg",
+  "ticket_url": "https://cube-experience.com/",
+  "created_at": "2026-11-20T16:17:12.256773+00:00",
   "city": "Jakarta"
  },
  {
@@ -2694,7 +2694,7 @@
   "end_date": null,
   "lineup": "RAN, Adrian Khalif, Ricky Rich, DJ Throoper, The Angels Percussion",
   "price_label": null,
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797543253249-607517.jpg",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797543295872-607517.jpg",
   "ticket_url": null,
   "created_at": "2026-12-17T21:00:49.709801+00:00",
   "city": "Jakarta"
