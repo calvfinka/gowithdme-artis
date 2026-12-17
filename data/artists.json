@@ -9,9 +9,6 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743ceb9366df3440fc68e1359e"
  },
- "alaikat": {
-  "name": "Alaikat"
- },
  "basboi": {
   "name": "Basboi",
   "links": [
@@ -261,6 +258,15 @@
    {
     "platform": "website",
     "url": "https://www.ninaprotocol.com/releases/falaci-prototype-demo"
+   }
+  ]
+ },
+ "alaikat": {
+  "name": "Alaikat",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/alaikat"
    }
   ]
  },
@@ -745,12 +751,16 @@
   "bio_singkat": "Aelea debut pada 2024 dan berasal dari Mamuju, West Sulawesi. Band ini berupaya menghidupkan kembali semangat kolektif dalam skena musik lokal.",
   "links": [
    {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/aelea/1741796334"
+   },
+   {
     "platform": "instagram",
     "url": "https://www.instagram.com/beraelea"
    },
    {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/id/artist/aelea/1741796334"
+    "platform": "youtube",
+    "url": "https://www.youtube.com/channel/UCaEZzCvFQO9N_ulW7VxO22g"
    }
   ]
  },
