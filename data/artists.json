@@ -561,7 +561,8 @@
     "platform": "spotify",
     "url": "https://open.spotify.com/artist/7lNcVBJDzjh6sKNIiuh9kU"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174525d754f765ff28a7fbedb72"
  },
  "colorcode": {
   "name": "COLORCODE",
@@ -1947,12 +1948,6 @@
  "2minggu": {
   "name": "2MINGGU"
  },
- "afa": {
-  "name": "$AFA"
- },
- "agite": {
-  "name": "Agité"
- },
  "justrafli": {
   "name": "Justrafli"
  },
@@ -2109,6 +2104,49 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517437bd21bdf91bcd306badc2b9"
  },
+ "afa": {
+  "name": "$AFA",
+  "links": [
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/us/artist/%24afa/1784698740"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6Nxae2Ap9ThpctmauMcXCc"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/officialesafa"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@afa.network"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051746a776df8ba84d0b6149b3728"
+ },
+ "agite": {
+  "name": "Agité",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/agitebrand"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/fr/artist/hit-lagit%C3%A9/1487978214"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/user/azizschubert"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@agathe_iafacile"
+   }
+  ]
+ },
  "adjie-santosoputro": {
   "name": "Adjie Santosoputro",
   "bio_singkat": "Adjie Santosoputro menempuh pendidikan psikologi di Universitas Gadjah Mada dan lulus cumlaude pada tahun 2006. Ia menggelar Santhosa Emotional Healing Center sebagai praktisi kesehatan mental.",
@@ -2116,6 +2154,14 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/adjiesantosoputro"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@AdjieSantosoputroTV"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1PdDsKkVSjPji0RrgyoURK"
    }
   ]
  },
