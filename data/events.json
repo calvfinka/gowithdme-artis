@@ -795,19 +795,19 @@
   "city": "Jakarta"
  },
  {
-  "slug": "art-party-2-0-jakarta-2026",
-  "title": "Art Party 2.0",
+  "slug": "java-beat-fest-solo-2026",
+  "title": "Java Beat Fest",
   "title_en": null,
-  "category": "festival",
-  "venue": "Brickhall, Fatmawati, Jakarta Selatan",
+  "category": "konser",
+  "venue": "Pura Mangkunegaran, Surakarta",
   "event_date": "2026-11-28",
-  "end_date": "2026-11-29",
-  "lineup": "(Ilustrator / seniman & brand lokal)",
-  "price_label": "Mulai dari Rp25.000-Rp75.000",
-  "poster_url": "https://www.artparty.id/images/art-party-poster-3.png",
-  "ticket_url": "https://event.detik.com/1547/art-party-2-0",
-  "created_at": "2026-11-24T19:45:41.401095+00:00",
-  "city": "Jakarta"
+  "end_date": "2026-11-28",
+  "lineup": "Denny Caknan, Guyon Waton, Mr. Jono & Joni, Aftershine",
+  "price_label": "Mulai Rp79.000",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/10/01M56P7DM8MA7ZJ40EVGVKM7V9/800w.webp",
+  "ticket_url": "https://infokonser.id/out/tickets/01M56M8Q5TKC8G85WP1XDQFNV0",
+  "created_at": "2026-11-16T11:45:24.878743+00:00",
+  "city": "Solo"
  },
  {
   "slug": "ancol-sunset-sound-hindia-feast-2026",
@@ -840,19 +840,19 @@
   "city": "Jakarta"
  },
  {
-  "slug": "java-beat-fest-solo-2026",
-  "title": "Java Beat Fest",
+  "slug": "bogor-of-soul-dsawah-2026",
+  "title": "Bogor of Soul",
   "title_en": null,
   "category": "konser",
-  "venue": "Pura Mangkunegaran, Surakarta",
+  "venue": "D'Sawah Resort, Resto & Rekreasi, Bogor",
   "event_date": "2026-11-28",
   "end_date": "2026-11-28",
-  "lineup": "Denny Caknan, Guyon Waton, Mr. Jono & Joni, Aftershine",
-  "price_label": "Mulai Rp79.000",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/10/01M56P7DM8MA7ZJ40EVGVKM7V9/800w.webp",
-  "ticket_url": "https://infokonser.id/out/tickets/01M56M8Q5TKC8G85WP1XDQFNV0",
-  "created_at": "2026-11-16T11:45:24.878743+00:00",
-  "city": "Solo"
+  "lineup": "Sunset, ICHI TALENTA",
+  "price_label": "Mulai Rp25.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795552812737-Screenshot-20261125-033742-Chrome.jpg",
+  "ticket_url": "https://artatix.co.id/event/bogor_of_soul_feel_the_rhytemenjoy_the_nature_",
+  "created_at": "2026-11-24T19:45:41.401095+00:00",
+  "city": "Bogor"
  },
  {
   "slug": "kings-of-convenience-jakarta-2026",
@@ -915,21 +915,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "bogor-of-soul-dsawah-2026",
-  "title": "Bogor of Soul",
-  "title_en": null,
-  "category": "konser",
-  "venue": "D'Sawah Resort, Resto & Rekreasi, Bogor",
-  "event_date": "2026-11-28",
-  "end_date": "2026-11-28",
-  "lineup": "Sunset, ICHI TALENTA",
-  "price_label": "Mulai Rp25.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795552812737-Screenshot-20261125-033742-Chrome.jpg",
-  "ticket_url": "https://artatix.co.id/event/bogor_of_soul_feel_the_rhytemenjoy_the_nature_",
-  "created_at": "2026-11-24T19:45:41.401095+00:00",
-  "city": "Bogor"
- },
- {
   "slug": "unify-umn-festival-2026",
   "title": "Unify UMN Festival 2026",
   "title_en": null,
@@ -943,6 +928,21 @@
   "ticket_url": "https://infokonser.id/out/tickets/01M6C9J3AX2271DNG04EAN6260",
   "created_at": "2026-11-16T11:45:24.878743+00:00",
   "city": "Tangerang Selatan"
+ },
+ {
+  "slug": "art-party-2-0-jakarta-2026",
+  "title": "Art Party 2.0",
+  "title_en": null,
+  "category": "festival",
+  "venue": "Brickhall, Fatmawati, Jakarta Selatan",
+  "event_date": "2026-11-28",
+  "end_date": "2026-11-29",
+  "lineup": "(Ilustrator / seniman & brand lokal)",
+  "price_label": "Mulai dari Rp25.000-Rp75.000",
+  "poster_url": "https://www.artparty.id/images/art-party-poster-3.png",
+  "ticket_url": "https://event.detik.com/1547/art-party-2-0",
+  "created_at": "2026-11-24T19:45:41.401095+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "meet-and-click-jisoo-jakarta-2026",
@@ -1170,21 +1170,6 @@
   "city": "Padang"
  },
  {
-  "slug": "mikado-festival-pontianak-2026",
-  "title": "Mikado Festival 2026",
-  "title_en": null,
-  "category": "konser",
-  "venue": "Halaman Grand Mahkota Hotel, Pontianak",
-  "event_date": "2026-12-04",
-  "end_date": null,
-  "lineup": "Sal Priadi\nReality Club\n510\nLas\nManjakani\nStromberry Blue\nHOPE!\nUnderground Cartel\nIn Deck We Trust\nBreakbeat Boys\nDPR\nMouz\nLixxy\nDwiplo\nNew Starter",
-  "price_label": "Mulai Rp170.000",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/10/01M56P81G6WR7R822G1SF5GX0X/800w.webp",
-  "ticket_url": "https://infokonser.id/out/tickets/01M6C9GXZFPHQZB6XBTTB843VP",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Pontianak"
- },
- {
   "slug": "festival-25-7-jakarta-2026",
   "title": "25/7 Festival",
   "title_en": null,
@@ -1198,6 +1183,21 @@
   "ticket_url": "https://dyandratiket.com/event/details/twenty-five-seven",
   "created_at": "2026-11-24T19:45:41.401095+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "mikado-festival-pontianak-2026",
+  "title": "Mikado Festival 2026",
+  "title_en": null,
+  "category": "konser",
+  "venue": "Halaman Grand Mahkota Hotel, Pontianak",
+  "event_date": "2026-12-04",
+  "end_date": null,
+  "lineup": "Sal Priadi\nReality Club\n510\nLas\nManjakani\nStromberry Blue\nHOPE!\nUnderground Cartel\nIn Deck We Trust\nBreakbeat Boys\nDPR\nMouz\nLixxy\nDwiplo\nNew Starter",
+  "price_label": "Mulai Rp170.000",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/10/01M56P81G6WR7R822G1SF5GX0X/800w.webp",
+  "ticket_url": "https://infokonser.id/out/tickets/01M6C9GXZFPHQZB6XBTTB843VP",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Pontianak"
  },
  {
   "slug": "fia-rallycross-world-cup-indonesia-2026",
