@@ -319,16 +319,6 @@
  "koil": {
   "name": "Koil"
  },
- "kotak": {
-  "name": "Kotak",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/6oMp2cGzP3Bw86ssV7hjyu"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174061c659b3118d52e68788439"
- },
  "kunto-aji": {
   "name": "Kunto Aji",
   "links": [
@@ -563,6 +553,28 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174525d754f765ff28a7fbedb72"
+ },
+ "kotak": {
+  "name": "Kotak",
+  "genre": "Rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2004,
+  "bio_singkat": "KOTAK adalah band rock yang lahir dari ajang The Dream Band pada 2004. Formasinya kini Tantri (vokal), Chua (bass), dan Cella (gitar). Album debut Kotak dirilis pada 2005, disusul antara lain Kotak Kedua, Energi, dan 18+.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6oMp2cGzP3Bw86ssV7hjyu"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/kotakband_/"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@KOTAKBandOFFICIAL"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174061c659b3118d52e68788439"
  },
  "colorcode": {
   "name": "COLORCODE",
@@ -2696,9 +2708,6 @@
  "rainer-james": {
   "name": "Rainer James"
  },
- "ran": {
-  "name": "RAN"
- },
  "residual-energi": {
   "name": "Residual Energi"
  },
@@ -3814,5 +3823,23 @@
  },
  "don-ghetto": {
   "name": "Don Ghetto"
+ },
+ "ran": {
+  "name": "RAN",
+  "genre": "Pop, R&B",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2006,
+  "bio_singkat": "RAN adalah trio asal Jakarta yang terbentuk pada 2006, beranggotakan Rayi, Asta, dan Nino. Nama grupnya diambil dari inisial ketiga personel. Mereka merilis album debut RAN For Your Life pada 2007, yang melahirkan lagu \"Pandangan Pertama\".",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5DSVjHy2YWufmRUHBM3PLX"
+   },
+   {
+    "platform": "website",
+    "url": "https://www.ranforyourlife.com"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ad8f0358e0921cd33f96afb3"
  }
 }
