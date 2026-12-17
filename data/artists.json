@@ -2838,9 +2838,6 @@
  "ten2five": {
   "name": "Ten2Five"
  },
- "tenxi": {
-  "name": "Tenxi"
- },
  "the-cottons": {
   "name": "The Cottons"
  },
@@ -3896,5 +3893,26 @@
  "dj-throoper": {
   "name": "DJ Throoper",
   "bio_singkat": "DJ Throoper adalah salah satu penampil di UFORIA New Year's Eve 2026 di The Chase, Jakarta, pada 31 Desember 2026. Profil lengkapnya belum tersedia."
+ },
+ "tenxi": {
+  "name": "Tenxi",
+  "genre": "Hipdut (hip-hop dangdut), hip-hop",
+  "kota_asal": "Sidoarjo",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Rapper, penyanyi, penulis lagu, dan produser asal Sidoarjo, Jawa Timur, yang dikenal sebagai pelopor hipdut (hip-hop dangdut). Aktif bermusik sejak 2016 dan bertemu Jemsii lewat Discord pada 2019. Namanya meledak lewat \"Garam & Madu (Sakit Dadaku)\" bersama Jemsii dan Naykilla (Desember 2024). Album: BIPOLAR (2022), Puting Beliung (2025), Liga Besar (2026).",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/tenxi___"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@tenxitenxi"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6vP4azTCk053nGL0xAYnVH"
+   }
+  ]
  }
 }
