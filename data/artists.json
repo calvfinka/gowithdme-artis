@@ -3841,5 +3841,60 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ad8f0358e0921cd33f96afb3"
+ },
+ "adrian-khalif": {
+  "name": "Adrian Khalif",
+  "genre": "Pop, R&B",
+  "bio_singkat": "Adrian Khalif adalah penyanyi pop R&B Indonesia. Ia dikenal antara lain lewat \"Sialan\" bersama Juicy Luicy dan \"Asumsi\" bersama Bernadya, serta merilis single \"2001x\" pada Mei 2026.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6X28gNASnalAWseUA8uI4X"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745dbbb07897097bd5063cc797"
+ },
+ "the-angels-percussion": {
+  "name": "The Angels Percussion",
+  "genre": "Perkusi, EDM",
+  "bio_singkat": "The Angels Percussion adalah duo perkusi asal Indonesia yang memadukan permainan drum dengan sentuhan EDM dan nuansa etnik.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1eGuK8fj0E0PtgzpCSXjkU"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cf6dd9cf27c3d50cab569647"
+ },
+ "givani-gumilang": {
+  "name": "Givani Gumilang",
+  "genre": "Pop",
+  "bio_singkat": "Givani Gumilang, akrab disapa Gege, adalah penyanyi asal Cimahi, Jawa Barat. Ia pernah menjadi vokalis Scimmiaska dan dikenal juga lewat kolaborasi dengan 3 Pemuda Berbahaya.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1fabUTCGFpW7kzMEq5mK7m"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b674251a04be04a25114f345"
+ },
+ "viral-project-nation": {
+  "name": "Viral Project Nation",
+  "bio_singkat": "Viral Project Nation (VPN) adalah salah satu penampil di Gelar Gumilar, malam tahun baru 2026 di Taman Braga, Bandung.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6teQIHWReRV2ETQazcEBIJ"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fb6d5a5c2a3af418c0bfd3a"
+ },
+ "ricky-rich": {
+  "name": "Ricky Rich",
+  "bio_singkat": "Ricky Rich adalah salah satu penampil di UFORIA New Year's Eve 2026 di The Chase, Jakarta, pada 31 Desember 2026. Profil lengkapnya belum tersedia."
+ },
+ "dj-throoper": {
+  "name": "DJ Throoper",
+  "bio_singkat": "DJ Throoper adalah salah satu penampil di UFORIA New Year's Eve 2026 di The Chase, Jakarta, pada 31 Desember 2026. Profil lengkapnya belum tersedia."
  }
 }
