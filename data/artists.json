@@ -4092,5 +4092,37 @@
  },
  "salman-al-jugjawy": {
   "name": "Salman Al Jugjawy"
+ },
+ "angel-pieters": {
+  "name": "Angel Pieters"
+ },
+ "marcello-tahitoe": {
+  "name": "Marcello Tahitoe"
+ },
+ "andmesh-kamaleng": {
+  "name": "Andmesh Kamaleng"
+ },
+ "ziva-magnolya": {
+  "name": "Ziva Magnolya",
+  "genre": "Pop, R&B",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2019,
+  "bio_singkat": "Ziva Magnolya (Ziva Magnolya Muskitta, lahir 14 Maret 2001 di Jakarta) adalah penyanyi dan aktris Indonesia, finalis peringkat ketiga Indonesian Idol musim ke-10 (2019–2020). Bersama Universal Music Indonesia ia merilis album Magnolya (2022) dan Merangkai (2025), dikenal lewat lagu Peri Cintaku, Munafik, dan Cukup.",
+  "label": "Universal Music Indonesia",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/zivamagnolya"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2wZWkw5jo8P4NVonVanxYd"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@szivsz"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742ffc4eab2869146f3a08704e"
  }
 }
