@@ -4060,9 +4060,6 @@
  "3-composers": {
   "name": "3 Composers"
  },
- "adikara": {
-  "name": "Adikara"
- },
  "rafi-sudirman": {
   "name": "Rafi Sudirman"
  },
@@ -4313,5 +4310,22 @@
  },
  "white-chorus-soundsystem": {
   "name": "White Chorus Soundsystem"
+ },
+ "adikara": {
+  "name": "Adikara",
+  "genre": "Jazz swing pop jazz",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2016,
+  "label": "Trinity Optima Production",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/aadikara"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@ramaditya.adikara"
+   }
+  ]
  }
 }
