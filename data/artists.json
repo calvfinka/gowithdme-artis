@@ -4160,8 +4160,13 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/angelpieters"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4bT41417k6fO14RdxgyYg7"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c525a7e95953eaa87a2e1b79"
  },
  "marcello-tahitoe": {
   "name": "Marcello Tahitoe",
@@ -4178,7 +4183,135 @@
    {
     "platform": "tiktok",
     "url": "https://www.tiktok.com/@marcellotahitoe77"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3Al8UPsWIzZPMApZDU9Isp"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174197f7c43a38556dac2fe0cc8"
+ },
+ "akbar-chalay": {
+  "name": "Akbar Chalay"
+ },
+ "alif-fakod": {
+  "name": "Alif Fakod"
+ },
+ "all-side-band": {
+  "name": "All Side Band"
+ },
+ "aoda-pata": {
+  "name": "Aoda Pata"
+ },
+ "awdella": {
+  "name": "Awdella"
+ },
+ "basajan": {
+  "name": "Basajan"
+ },
+ "batas-senja": {
+  "name": "Batas Senja"
+ },
+ "danska": {
+  "name": "Danska"
+ },
+ "dere": {
+  "name": "Dere"
+ },
+ "dj-beby": {
+  "name": "DJ Beby"
+ },
+ "dj-kalist": {
+  "name": "DJ Kalist"
+ },
+ "ebiet-g-ade": {
+  "name": "Ebiet G. Ade"
+ },
+ "fabio-asher": {
+  "name": "Fabio Asher"
+ },
+ "filsummer": {
+  "name": "Filsummer"
+ },
+ "gilga-sahid": {
+  "name": "Gilga Sahid"
+ },
+ "hanabie": {
+  "name": "HANABIE"
+ },
+ "jakarta-youth-choir": {
+  "name": "Jakarta Youth Choir"
+ },
+ "jikustik": {
+  "name": "Jikustik"
+ },
+ "kapsul": {
+  "name": "Kapsul"
+ },
+ "kla-project": {
+  "name": "KLa Project"
+ },
+ "kpk-kelompok-pemuda-koplo": {
+  "name": "KPK (Kelompok Pemuda Koplo)"
+ },
+ "lalahuta": {
+  "name": "Lalahuta"
+ },
+ "lemon": {
+  "name": "Lemon"
+ },
+ "letto": {
+  "name": "Letto"
+ },
+ "lowrain": {
+  "name": "Lowrain"
+ },
+ "matasona": {
+  "name": "Matasona"
+ },
+ "midnight-mess": {
+  "name": "Midnight Mess"
+ },
+ "mingse": {
+  "name": "Mingse"
+ },
+ "mochipyon": {
+  "name": "Mochipyon"
+ },
+ "northsle": {
+  "name": "Northsle"
+ },
+ "nova-metal": {
+  "name": "Nova Metal"
+ },
+ "quinn-salman": {
+  "name": "Quinn Salman"
+ },
+ "s10": {
+  "name": "S10"
+ },
+ "t2": {
+  "name": "T2"
+ },
+ "tekomlaku": {
+  "name": "Tekomlaku"
+ },
+ "the-kai": {
+  "name": "The Kai"
+ },
+ "the-paps": {
+  "name": "The Paps"
+ },
+ "the-srisultan": {
+  "name": "The Srisultan"
+ },
+ "vocal-social-local": {
+  "name": "Vocal Social Local"
+ },
+ "waode": {
+  "name": "Waode"
+ },
+ "white-chorus-soundsystem": {
+  "name": "White Chorus Soundsystem"
  }
 }
