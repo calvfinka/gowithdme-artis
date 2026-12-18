@@ -4093,15 +4093,6 @@
  "salman-al-jugjawy": {
   "name": "Salman Al Jugjawy"
  },
- "angel-pieters": {
-  "name": "Angel Pieters"
- },
- "marcello-tahitoe": {
-  "name": "Marcello Tahitoe"
- },
- "andmesh-kamaleng": {
-  "name": "Andmesh Kamaleng"
- },
  "ziva-magnolya": {
   "name": "Ziva Magnolya",
   "genre": "Pop, R&B",
@@ -4121,8 +4112,73 @@
    {
     "platform": "tiktok",
     "url": "https://www.tiktok.com/@szivsz"
+   },
+   {
+    "platform": "x",
+    "url": "https://x.com/zivamagnolyeah"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/channel/UCz9QAx52ECmUNnCybGnCDvg"
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742ffc4eab2869146f3a08704e"
+ },
+ "andmesh-kamaleng": {
+  "name": "Andmesh Kamaleng",
+  "genre": "Pop, R&B",
+  "kota_asal": "Alor, Nusa Tenggara Timur",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Andmesh Kamaleng (Jeandmesh Antonio Kamaleng, lahir 15 April 1997 di Alor, NTT) adalah penyanyi dan penulis lagu Indonesia, pemenang Rising Star Indonesia 2016. Namanya melejit lewat Cinta Luar Biasa (2018) disusul Hanya Rindu dan Nyaman, dengan album Cinta Luar Biasa (2019) dan Cinta & Doa (2023).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6IDsZZ4IHgs9VblBgQQSmt"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/andmeshkamaleng_"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@andmeshkamaleng"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@andmeshofficial"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f89ddd2d4c1723297636f4ff"
+ },
+ "angel-pieters": {
+  "name": "Angel Pieters",
+  "genre": "Pop, Rohani",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2008,
+  "bio_singkat": "Angel Pieters (Angelica Martha Pieters, lahir 15 Agustus 1997 di Jakarta) adalah penyanyi, presenter, dan aktris Indonesia. Dikenal sejak usia 10 tahun lewat ajang Idola Cilik 2008, ia berkarya di jalur pop dan musik rohani, dengan rilisan seperti EP Satu Per Empat (2022) serta lagu Doa Yabes dan Tuhan Penolongku.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/angelpieters"
+   }
+  ]
+ },
+ "marcello-tahitoe": {
+  "name": "Marcello Tahitoe",
+  "genre": "Pop, Rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2005,
+  "bio_singkat": "Marcello Tahitoe, akrab disapa Ello, lahir di Jakarta pada 20 Februari 1983 dan putra dari musisi Minggus Tahitoe. Debut lewat album Ello (2005) dan Realistis/Idealis (2009) yang membawa lagu Masih Ada dan Pergi untuk Kembali. Sejak 28 Februari 2022 ia menjadi vokalis Dewa 19.",
+  "label": "MK Records",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/marcello_tahitoe"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@marcellotahitoe77"
+   }
+  ]
  }
 }
