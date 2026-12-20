@@ -50,6 +50,20 @@ try:
                 sl=(r.get("artists") or {}).get("slug"); u=r.get("image_url") or ""
                 if sl in _act and _ok.match(u): _foto[sl]=u   # Spotify menimpa unggahan, sama seperti di halaman
             for sl,u in _foto.items(): pf.setdefault(sl,{})["photo"]=u
+            # Data Spotify (tools/spotify_isi_data.py): hanya kolom yang benar-benar terisi; kosong = tidak ditampilkan.
+            try:
+                _sp=0
+                for r in _get("artist_spotify_data?select=spotify_id,genres,followers,popularity,fetched_at,artists(slug)&limit=3000"):
+                    sl=(r.get("artists") or {}).get("slug")
+                    if sl not in _act: continue
+                    d={"id":r["spotify_id"],"at":(r.get("fetched_at") or "")[:10]}
+                    if r.get("genres"): d["genres"]=r["genres"][:4]
+                    if r.get("followers"): d["followers"]=r["followers"]
+                    if r.get("popularity"): d["popularity"]=r["popularity"]
+                    pf.setdefault(sl,{})["spotify"]=d; _sp+=1
+                print(_sp,"artis dengan data Spotify")
+            except Exception as e:
+                print("peringatan: data Spotify tidak diambil (halaman tanpa blok Spotify):",e)
             print(len(_foto),"foto artis untuk pratinjau tautan")
         except Exception as e:
             print("peringatan: foto artis tidak diambil (pratinjau memakai gambar umum):",e)

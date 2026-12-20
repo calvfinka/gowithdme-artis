@@ -250,6 +250,18 @@ def artist_page(l,a):
           f'<ul class="evl" id="pa">{cards(pa)}</ul>{all_btn("pa-all",len(pa))}</details></section>')
     # ---- hero: [1] foto + nama + info profil (diisi JS dari database), [2] baris ikon link resmi (diisi JS) ----
     hue=sum(map(ord,a["slug"]))%360
+    # ---- [4b] Data Spotify: hanya yang benar-benar terisi dari Spotify API (tools/spotify_isi_data.py); kosong = bagian tidak tampil ----
+    sp=PROF.get(a["slug"],{}).get("spotify") or {}
+    sp_h=""
+    if sp.get("id") and re.fullmatch(r"[A-Za-z0-9]{22}",sp["id"]):
+        _fn=lambda n:f"{n:,}".replace(",",".") if l=="id" else f"{n:,}"
+        ch=""
+        if sp.get("followers"): ch+=f'<span class="chip"><small>{esc(t["sp_fol"])}</small>{_fn(sp["followers"])}</span>'
+        if sp.get("popularity"): ch+=f'<span class="chip"><small>{esc(t["sp_pop"])}</small>{sp["popularity"]}/100</span>'
+        if sp.get("genres"): ch+="".join(f'<span class="chip"><small>{esc(t["sp_gen"])}</small>{esc(g)}</span>' for g in sp["genres"])
+        sp_h=(f'<section class="sec" id="spotify"><h2>{esc(t["sp_h"])}</h2><div class="spd">'
+              +(f'<div class="hinfo">{ch}</div>' if ch else "")
+              +f'<p class="spsrc"><a href="https://open.spotify.com/artist/{sp["id"]}" target="_blank" rel="noopener nofollow">{esc(t["sp_open"])}</a> · {esc(t["sp_src"].format(d=sp.get("at") or "-"))}</p></div></section>')
     prof_h='<section class="sec" id="prof" hidden></section>'  # [4] biografi dan sisanya; diisi js/artis-edit.js dari database (profil yang sudah disetujui)
     hero=(f'<section class="hero" style="--h:{hue}"><div class="av" id="av" style="--h:{hue}" aria-hidden="true">{esc(_ainitials(nm))}</div>'
           f'<div class="who"><p class="eyebrow">{esc(t["a_role"])}</p><h1>{esc(nm)}</h1><div class="hinfo" id="hinfo" hidden></div><p class="cred" id="hcred" hidden></p><div class="hact">{SHARE_BTN.format(l=esc(t["a_share"]),c=esc(t["a_copied"]))}</div></div>'
@@ -317,7 +329,7 @@ def artist_page(l,a):
 {site_bar(l,f'../{o}/{esc(a["slug"])}')}
 <div class="top"><nav class="crumb" aria-label="Breadcrumb"><a href="./">{t["a_all"]}</a><span aria-hidden="true">›</span><span aria-current="page">{esc(nm)}</span></nav></div>
 <main id="m" data-slug="{esc(a['slug'])}" {data}>
-{hero}{ring_h}{jump}{stats}{nxh}{up_h}{noup}{pa_h}{prof_h}{foot_h}{withh}{relh}{faq}
+{hero}{ring_h}{jump}{stats}{nxh}{up_h}{noup}{pa_h}{prof_h}{sp_h}{foot_h}{withh}{relh}{faq}
 </main>
 {site_footer(l)}<script>{ART_JS}</script><script src="../js/artis-edit.js?v={VER}" defer></script></body></html>
 """
@@ -334,6 +346,8 @@ TX["id"].update({"a_lg_h":"Tentang halaman ini","a_lg_p":"Jadwal dan jumlah even
 TX["en"].update({"a_lg_h":"About this page","a_lg_p":"The schedule and event count here come from line-ups listed on GoWithDME; open any event to see its source. {a} has no bio or official links here yet. We deliberately don't guess accounts, because a wrong account is worse than none. Are you part of {a} or their team? Complete the profile so fans find the right accounts. Changes need a GoWithDME account and are reviewed by an admin before going live.","a_lg_cta":"Complete the profile or report a mistake"})
 TX["id"].update({"a_ring":"{a} tercatat tampil di {n} event di GoWithDME ({s}), di {k} kota{c}.","a_ring_c":", antara lain {c}","a_ring_o":" Asal: {x}.","a_ring_g":" Genre: {x}."})
 TX["en"].update({"a_ring":"{a} is listed at {n} events on GoWithDME ({s}), across {k} cities{c}.","a_ring_c":", including {c}","a_ring_o":" From: {x}.","a_ring_g":" Genre: {x}."})
+TX["id"].update({"sp_h":"Di Spotify","sp_fol":"Pengikut","sp_pop":"Popularitas","sp_gen":"Genre","sp_trk":"Lagu teratas","sp_open":"Buka di Spotify","sp_src":"Sumber: Spotify, diperbarui {d}. Angka bisa berubah kapan saja."})
+TX["en"].update({"sp_h":"On Spotify","sp_fol":"Followers","sp_pop":"Popularity","sp_gen":"Genre","sp_trk":"Top tracks","sp_open":"Open in Spotify","sp_src":"Source: Spotify, updated {d}. Figures change over time."})
 TX["id"].update({"a_cal":"Tambah ke kalender","a_j_aria":"Lompat ke bagian","a_j_sched":"Jadwal","a_j_prof":"Profil","a_j_foot":"Jejak","a_j_faq":"FAQ","a_more_links":"Tautan lainnya"})
 TX["en"].update({"a_cal":"Add to calendar","a_j_aria":"Jump to section","a_j_sched":"Schedule","a_j_prof":"Profile","a_j_foot":"Footprint","a_j_faq":"FAQ","a_more_links":"More links"})
 def _rp(n): return "Rp"+f"{n:,}".replace(",",".")
