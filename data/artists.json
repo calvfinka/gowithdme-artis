@@ -5115,6 +5115,18 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745dbbb07897097bd5063cc797"
  },
+ "diniyah": {
+  "name": "Diniyah"
+ },
+ "perfect-friday-afternoon": {
+  "name": "Perfect Friday Afternoon"
+ },
+ "juan-reza": {
+  "name": "Juan Reza",
+  "genre": "Pop Timur",
+  "kota_asal": "Nusa Tenggara Timur",
+  "bio_singkat": "Penyanyi asal Nusa Tenggara Timur yang lebih dulu viral lewat lagu “Ubur-Ubur Ikan Lele”. Namanya makin dikenal lewat “Tabola Bale” (2025), kolaborasi bersama Silet Open Up, Jacson Zeran, dan Diva Aurel."
+ },
  "tenxi": {
   "name": "Tenxi",
   "genre": "Hipdut (hip-hop dangdut), hip-hop",
@@ -5203,9 +5215,6 @@
  "the-joos": {
   "name": "The Joos"
  },
- "jason-ranti": {
-  "name": "Jason Ranti"
- },
  "novia-bachmid": {
   "name": "Novia Bachmid"
  },
@@ -5269,32 +5278,17 @@
  "sakatalu": {
   "name": "Sakatalu"
  },
- "ruth-sahanaya": {
-  "name": "Ruth Sahanaya"
- },
- "nidji": {
-  "name": "Nidji"
- },
  "oom-leo": {
   "name": "Oom Leo"
  },
  "rafi-sudirman": {
   "name": "Rafi Sudirman"
  },
- "cokelat": {
-  "name": "Cokelat"
- },
- "mocca": {
-  "name": "MOCCA"
- },
  "vicky-mono": {
   "name": "Vicky Mono"
  },
  "friska": {
   "name": "Friska"
- },
- "fiersa-besari": {
-  "name": "Fiersa Besari"
  },
  "hal-stage": {
   "name": "Hal Stage"
@@ -5307,6 +5301,25 @@
  },
  "salman-al-jugjawy": {
   "name": "Salman Al Jugjawy"
+ },
+ "jason-ranti": {
+  "name": "Jason Ranti",
+  "genre": "Folk, satir",
+  "kota_asal": "Jakarta",
+  "bio_singkat": "Penyanyi dan penulis lagu folk asal Jakarta yang dikenal lewat lirik satir dan kritik sosial, antara lain lewat lagu “Bahaya Komunis”."
+ },
+ "ruth-sahanaya": {
+  "name": "Ruth Sahanaya",
+  "genre": "Pop, jazz",
+  "kota_asal": "Jakarta",
+  "bio_singkat": "Penyanyi pop dan jazz asal Jakarta yang dikenal sebagai salah satu diva Indonesia dengan karier sejak akhir 1980-an."
+ },
+ "nidji": {
+  "name": "Nidji",
+  "genre": "Pop rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2002,
+  "bio_singkat": "Band pop rock asal Jakarta yang digawangi vokalis Giring Ganesha. Dikenal lewat lagu seperti “Hapus Aku” dan “Laskar Pelangi”."
  },
  "ziva-magnolya": {
   "name": "Ziva Magnolya",
@@ -5436,9 +5449,6 @@
  "dj-kalist": {
   "name": "DJ Kalist"
  },
- "ebiet-g-ade": {
-  "name": "Ebiet G. Ade"
- },
  "fabio-asher": {
   "name": "Fabio Asher"
  },
@@ -5448,20 +5458,11 @@
  "gilga-sahid": {
   "name": "Gilga Sahid"
  },
- "hanabie": {
-  "name": "HANABIE"
- },
  "jakarta-youth-choir": {
   "name": "Jakarta Youth Choir"
  },
- "jikustik": {
-  "name": "Jikustik"
- },
  "kapsul": {
   "name": "Kapsul"
- },
- "kla-project": {
-  "name": "KLa Project"
  },
  "kpk-kelompok-pemuda-koplo": {
   "name": "KPK (Kelompok Pemuda Koplo)"
@@ -5471,9 +5472,6 @@
  },
  "lemon": {
   "name": "Lemon"
- },
- "letto": {
-  "name": "Letto"
  },
  "lowrain": {
   "name": "Lowrain"
@@ -5616,5 +5614,183 @@
     "url": "https://www.youtube.com/channel/UCwjSFD1W1WJW5spl05TU0uw"
    }
   ]
+ },
+ "matter-halo": {
+  "name": "Matter Halo"
+ },
+ "jurassic-phunk": {
+  "name": "Jurassic Phunk"
+ },
+ "vai-atria": {
+  "name": "Vai & Atria"
+ },
+ "aldi-alfi": {
+  "name": "Aldi & Alfi"
+ },
+ "sasya-arkhisna": {
+  "name": "Sasya Arkhisna"
+ },
+ "dike-sabrina": {
+  "name": "Dike Sabrina"
+ },
+ "momo-friends": {
+  "name": "Momo & Friends"
+ },
+ "band-kpc-kontraktor": {
+  "name": "Band KPC & Kontraktor"
+ },
+ "wayang-panorama": {
+  "name": "Wayang Panorama"
+ },
+ "anin": {
+  "name": "Anin"
+ },
+ "birden-rosen": {
+  "name": "Birden Rosen"
+ },
+ "fresh-air": {
+  "name": "Fresh Air"
+ },
+ "lesstime": {
+  "name": "Lesstime"
+ },
+ "morning-sunshine": {
+  "name": "Morning Sunshine"
+ },
+ "rabr": {
+  "name": "Rabr"
+ },
+ "relationshit-music": {
+  "name": "Relationshit Music"
+ },
+ "semut": {
+  "name": "Semut"
+ },
+ "second-chance": {
+  "name": "Second Chance"
+ },
+ "wild-waves": {
+  "name": "Wild Waves"
+ },
+ "dj-smlhd": {
+  "name": "DJ SMLHD"
+ },
+ "daun": {
+  "name": "Daun"
+ },
+ "yuke": {
+  "name": "Yuke"
+ },
+ "sukses-lancar-rejeki": {
+  "name": "Sukses Lancar Rejeki"
+ },
+ "pyong-pyong-rock": {
+  "name": "Pyong Pyong Rock"
+ },
+ "polkadots": {
+  "name": "Polkadots"
+ },
+ "the-alibi": {
+  "name": "The Alibi"
+ },
+ "defana": {
+  "name": "Defana"
+ },
+ "infinite-ina": {
+  "name": "Infinite Ina"
+ },
+ "conello-reggae": {
+  "name": "Conello Reggae"
+ },
+ "romansa": {
+  "name": "Romansa"
+ },
+ "diva-dancers": {
+  "name": "Diva Dancers"
+ },
+ "valentzef": {
+  "name": "Valentzef"
+ },
+ "cipuy": {
+  "name": "Cipuy"
+ },
+ "mario-d-z": {
+  "name": "Mario D.Z"
+ },
+ "elmor": {
+  "name": "Elmor"
+ },
+ "mc-arzey": {
+  "name": "MC Arzey"
+ },
+ "mc-pablo": {
+  "name": "MC Pablo"
+ },
+ "silet-open-up": {
+  "name": "Silet Open Up",
+  "genre": "Hip hop, pop Timur, lagu daerah",
+  "kota_asal": "Ngada",
+  "tahun_aktif_mulai": 2019,
+  "bio_singkat": "Nama panggung Siprianus Bhuka, penyanyi, rapper, dan pencipta lagu asal Ngada, Flores, NTT (lahir 22 November 1993). Dikenal sebagai figur gelombang \"Pop Timur\" lewat lagu “Tabola Bale” (2025) bersama Jacson Zeran, Juan Reza, dan Diva Aurel. Album perdananya, “Taguling Guling”, dirilis pada 16 Januari 2026."
+ },
+ "jacson-zeran": {
+  "name": "Jacson Zeran",
+  "genre": "Pop Timur, hip hop",
+  "bio_singkat": "Musisi dan penyanyi yang ikut menciptakan serta membawakan “Tabola Bale” (2025) bersama Silet Open Up, Juan Reza, dan Diva Aurel. Sebagian media menyebutnya berasal dari Nusa Tenggara Timur, sementara yang lain menyebut lahir di Tual, Maluku, besar di Fakfak, Papua Barat, dan aktif di Yogyakarta."
+ },
+ "diva-aurel": {
+  "name": "Diva Aurel",
+  "genre": "Pop Minang, pop Timur",
+  "kota_asal": "Tanah Datar",
+  "bio_singkat": "Penyanyi muda asal Tanah Datar, Sumatera Barat (lahir 23 Mei 2005) yang aktif di dunia musik Minang sejak kecil dan menguasai alat musik tradisional seperti talempong. Menempuh kuliah musik etnologi di ISI Yogyakarta dan bernaung di Minang Timur Production. Namanya melejit lewat “Tabola Bale” (2025) bersama Silet Open Up, Jacson Zeran, dan Juan Reza."
+ },
+ "cokelat": {
+  "name": "Cokelat",
+  "genre": "Pop rock",
+  "kota_asal": "Bandung",
+  "bio_singkat": "Band pop rock asal Bandung yang dikenal lewat lagu seperti “Bendera” dan “Karma”."
+ },
+ "mocca": {
+  "name": "MOCCA",
+  "genre": "Indie pop, swing pop",
+  "kota_asal": "Bandung",
+  "bio_singkat": "Band indie pop asal Bandung dengan vokalis Arina Ephipania. Dikenal lewat lagu seperti “Secret Admirer” dan “Me & My Boyfriend”."
+ },
+ "fiersa-besari": {
+  "name": "Fiersa Besari",
+  "genre": "Pop folk",
+  "kota_asal": "Bandung",
+  "bio_singkat": "Musisi, penulis, dan penyanyi-penulis lagu asal Bandung. Dikenal lewat lagu seperti “Waktu yang Salah”, “Celengan Rindu”, dan “April”."
+ },
+ "ebiet-g-ade": {
+  "name": "Ebiet G. Ade",
+  "genre": "Balada, folk",
+  "kota_asal": "Banjarnegara",
+  "bio_singkat": "Penyanyi dan penulis lagu balada asal Banjarnegara, Jawa Tengah, yang dikenal lewat lagu-lagu puitis seperti “Berita Kepada Kawan”, “Camelia”, dan “Titip Rindu Buat Ayah”."
+ },
+ "hanabie": {
+  "name": "HANABIE",
+  "genre": "Metalcore, idol pop",
+  "bio_singkat": "Grup metal asal Jepang yang memadukan metalcore dengan elemen idol pop."
+ },
+ "jikustik": {
+  "name": "Jikustik",
+  "genre": "Pop",
+  "kota_asal": "Yogyakarta",
+  "bio_singkat": "Band pop asal Yogyakarta dengan vokalis Pongki Barata. Dikenal lewat lagu seperti “Puisi”."
+ },
+ "kla-project": {
+  "name": "KLa Project",
+  "genre": "Pop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 1988,
+  "bio_singkat": "Grup pop asal Jakarta yang dibentuk pada 1988 dengan Katon Bagaskara (vokal), Lilo (bass), dan Adi Adrian (keyboard). Dikenal lewat lagu seperti “Tak Bisa ke Lain Hati” dan “Yogyakarta”."
+ },
+ "letto": {
+  "name": "Letto",
+  "genre": "Pop rock",
+  "kota_asal": "Yogyakarta",
+  "tahun_aktif_mulai": 2004,
+  "bio_singkat": "Band pop rock asal Yogyakarta yang digawangi vokalis Noe (Sabrang Mowo Damar Panuluh). Dikenal lewat lagu seperti “Sandaran Hati” dan “Ruang Rindu”."
  }
 }
