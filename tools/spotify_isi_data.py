@@ -103,15 +103,9 @@ def main():
             row["popularity"] = art.get("popularity")
             for kolom in ("genres", "followers", "popularity"):
                 if row[kolom] in (None, []): ket.append(f"{kolom} kosong dari Spotify")
-            try:
-                tt = http(f"https://api.spotify.com/v1/artists/{sid}/top-tracks?market=ID", S)
-                row["top_tracks"] = [lagu(t) for t in (tt or {}).get("tracks", [])][:5]
-            except RuntimeError as e: ket.append("lagu teratas ditolak: " + str(e)[:60])
-            try:
-                al = http(f"https://api.spotify.com/v1/artists/{sid}/albums?include_groups=album,single&market=ID&limit=20", S)
-                row["albums"] = [album(x) for x in (al or {}).get("items", [])][:12]
-            except RuntimeError as e: ket.append("album ditolak: " + str(e)[:60])
-            if row["followers"] is None: st = "sebagian"
+            if not row["genres"] and row["followers"] is None and row["popularity"] is None:
+                st = "gagal"; ket.append("Spotify tidak mengirim genre/pengikut/popularitas untuk aplikasi ini; tidak ditulis")
+            elif row["followers"] is None or not row["genres"]: st = "sebagian"
             time.sleep(0.4)
         except Stop as e: stop = str(e); st = "gagal"; ket.append(stop)
         except Exception as e: st = "gagal"; ket.append(str(e)[:120])

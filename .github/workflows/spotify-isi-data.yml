@@ -2,8 +2,6 @@ name: Isi data Spotify
 # Mengisi artist_spotify_data (genre, pengikut, popularitas, lagu teratas, album) dari ID Spotify di link artis.
 # Mingguan otomatis; manual lewat Actions > "Isi data Spotify" > Run workflow (mode cek = tidak menulis).
 on:
-  schedule:
-    - cron: "41 20 * * 0"   # Senin 03.41 WIB
   workflow_dispatch:
     inputs:
       mode: {description: "cek = tidak menulis, isi = tulis ke database", type: choice, options: [cek, isi], default: cek}
@@ -26,6 +24,6 @@ jobs:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: |
           ARGS="--batas ${{ inputs.batas || '150' }}"
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.mode }}" = "isi" ]; then ARGS="$ARGS --isi"; fi
+          if [ "${{ inputs.mode }}" = "isi" ]; then ARGS="$ARGS --isi"; fi
           if [ "${{ inputs.genre }}" = "true" ]; then ARGS="$ARGS --genre"; fi
           python3 tools/spotify_isi_data.py $ARGS

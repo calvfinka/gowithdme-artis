@@ -253,7 +253,7 @@ def artist_page(l,a):
     # ---- [4b] Data Spotify: hanya yang benar-benar terisi dari Spotify API (tools/spotify_isi_data.py); kosong = bagian tidak tampil ----
     sp=PROF.get(a["slug"],{}).get("spotify") or {}
     sp_h=""
-    if sp.get("id") and re.fullmatch(r"[A-Za-z0-9]{22}",sp["id"]):
+    if sp.get("id") and re.fullmatch(r"[A-Za-z0-9]{22}",sp["id"]) and (sp.get("followers") or sp.get("popularity") or sp.get("genres")):
         _fn=lambda n:f"{n:,}".replace(",",".") if l=="id" else f"{n:,}"
         ch=""
         if sp.get("followers"): ch+=f'<span class="chip"><small>{esc(t["sp_fol"])}</small>{_fn(sp["followers"])}</span>'
