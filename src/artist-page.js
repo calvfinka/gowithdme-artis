@@ -135,7 +135,35 @@
       var f = document.createElement("iframe");
       f.src = "https://open.spotify.com/embed/artist/" + mt[1] + "?utm_source=generator" + (dark ? "&theme=0" : "");
       f.title = en ? "Listen on Spotify" : "Dengarkan di Spotify"; f.loading = "lazy"; f.height = "152"; f.allow = "encrypted-media; clipboard-write";
-      sec.appendChild(f); hero.insertAdjacentElement("afterend", sec);
+      sec.appendChild(f);
+      /* Bilah bawah pemutar: perluas ke daftar lagu populer (tinggi 352 = tampilan daftar lagu Spotify), catatan putar penuh, dan tautan buka di aplikasi. */
+      var bar = document.createElement("div"); bar.className = "sp-bar";
+      var more = document.createElement("button"); more.type = "button"; more.className = "sp-more"; more.setAttribute("aria-expanded", "false");
+      var tOpen = en ? "Show popular songs" : "Tampilkan lagu populer", tShut = en ? "Show less" : "Ciutkan";
+      more.textContent = tOpen;
+      more.addEventListener("click", function () {
+        var ex = sec.classList.toggle("sp-ex");
+        f.height = ex ? "352" : "152"; more.setAttribute("aria-expanded", ex ? "true" : "false"); more.textContent = ex ? tShut : tOpen;
+      });
+      var app = document.createElement("a"); app.className = "sp-app"; app.href = a.href; app.target = "_blank"; app.rel = "noopener";
+      app.textContent = en ? "Open in Spotify" : "Buka di Spotify";
+      var note = document.createElement("p"); note.className = "sp-note";
+      note.textContent = en ? "Log in to Spotify in this browser to play full songs. Without logging in, you hear 30-second previews."
+                            : "Masuk ke Spotify di browser ini untuk memutar lagu penuh. Tanpa masuk, yang terdengar cuplikan 30 detik.";
+      bar.appendChild(more); bar.appendChild(app); sec.appendChild(bar); sec.appendChild(note);
+      hero.insertAdjacentElement("afterend", sec);
+      /* Kartu "Penampilan berikutnya": tautan lompat ke pemutar, agar penonton bisa mendengarkan dulu sebelum membeli tiket. */
+      var nxb = document.querySelector("#nx:not([hidden]) .nx-b");
+      if (nxb && !nxb.querySelector(".nx-sp")) {
+        var ls = document.createElement("a"); ls.className = "nx-sp"; ls.href = "#sp";
+        ls.textContent = en ? "Listen before you go" : "Dengarkan dulu sebelum nonton";
+        ls.addEventListener("click", function (ev) {
+          ev.preventDefault();
+          var rm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+          sec.scrollIntoView({ behavior: rm ? "auto" : "smooth", block: "center" });
+        });
+        nxb.appendChild(ls);
+      }
     }
     /* Cek dulu lewat oEmbed resmi Spotify: bila ID artis tidak ada (404/400) pemutar tidak ditampilkan, daripada pengunjung melihat "Page not found".
        Gagal jaringan / diblokir -> tetap tampil seperti biasa (hanya penolakan tegas dari Spotify yang menyembunyikan). */
