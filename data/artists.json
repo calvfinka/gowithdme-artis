@@ -1819,36 +1819,20 @@
   ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273a9bbc159634f5e6f82cd4521"
  },
- "rumah-sakit": {
-  "name": "Rumah Sakit",
-  "genre": "Indie pop, indie rock, britpop",
+ "lomba-sihir": {
+  "name": "Lomba Sihir",
+  "genre": "Alternative pop",
   "kota_asal": "Jakarta",
-  "tahun_aktif_mulai": 1994,
-  "bio_singkat": "Band indie asal Jakarta yang terbentuk pada 1994 di Institut Kesenian Jakarta dan dikenal sebagai salah satu pelopor skena indie Jakarta era 1990-an. Sempat bubar pada 2004, lalu kembali aktif pada 2012. Album-albumnya antara lain “rumahsakit”, “Nol Derajat” (2000), dan “1+2” (2012). Vokalisnya saat ini Arief Bakrie.",
+  "tahun_aktif_mulai": 2019,
+  "bio_singkat": "Band alternative pop asal Jakarta yang lahir pada 2019 sebagai band pengiring Hindia (Baskara Putra), lalu berkembang menjadi band sendiri. Personelnya Baskara Putra, Natasha Udu, Rayhan Noor, Tristan Juliano, dan Enrico Octaviano. Album debutnya “Selamat Datang di Ujung Dunia” (2021) disusul “Obrolan Jam 3 Pagi” (2025); mereka masuk nominasi Best Band from Asia di NME Awards 2022.",
+  "label": "Sun Eater",
   "links": [
    {
     "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1Foqp2ngVCEaD2xKanB7QP"
+    "url": "https://open.spotify.com/artist/6wD3vtAV0P3gWB9zLs7I4j"
    }
   ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174733dd3c509762665ea199b4f"
- },
- "bernadya": {
-  "name": "Bernadya",
-  "genre": "Pop",
-  "kota_asal": "Surabaya",
-  "bio_singkat": "Penyanyi dan penulis lagu asal Surabaya yang bernaung di Juni Records. Album penuh perdananya, “Sialnya, Hidup Harus Tetap Berjalan” (2024), meraih tiga penghargaan AMI Awards 2024. Album keduanya, “Semoga Hanya di Mimpi”, dirilis pada 24 Juni 2026.",
-  "links": [
-   {
-    "platform": "instagram",
-    "url": "https://instagram.com/bernadyaribka"
-   },
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/47z98pKd71yIbgXwe9LPVC"
-   }
-  ],
-  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174841dc93df4dcfd887cc04f5e"
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748bc0ceb5b37aca4f97e26ec7"
  },
  "denny-caknan": {
   "name": "Denny Caknan",
@@ -1866,21 +1850,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748d49920efb5d03a00b834309"
- },
- "lomba-sihir": {
-  "name": "Lomba Sihir",
-  "genre": "Alternative pop",
-  "kota_asal": "Jakarta",
-  "tahun_aktif_mulai": 2019,
-  "bio_singkat": "Band alternative pop asal Jakarta yang lahir pada 2019 sebagai band pengiring Hindia (Baskara Putra), lalu berkembang menjadi band sendiri. Personelnya Baskara Putra, Natasha Udu, Rayhan Noor, Tristan Juliano, dan Enrico Octaviano. Album debutnya “Selamat Datang di Ujung Dunia” (2021) disusul “Obrolan Jam 3 Pagi” (2025); mereka masuk nominasi Best Band from Asia di NME Awards 2022.",
-  "label": "Sun Eater",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/6wD3vtAV0P3gWB9zLs7I4j"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748bc0ceb5b37aca4f97e26ec7"
  },
  "abinaya": {
   "name": "Abinaya",
@@ -1904,6 +1873,23 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02763c9f9a15bce0d01af6f420"
+ },
+ "bernadya": {
+  "name": "Bernadya",
+  "genre": "Pop",
+  "kota_asal": "Surabaya",
+  "bio_singkat": "Penyanyi dan penulis lagu asal Surabaya yang bernaung di Juni Records. Album penuh perdananya, “Sialnya, Hidup Harus Tetap Berjalan” (2024), meraih tiga penghargaan AMI Awards 2024. Album keduanya, “Semoga Hanya di Mimpi”, dirilis pada 24 Juni 2026.",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://instagram.com/bernadyaribka"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/47z98pKd71yIbgXwe9LPVC"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174841dc93df4dcfd887cc04f5e"
  },
  "anggis-devaki": {
   "name": "Anggis Devaki",
@@ -3031,40 +3017,6 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051747746575387cf51aec478bcfd"
  },
- "fstvlst": {
-  "name": "FSTVLST",
-  "genre": "Rock, indie rock",
-  "kota_asal": "Yogyakarta",
-  "bio_singkat": "Band rock asal Yogyakarta yang bermula dari band kampus ISI Yogyakarta bernama Jenny pada 2003, lalu memakai nama FSTVLST (dibaca “Festivalist”) sejak 2011. Diperkuat Farid Stevy Asta (vokal), Roby Setiawan (gitar), Humam Mufid Arifin (bas), dan Danish Wisnu Nugraha (drum). Album debut “Hits Kitsch” (2014) disusul “FSTVLST II” (2020) dan “Paradoks Diametral”. Jargonnya: “Almost Rock Barely Art”.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1nqagRy1zxX6z9KtsfZhqf"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c3a25eeeb2d71b36bc0e597e"
- },
- "float": {
-  "name": "Float",
-  "bio_singkat": "Band Indonesia yang dimotori Hotma “Meng” Roni Simamora (vokal, gitar, pencipta lagu). Perjalanannya bermula sekitar 2004 dan karyanya yang paling dikenal adalah soundtrack film “Tiga Hari untuk Selamanya”. Pada Desember 2025 Float merilis single “Dimabuk Cahaya” dengan nuansa hangat dan organik.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1g7ocdBhmOogW1VAYBtgZf"
-   }
-  ],
-  "photo": "https://i.scdn.co/image/ab6761610000e5eb16a6eb0ae719d66542a0a201"
- },
- "indahkus": {
-  "name": "INDAHKUS",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/1O4yyjVsY0VUpGMZiK7zNB"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741b6a09da6cb2e9d21e2d614e"
- },
  "dewa-19": {
   "name": "Dewa 19",
   "genre": "Rock, pop rock, soft rock, alternative rock",
@@ -3086,6 +3038,27 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174efb8b90eac43e5e9a3c0c887"
+ },
+ "float": {
+  "name": "Float",
+  "bio_singkat": "Band Indonesia yang dimotori Hotma “Meng” Roni Simamora (vokal, gitar, pencipta lagu). Perjalanannya bermula sekitar 2004 dan karyanya yang paling dikenal adalah soundtrack film “Tiga Hari untuk Selamanya”. Pada Desember 2025 Float merilis single “Dimabuk Cahaya” dengan nuansa hangat dan organik.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1g7ocdBhmOogW1VAYBtgZf"
+   }
+  ],
+  "photo": "https://i.scdn.co/image/ab6761610000e5eb16a6eb0ae719d66542a0a201"
+ },
+ "indahkus": {
+  "name": "INDAHKUS",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1O4yyjVsY0VUpGMZiK7zNB"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741b6a09da6cb2e9d21e2d614e"
  },
  "idgitaf": {
   "name": "Idgitaf",
@@ -3115,6 +3088,19 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c06c47690751b5d442ef35bf"
+ },
+ "fstvlst": {
+  "name": "FSTVLST",
+  "genre": "Rock, indie rock",
+  "kota_asal": "Yogyakarta",
+  "bio_singkat": "Band rock asal Yogyakarta yang bermula dari band kampus ISI Yogyakarta bernama Jenny pada 2003, lalu memakai nama FSTVLST (dibaca “Festivalist”) sejak 2011. Diperkuat Farid Stevy Asta (vokal), Roby Setiawan (gitar), Humam Mufid Arifin (bas), dan Danish Wisnu Nugraha (drum). Album debut “Hits Kitsch” (2014) disusul “FSTVLST II” (2020) dan “Paradoks Diametral”. Jargonnya: “Almost Rock Barely Art”.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1nqagRy1zxX6z9KtsfZhqf"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c3a25eeeb2d71b36bc0e597e"
  },
  "karibata": {
   "name": "Karibata"
@@ -3442,6 +3428,18 @@
   ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebe8ca66d25a1ae4926d50333f"
  },
+ "pamungkas": {
+  "name": "Pamungkas",
+  "kota_asal": "Jakarta",
+  "bio_singkat": "Musisi pop kelahiran Jakarta, 14 April 1993, yang belajar musik sejak kecil dan sempat membentuk band Potenzio bersama dua kakaknya. Debut solonya lewat album “Walk The Talk”, disusul “Flying Solo” (2019), “Solipsism” (2020), “Birdy” (2022), dan “Hardcore Romance” (2024). Lagunya seperti “To The Bone”, “One Only”, dan “Kenangan Manis” populer di layanan streaming.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748df7886de4d41f73bff9abda"
+ },
  "ndx-a-k-a": {
   "name": "NDX A.K.A.",
   "genre": "Hip hop dangdut",
@@ -3455,18 +3453,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748398c5a4735d08bc7b23206c"
- },
- "pamungkas": {
-  "name": "Pamungkas",
-  "kota_asal": "Jakarta",
-  "bio_singkat": "Musisi pop kelahiran Jakarta, 14 April 1993, yang belajar musik sejak kecil dan sempat membentuk band Potenzio bersama dua kakaknya. Debut solonya lewat album “Walk The Talk”, disusul “Flying Solo” (2019), “Solipsism” (2020), “Birdy” (2022), dan “Hardcore Romance” (2024). Lagunya seperti “To The Bone”, “One Only”, dan “Kenangan Manis” populer di layanan streaming.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748df7886de4d41f73bff9abda"
  },
  "mungare": {
   "name": "MUNGARE"
@@ -3490,21 +3476,6 @@
    }
   ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebe668cad6ab78e60578ac80a4"
- },
- "kahitna": {
-  "name": "Kahitna",
-  "genre": "Pop, jazz, jazz fusion, funk, Indo pop",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 1986,
-  "bio_singkat": "Grup musik asal Bandung yang dibentuk pada 24 Juni 1986 dan dimotori Yovie Widianto. Memadukan pop dengan jazz, fusion, latin, dan unsur etnik, dengan tema cinta yang dominan. Album pertamanya, “Cerita Cinta” (1994), disusul “Cantik” (1996) dan “Sampai Nanti” (1998). Merayakan empat dekade berdiri lewat konser 40 tahun.",
-  "label": "Musica",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/2WhoMc7XqIzVXWbQqSoqe7"
-   }
-  ],
-  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e8b3eb71335b453ac794067e"
  },
  "r3hab": {
   "name": "R3HAB",
@@ -4249,6 +4220,20 @@
  "whimsy": {
   "name": "WHIMSY"
  },
+ "vierratale": {
+  "name": "Vierratale",
+  "genre": "Pop rock",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 2008,
+  "bio_singkat": "Band pop rock asal Jakarta yang terbentuk pada November 2008 dengan nama Vierra, lalu resmi berganti nama menjadi Vierratale pada 2013. Formasi saat ini terdiri dari Widy (vokal), Kevin Aprilio (keyboard), dan Raka (gitar). Album debutnya “My First Love” dirilis pada 2009, disusul “Love, Love and Love”.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0yz3hWDSRvBZ8V5HMYVWzp"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745be50c33ed754c4bdebe0fd9"
+ },
  "tulus": {
   "name": "Tulus",
   "genre": "Pop, jazz, R&B, swing",
@@ -4271,20 +4256,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e2569eea1e32fe495d52c9a3"
- },
- "vierratale": {
-  "name": "Vierratale",
-  "genre": "Pop rock",
-  "kota_asal": "Jakarta",
-  "tahun_aktif_mulai": 2008,
-  "bio_singkat": "Band pop rock asal Jakarta yang terbentuk pada November 2008 dengan nama Vierra, lalu resmi berganti nama menjadi Vierratale pada 2013. Formasi saat ini terdiri dari Widy (vokal), Kevin Aprilio (keyboard), dan Raka (gitar). Album debutnya “My First Love” dirilis pada 2009, disusul “Love, Love and Love”.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/0yz3hWDSRvBZ8V5HMYVWzp"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745be50c33ed754c4bdebe0fd9"
  },
  "tipe-x": {
   "name": "Tipe-X",
@@ -4312,24 +4283,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174299f40ea9e00376dd2077075"
- },
- "nadin-amizah": {
-  "name": "Nadin Amizah",
-  "genre": "Indie folk",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 2016,
-  "bio_singkat": "Penyanyi dan penulis lagu asal Bandung yang meniti karier dari video cover di media sosial dan menjadi juara ketiga ajang “Social Media Sensation” (Trans TV) pada 2016. Debut solonya lewat lagu “Rumpang” (2018), disusul album “Selamat Ulang Tahun” (2020), EP “Kalah Bertaruh” (2021), dan album “Untuk Dunia, Cinta, dan Kotornya” (2023). Lagu “Bertaut” viral di media sosial, dan ia menggelar konser tunggal perdana di GBK Basketball Hall pada Desember 2022.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/20zafXaLhm5IcXnSU93rNn"
-   },
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/cakecaine"
-   }
-  ],
-  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744d660de1fb435119dfc4adbf"
  },
  "the-jansen": {
   "name": "The Jansen",
@@ -4485,6 +4438,24 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174fa7de4b1a503d911ed579c7f"
+ },
+ "nadin-amizah": {
+  "name": "Nadin Amizah",
+  "genre": "Indie folk",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 2016,
+  "bio_singkat": "Penyanyi dan penulis lagu asal Bandung yang meniti karier dari video cover di media sosial dan menjadi juara ketiga ajang “Social Media Sensation” (Trans TV) pada 2016. Debut solonya lewat lagu “Rumpang” (2018), disusul album “Selamat Ulang Tahun” (2020), EP “Kalah Bertaruh” (2021), dan album “Untuk Dunia, Cinta, dan Kotornya” (2023). Lagu “Bertaut” viral di media sosial, dan ia menggelar konser tunggal perdana di GBK Basketball Hall pada Desember 2022.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/20zafXaLhm5IcXnSU93rNn"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/cakecaine"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744d660de1fb435119dfc4adbf"
  },
  "tears-dont-lie": {
   "name": "Tears Don't Lie",
@@ -5840,5 +5811,45 @@
  },
  "yayang-welia": {
   "name": "Yayang Welia"
+ },
+ "rumah-sakit": {
+  "name": "Rumah Sakit",
+  "genre": "Indie pop, indie rock, britpop",
+  "kota_asal": "Jakarta",
+  "tahun_aktif_mulai": 1994,
+  "bio_singkat": "Band indie asal Jakarta yang terbentuk pada 1994 di Institut Kesenian Jakarta dan dikenal sebagai salah satu pelopor skena indie Jakarta era 1990-an. Sempat bubar pada 2004, lalu kembali aktif pada 2012. Album-albumnya antara lain “rumahsakit”, “Nol Derajat” (2000), dan “1+2” (2012). Vokalisnya saat ini Arief Bakrie.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1Foqp2ngVCEaD2xKanB7QP"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174733dd3c509762665ea199b4f"
+ },
+ "kahitna": {
+  "name": "Kahitna",
+  "genre": "Pop, jazz, jazz fusion, funk, Indo pop",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 1986,
+  "bio_singkat": "Grup musik asal Bandung yang dibentuk pada 24 Juni 1986 dan dimotori Yovie Widianto. Memadukan pop dengan jazz, fusion, latin, dan unsur etnik, dengan tema cinta yang dominan. Album pertamanya, “Cerita Cinta” (1994), disusul “Cantik” (1996) dan “Sampai Nanti” (1998). Merayakan empat dekade berdiri lewat konser 40 tahun.",
+  "label": "Musica",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2WhoMc7XqIzVXWbQqSoqe7"
+   }
+  ],
+  "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e8b3eb71335b453ac794067e"
+ },
+ "the-side-brothers": {
+  "name": "The Side Brothers",
+  "bio_singkat": "Grup beranggotakan Tepe, Yuka, Niko, dan Jot, bagian dari AAA Clan yang dikenal lewat program Marapthon di YouTube. Pada 2026 merilis single “Bak Kura-Kura Melawan Kelinci Yang Tak Tertidur”, dengan lirik oleh Niko Junius, komposisi oleh Dennis Ferdinand, dan produksi oleh The Side Brothers bersama Dennis Ferdinand.",
+  "label": "Side Brothers Productions",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5uYVdNjFHu5f8hW0Dcj9mW"
+   }
+  ]
  }
 }
