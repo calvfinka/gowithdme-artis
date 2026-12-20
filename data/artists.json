@@ -3839,18 +3839,6 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ad8f0358e0921cd33f96afb3"
  },
- "adrian-khalif": {
-  "name": "Adrian Khalif",
-  "genre": "Pop, R&B",
-  "bio_singkat": "Adrian Khalif adalah penyanyi pop R&B Indonesia. Ia dikenal antara lain lewat \"Sialan\" bersama Juicy Luicy dan \"Asumsi\" bersama Bernadya, serta merilis single \"2001x\" pada Mei 2026.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/6X28gNASnalAWseUA8uI4X"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745dbbb07897097bd5063cc797"
- },
  "the-angels-percussion": {
   "name": "The Angels Percussion",
   "genre": "Perkusi, EDM",
@@ -3893,6 +3881,30 @@
  "dj-throoper": {
   "name": "DJ Throoper",
   "bio_singkat": "DJ Throoper adalah salah satu penampil di UFORIA New Year's Eve 2026 di The Chase, Jakarta, pada 31 Desember 2026. Profil lengkapnya belum tersedia."
+ },
+ "adrian-khalif": {
+  "name": "Adrian Khalif",
+  "genre": "Pop, R&B",
+  "bio_singkat": "Adrian Khalif adalah penyanyi pop R&B Indonesia. Ia dikenal antara lain lewat \"Sialan\" bersama Juicy Luicy dan \"Asumsi\" bersama Bernadya, serta merilis single \"2001x\" pada Mei 2026.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6X28gNASnalAWseUA8uI4X"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/adriankhalif"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/adrian-khalif/1236374227"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@adriankhalif"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745dbbb07897097bd5063cc797"
  },
  "tenxi": {
   "name": "Tenxi",
@@ -4057,9 +4069,6 @@
  "oom-leo": {
   "name": "Oom Leo"
  },
- "3-composers": {
-  "name": "3 Composers"
- },
  "rafi-sudirman": {
   "name": "Rafi Sudirman"
  },
@@ -4089,6 +4098,21 @@
  },
  "salman-al-jugjawy": {
   "name": "Salman Al Jugjawy"
+ },
+ "3-composers": {
+  "name": "3 Composers",
+  "tahun_aktif_mulai": 2012,
+  "label": "Keci VMC Afe",
+  "links": [
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/composersbreakfastclub"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/kr/artist/new-composers/4534624"
+   }
+  ]
  },
  "ziva-magnolya": {
   "name": "Ziva Magnolya",
@@ -4187,9 +4211,6 @@
    }
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174197f7c43a38556dac2fe0cc8"
- },
- "akbar-chalay": {
-  "name": "Akbar Chalay"
  },
  "alif-fakod": {
   "name": "Alif Fakod"
@@ -4327,5 +4348,32 @@
     "url": "https://www.tiktok.com/@ramaditya.adikara"
    }
   ]
+ },
+ "akbar-chalay": {
+  "name": "Akbar Chalay",
+  "label": "Glitc",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/intl-id/artist/0dIJRlr9m4hUwdBYmKUTjW"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/akbar.chalay"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/bn/artist/akbar-chalay/1614909192"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/@AkbarChalay"
+   },
+   {
+    "platform": "tiktok",
+    "url": "https://www.tiktok.com/@akbarchalay"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051740580be72e98e453dd974c784"
  }
 }
