@@ -44,6 +44,12 @@
  },
  "bravy": {
   "name": "Bravy",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6ZmNAWW9zg1PWdPRZIE453"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb6b69113dd47a061e90fc0bf8"
  },
  "breakbeat-boys": {
@@ -97,6 +103,12 @@
  },
  "defodio": {
   "name": "Defodio",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1yC60Kolq7o445mS5Ejhts"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4c1cc7d3de9260f489e3cdc2"
  },
  "dguru": {
@@ -132,6 +144,12 @@
  },
  "epitychia": {
   "name": "Epitychia",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2buPERXfBrDcgDFt03dHky"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb8ecd572264d6c68603b300d0"
  },
  "fazerdaze": {
@@ -146,14 +164,32 @@
  },
  "flaas": {
   "name": "Flaas",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3XlF3GYsge0OnDajrPtAzb"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf39f96b8781a76777a07c86a"
  },
  "gaor": {
   "name": "GAOR",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3l8WVReNIsfLCRzAASerlg"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb01523f001aacbceca0e1853f"
  },
  "hananto": {
   "name": "Hananto",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1rzqTJKWrpJJocQ6cunpek"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2732246c8176d43abd4897e2d98"
  },
  "ichiko-aoba": {
@@ -174,6 +210,12 @@
  },
  "iu": {
   "name": "IU",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3HqSLMAZ3g3d5poNaI7GOU"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb617ede1145fa0b7d1076129a"
  },
  "j-rocks": {
@@ -191,10 +233,22 @@
  },
  "jihanaudy": {
   "name": "Jihanaudy",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7KlMqMCZbUE9rYpa95R2CV"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb1c1a5c1a102ff5dac69565ab"
  },
  "jisoo": {
   "name": "Jisoo",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6UZ0ba50XreR4TM8u322gs"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebb384ec634d894802cd19bceb"
  },
  "jkt48": {
@@ -209,6 +263,12 @@
  },
  "jpbs": {
   "name": "JPBS",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0MFIOro0WhepV3x1C9Hsxu"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebec6a6d213b09f4c4d3124ff3"
  },
  "kelompok-penerbang-roket": {
@@ -227,6 +287,12 @@
  },
  "kidnep-flanella": {
   "name": "Kidnep Flanella",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1tBJpq9T0wMurCeKkK20T3"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2737aa43aee04dda4238a0f2534"
  },
  "grrrl-gang": {
@@ -269,6 +335,10 @@
    {
     "platform": "website",
     "url": "https://www.ninaprotocol.com/releases/falaci-prototype-demo"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0zXWDSbeg9bSIgJObMx7Yq"
    }
   ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb6cd3e7efca9c1f9ac0d9de8a"
@@ -276,6 +346,10 @@
  "alaikat": {
   "name": "Alaikat",
   "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4Ihtl9emSkGxIArwKhuTZ3"
+   },
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/alaikat"
@@ -310,6 +384,12 @@
  },
  "era-sembilan": {
   "name": "ERA SEMBILAN",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6dtdati1o6aksyTEwVuLse"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf825cf4d40e6891292d29cca"
  },
  "farrel-hilal-asmara-swag": {
@@ -326,10 +406,22 @@
  },
  "killformed": {
   "name": "Killformed",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7m4e3L25yp4rfqGe0VzFoj"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2733c43a951437813d5e93d9649"
  },
  "kohisekai": {
   "name": "Kohisekai",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2bt858ji7ugrpjuNUEChED"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4f77b869fa40e168b119373d"
  },
  "koil": {
@@ -356,10 +448,22 @@
  },
  "love-as-punishment": {
   "name": "Love As Punishment",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6AmCGKS7KDnPtGTqGoR6In"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb69a9ed668ce045632ad537ab"
  },
  "m2m": {
   "name": "M2M",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0ZzYDST6Dib7iYd8hmcLcH"
+   }
+  ],
   "photo": "https://i.scdn.co/image/68839cffac789c073f0b19067d2593877c525920"
  },
  "magicpie-oasis-tribute": {
@@ -400,6 +504,12 @@
  },
  "misanthropic": {
   "name": "Misanthropic",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0wQu0I8pX6MV6hNmT4z8oj"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2730567728cd2f6a90babad513e"
  },
  "momo-geisha": {
@@ -420,6 +530,12 @@
  },
  "navicula": {
   "name": "Navicula",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1iyCgLwjC23mOjuDxY9sLu"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb8cf184d3f9a6b52499357ffa"
  },
  "nella": {
@@ -430,10 +546,22 @@
  },
  "psychotic-villager": {
   "name": "Psychotic Villager",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4KBd8hpAbQ6r464A1UUrfw"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb49752b7a0e032078d1bdd179"
  },
  "punxgoaran": {
   "name": "Punxgoaran",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/35cYnysawUVTakafHllOSW"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb3654fee45fede4500edfd3a4"
  },
  "radio-pak-macan": {
@@ -441,10 +569,22 @@
  },
  "rangr": {
   "name": "Rangr",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/28XQ1XUJa4um66S3u8GTBc"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb893ffc0ada4b111652aedbf6"
  },
  "rebellion-rose": {
   "name": "Rebellion Rose",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0AnwMwgg6y4Cv0h9nkKPIx"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf919054c4e8642ab70652cba"
  },
  "reza-syaqhrizal": {
@@ -455,6 +595,12 @@
  },
  "robstee": {
   "name": "Robstee",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4bg6LV5l1OUdZvVKNG8W9a"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb5427319573c84da4b1556676"
  },
  "sela-good": {
@@ -462,10 +608,22 @@
  },
  "sirkus-barock": {
   "name": "Sirkus Barock",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7M8C3KlUlZqa6FbgZFpgOC"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb781a2be19658da9baefe1868"
  },
  "slowdive": {
   "name": "Slowdive",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/72X6FHxaShda0XeQw3vbeF"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb653481f50df3c11791d6132a"
  },
  "so7": {
@@ -473,6 +631,12 @@
  },
  "stromberry-blue": {
   "name": "Stromberry Blue",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5igU3X5RIBIdyWaITroKzD"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebc42853a0531cf04d3793bb05"
  },
  "superiots": {
@@ -480,26 +644,62 @@
  },
  "syahrini": {
   "name": "Syahrini",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1m4Yv3TVgz8GZG7OAMK7mA"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb9a6854ba6d8016b6fbcd828d"
  },
  "syndrama": {
   "name": "Syndrama",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2boYF5UWKm1O4mJm2H6HT4"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb5b12c73c5453f47e56cb3a4b"
  },
  "threesixty": {
   "name": "Threesixty",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3uCyergxu3WFt6R1qGe3V5"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebbef4521ac1106cce1a69523f"
  },
  "tiara-andini": {
   "name": "Tiara Andini",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0kPb52ySN2k9P6wEZPTUzm"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebadfdac6ec8ba8ee2c99362c7"
  },
  "tightshut": {
   "name": "Tightshut",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7muskD8PszyL6LYE2JGjfu"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2738b0483aee3e9e9110787bab5"
  },
  "underground-cartel": {
   "name": "Underground Cartel",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1xKruzTaZWgv3lJGXucowr"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebe0689761d8f0c24cd58844d0"
  },
  "wirgang": {
@@ -510,10 +710,22 @@
  },
  "yono-bakrie": {
   "name": "Yono Bakrie",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5oP4DKOLORvJWpQ4pv5Fa5"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb95784e2475af64dd321c0c76"
  },
  "yovie-nuno": {
   "name": "Yovie & Nuno",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3DHOtJqv0Bw65ENlK4FiSF"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4bb1b3dd305ef49050f8c274"
  },
  "yura": {
@@ -521,6 +733,12 @@
  },
  "yura-yunita": {
   "name": "Yura Yunita",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/02Tq76MwpeoRu3BHIAiaio"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebab2239fa8144d09a7639dbba"
  },
  "zin-willy": {
@@ -549,6 +767,12 @@
  },
  "trisula": {
   "name": "TRISULA",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0G6kPOsz739pyuckORbNA9"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273bdb06b7c6887e13e466697c1"
  },
  "xodiac": {
@@ -802,6 +1026,10 @@
   "bio_singkat": "Aelea debut pada 2024 dan berasal dari Mamuju, West Sulawesi. Band ini berupaya menghidupkan kembali semangat kolektif dalam skena musik lokal.",
   "links": [
    {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2PUdhgqtOKbb9KJALT8N5l"
+   },
+   {
     "platform": "applemusic",
     "url": "https://music.apple.com/id/artist/aelea/1741796334"
    },
@@ -863,6 +1091,12 @@
  },
  "javajive": {
   "name": "JavaJive",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/74gLVxOL0zRcLIpZfYS0nf"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebddb086d984a44e3ab1cc6977"
  },
  "faris-adam-timuran": {
@@ -870,6 +1104,12 @@
  },
  "dia": {
   "name": "dia",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6WgjNWwGACXaBy7NZripBu"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb61adaebe30f37292d989e3a9"
  },
  "pas-band": {
@@ -890,14 +1130,32 @@
  },
  "exo-kase": {
   "name": "EXO-KASE",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6qHJuy4kl2AUJ1eFDo6IlX"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebb13c1f19efb2bffc0cee2498"
  },
  "kirv": {
   "name": "Kirv",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/29CRQ2m5cMCXzdBBc58QZz"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb0912154eed97e32a3f65ed60"
  },
  "om-abidin": {
   "name": "Om Abidin",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7nrnleDfk598SeR07GHiAy"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb78ac3266c6480befbdef35db"
  },
  "ava-brewok": {
@@ -905,6 +1163,12 @@
  },
  "the-calling": {
   "name": "The Calling",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5aMmmNxw4vgpc5XC6hK0zp"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb38d8424c0aad47b9167e5556"
  },
  "new-starter": {
@@ -1099,6 +1363,12 @@
  },
  "arief-kaka": {
   "name": "Arief Kaka",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2tk0dJSraC6UDjIexQAfMe"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273fc7a2071aa3441af70a60700"
  },
  "afgan": {
@@ -1145,6 +1415,12 @@
  },
  "bts": {
   "name": "BTS",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf80ec63ea7a0ef0fba60957d"
  },
  "ungu": {
@@ -1180,6 +1456,12 @@
  },
  "rya-fitria-kdi": {
   "name": "Rya Fitria KDI",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1wtqj9lzGMRgTOStNPhsQ0"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b27379fedcdfd3c33336c0b72a92"
  },
  "srimega": {
@@ -1190,6 +1472,12 @@
  },
  "cheppy-zamani": {
   "name": "Cheppy Zamani",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5nAERlYQk22DMcYwR9xRTW"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273fe405944aa18f2466e50ea31"
  },
  "ari-batara": {
@@ -1200,10 +1488,22 @@
  },
  "della-nalurita": {
   "name": "Della Nalurita",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6Outk6X1btyhNFlUBchYvw"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2736ce7ccdf89aea0af880d4e9d"
  },
  "tika-diaz": {
   "name": "Tika Diaz",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/482eyxDRrKJIkbLTkC8ktm"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b27353f57a34e449489b2c75e68b"
  },
  "silvia-makarov": {
@@ -1239,10 +1539,22 @@
  },
  "zannetive": {
   "name": "Zannetive",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4MriONQ3tdKuEoDmYJ4W7L"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebb7f6f456f1a600fd7e8c060b"
  },
  "musuffer": {
   "name": "Musuffer",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3qMwXt3r02Bp7n7A7jlfco"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb9c91836753ee7948cb52418b"
  },
  "slank": {
@@ -1269,10 +1581,22 @@
  },
  "aliong": {
   "name": "ALIONG",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4DRd86ezYj6NmiZq17sGrJ"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273bac5afa00f97484e390e6e45"
  },
  "perana": {
   "name": "Perana",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1UQNfpkT4fvTXUaT1M1tCb"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb82c57e2f1be625f5963aa2fc"
  },
  "japa-mantra": {
@@ -1280,6 +1604,12 @@
  },
  "horse-shoe": {
   "name": "Horse Shoe",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6juYhn0U2FQcU2O3NzRnKs"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb2e67a550d7df1859c1e22dff"
  },
  "d-aldim": {
@@ -1287,6 +1617,12 @@
  },
  "tari-kdi": {
   "name": "Tari KDI",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0GfqlRW2UlHBiaFKrikCfR"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b27361b4c204b7c4a0753f52145f"
  },
  "dwi-bintang-pantura": {
@@ -1307,6 +1643,12 @@
  },
  "the-rubens": {
   "name": "The Rubens",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2hrWpLNoJcs1EnWSXvB6JI"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb528e5d00b5dc61e07bf9f506"
  },
  "asken": {
@@ -1459,12 +1801,22 @@
    {
     "platform": "website",
     "url": "https://soundcloud.com/prontaxan-mixtape"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3bG02hNddJ3w548zZBnsDP"
    }
   ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273902ecce5a55ce9fd22ce6e32"
  },
  "kenya": {
   "name": "Kenya",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/54kwIwZhFDpTAQR0nHmZTm"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273a9bbc159634f5e6f82cd4521"
  },
  "rumah-sakit": {
@@ -1642,6 +1994,12 @@
   "kota_asal": "Los Angeles",
   "tahun_aktif_mulai": 1977,
   "bio_singkat": "Band rock asal Los Angeles yang dirintis David Paich dan Jeff Porcaro, dengan album debut pada 1978. Terkenal lewat “Hold the Line”, “Rosanna”, dan “Africa” (No. 1 Hot 100). Meraih enam Grammy pada 1983 lewat album Toto IV, termasuk Album of the Year dan Record of the Year, dengan penjualan lebih dari 50 juta rekaman. Kini diperkuat Steve Lukather, Joseph Williams, dan David Paich.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eba59a5bcab211f964fe9bfb06"
  },
  "hindia": {
@@ -1685,14 +2043,32 @@
  },
  "the-script": {
   "name": "The Script",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3AQRLZ9PuTAozP28Skbq8V"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb39cf57b090fcaefe756c91c3"
  },
  "dj-panda": {
   "name": "DJ Panda",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1wvfytmONUedMwCF4lR6Ob"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb7d84083dbae387672af8269c"
  },
  "whisnu-santika": {
   "name": "Whisnu Santika",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6gvsmDZKW5wRvjKCPnbHDh"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb3b0ed62bb086eb051b6fd31e"
  },
  "yukii": {
@@ -1703,6 +2079,12 @@
  },
  "pertelon-koplo": {
   "name": "Pertelon Koplo",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0HTtKxJy5yHONUaXjfzkXT"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb36eea7af224ac43aa1eb6322"
  },
  "dj-firza": {
@@ -1710,6 +2092,12 @@
  },
  "radioska": {
   "name": "Radioska",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/561g9qYPN9M1zfkQXMDANS"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b27362c397b2507c94999139bf97"
  },
  "taksum": {
@@ -1717,10 +2105,22 @@
  },
  "fais-palintan": {
   "name": "Fais Palintan",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5JjIUcX3YBm3MQUy6xSUxA"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb5bb2a4aaf7bcc24f152d4ea3"
  },
  "super-girlies": {
   "name": "Super Girlies",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5a5fiumH9eDxjvvzAvJfEx"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273982b2a99ec74d83eb673d6e6"
  },
  "ohar-fandem-ariwey": {
@@ -1737,6 +2137,12 @@
  },
  "gen-ambyar": {
   "name": "Gen Ambyar",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2B1FsgLZZGIKNumqWrFnUW"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2735ff5b566b4c97006f191e9a1"
  },
  "dmx-on-7": {
@@ -1744,10 +2150,22 @@
  },
  "the-hydra": {
   "name": "The Hydra",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2MXbJeUpigdmT3rm6UIRDJ"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273178091bfc6c38d9d946b69b5"
  },
  "suci-siren": {
   "name": "Suci Siren",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4fL0wHv95BsTYVF7WnbKHA"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebd0a7a89ccff48f2b4a8fe7aa"
  },
  "gjls": {
@@ -1755,6 +2173,12 @@
  },
  "las": {
   "name": "Las",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1lTz0A5zxl3jZkbkq1fhHY"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb002e859797c627bf864310c6"
  },
  "ghea-indrawari": {
@@ -1779,6 +2203,12 @@
  },
  "bluesmates": {
   "name": "BluesMates",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7u9pbHS1eHPQqtlhFLTDYS"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2735669966b25c10dc04c208821"
  },
  "sunset": {
@@ -1789,10 +2219,22 @@
  },
  "meowning": {
   "name": "Meowning",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/73znTICfdac6mZ6vyJsdbS"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb86e6bded9f8c97705e1b80ff"
  },
  "hope": {
   "name": "HOPE!",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5KobBpGVwHCMEMBqHio8yO"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb945dd116f8f17ed8fba45e71"
  },
  "bali-guitar-mob": {
@@ -1800,6 +2242,12 @@
  },
  "minervaland": {
   "name": "MinervaLand",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/71tjOrc21uzsPhsPgoanUc"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebee1a2e0b95b27968cb2fe0a2"
  },
  "amabel-odelia": {
@@ -1844,6 +2292,12 @@
  },
  "bendaridesa": {
   "name": "BENDARIDESA",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5fUvmkQd3klZ6Ss38BkMm4"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebbd666230a6873c604c27207b"
  },
  "aldi-taher": {
@@ -1912,6 +2366,10 @@
    {
     "platform": "instagram",
     "url": "https://www.instagram.com/auzai_24"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3uSQKh28J2Y5v2bQdmWJpC"
    }
   ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebdfce9df3e2326b2e505d09fa"
@@ -2014,6 +2472,10 @@
    {
     "platform": "youtube",
     "url": "https://www.youtube.com/channel/UC8Xr4Et3zUfJSMKz103lffQ"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/57tOtIMTb7Ng8GDugStcRf"
    }
   ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4756f1b9732ee19b87dd8628"
@@ -2023,10 +2485,22 @@
  },
  "2minggu": {
   "name": "2MINGGU",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6mssjcXtc9a5bjBR5molLo"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb0170b43b78c3a0658cae5659"
  },
  "justrafli": {
   "name": "Justrafli",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3KsiBYYhTTrDk7yk5pkVlz"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebb8c0fad834ea84b3f74898fc"
  },
  "fun-from-hate": {
@@ -2034,6 +2508,12 @@
  },
  "b-h-c": {
   "name": "B.H.C",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0oVMghV86gmbFcN3V7xfCe"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2733ca5204e589e8fa1dad13b92"
  },
  "barry-likumahuwa-band": {
@@ -2054,6 +2534,12 @@
  },
  "berlin": {
   "name": "Berlin",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2aS6jYh7ysTL1ZUsHneNgM"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebfba07dbdca45039f9d20e5bb"
  },
  "blond-ish": {
@@ -2087,10 +2573,22 @@
  },
  "buckskin-bugle": {
   "name": "Buckskin Bugle",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6n5RDDABTysSEl5vpFNBwd"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb392ad5b791ec6986be089be0"
  },
  "clinophile": {
   "name": "Clinophile",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6Tcm2h22xBzp839r1bNzjS"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb166d54d7fe803dc699148c63"
  },
  "crimson-panorama": {
@@ -2098,6 +2596,12 @@
  },
  "d-o": {
   "name": "D.O.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2CQZr2RPZmrcvDnaod1ldC"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb2066d8e9a1ef08fd5f027083"
  },
  "dj-ayudhya": {
@@ -2213,6 +2717,10 @@
   "name": "Agité",
   "links": [
    {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7qQHKtnN4ZcdISKdh7ocSw"
+   },
+   {
     "platform": "instagram",
     "url": "https://www.instagram.com/agitebrand"
    },
@@ -2252,6 +2760,12 @@
  },
  "dewa-budjana": {
   "name": "Dewa Budjana",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1DvbGHKUGTOIns3BXzyKhB"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb9f32d984127be56339e7b948"
  },
  "dewi-perssik": {
@@ -2262,10 +2776,22 @@
  },
  "dimash-qudaibergen": {
   "name": "Dimash Qudaibergen",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5AWgF8Ghqm94WZ4GxCt8K5"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb61d1dd2a6a73376dda5ace17"
  },
  "dimension": {
   "name": "Dimension",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1QMgre3BHX161ZHtWMUu6S"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb9dea1a4f3aa36a969241e8c2"
  },
  "dimitri-vegas": {
@@ -2289,6 +2815,12 @@
  },
  "dt09": {
   "name": "Dt09",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4JkPV0gqppdOPpHFZ7lq8s"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb2448b1b5e242619dc61fd06a"
  },
  "duff-mckagan": {
@@ -2303,6 +2835,12 @@
  },
  "eastcape": {
   "name": "Eastcape",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2N4RvcRKRXuScdbIkOZhf8"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb7101dd86b178bcbb6e478c82"
  },
  "ecko-show": {
@@ -2317,6 +2855,12 @@
  },
  "edcoustic": {
   "name": "Edcoustic",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6sMWJR2iuAgnKm3Hug2zuq"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b27384ac43712628eec0d1b489b0"
  },
  "eka-annash": {
@@ -2324,10 +2868,22 @@
  },
  "element-band": {
   "name": "Element Band",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1uDp5Y2MWH7wVcvUvdEnm4"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb980077b502deffe9eb86f5f1"
  },
  "enamore": {
   "name": "Enamore",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0GqmUxl0Bdkq9FBW9UQjFn"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb56d1666625b3351d4ade706e"
  },
  "endah-laras": {
@@ -2345,10 +2901,22 @@
  },
  "falling-doves": {
   "name": "Falling Doves",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6XDZeQ91rOTWdFqmlHFQxc"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eba23b499b4098d9573446fdcc"
  },
  "fanny-soegi": {
   "name": "Fanny Soegi",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7xPtUXBZ8SaJfmJfsGeVoE"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebabd102d9df1c808bb124289b"
  },
  "farrel-hilal": {
@@ -2379,6 +2947,12 @@
  },
  "guu": {
   "name": "GUU",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3578cUYrmmjiJFj7F4vfz1"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb02f446dfa2eb0d7743521697"
  },
  "harvest": {
@@ -2405,6 +2979,12 @@
  },
  "iga-mawarni": {
   "name": "Iga Mawarni",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0mFfdcBhPi63VeT3VYt7UF"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273b3de953fa2a845a34a76168e"
  },
  "isa": {
@@ -2418,6 +2998,12 @@
  },
  "julian-dekrita": {
   "name": "Julian Dekrita",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4R24oWcTZJJC4jUleTX0kl"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273adf130427ef36de5c1e91a29"
  },
  "jungle": {
@@ -2425,6 +3011,12 @@
  },
  "k3bi": {
   "name": "K3BI",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/556Ux8bsLTnvZtm8ZjuAIT"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4ebee92a6b98ae203b190c79"
  },
  "enau": {
@@ -2455,6 +3047,12 @@
  "float": {
   "name": "Float",
   "bio_singkat": "Band Indonesia yang dimotori Hotma “Meng” Roni Simamora (vokal, gitar, pencipta lagu). Perjalanannya bermula sekitar 2004 dan karyanya yang paling dikenal adalah soundtrack film “Tiga Hari untuk Selamanya”. Pada Desember 2025 Float merilis single “Dimabuk Cahaya” dengan nuansa hangat dan organik.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1g7ocdBhmOogW1VAYBtgZf"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb16a6eb0ae719d66542a0a201"
  },
  "indahkus": {
@@ -2526,6 +3124,12 @@
  },
  "king-nassar": {
   "name": "King Nassar",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2SsGOU0OZ5ElIz6PN7aSYg"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebc0d89066815784720b9ab2d3"
  },
  "kings-of-convenience": {
@@ -2543,6 +3147,12 @@
  },
  "kua-etnika": {
   "name": "Kua Etnika",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3NNVUMtY8rW2uZImpT7wCY"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b27303bad39062d18a687ae5d474"
  },
  "la-luna": {
@@ -2569,10 +3179,22 @@
  },
  "maroon-5": {
   "name": "Maroon 5",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf8349dfb619a7f842242de77"
  },
  "martha-fakdawer": {
   "name": "Martha Fakdawer",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3sDnckIeXcfX8ymy1aUdut"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb84fca4238665d6e7aa6873a1"
  },
  "mc-david-nurbianto": {
@@ -2589,10 +3211,22 @@
  },
  "mondo-gascaro": {
   "name": "Mondo Gascaro",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6x92tfaXHuPBctPxrfTeMY"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb485c03afacc4ed90581424b7"
  },
  "mr-jono-joni": {
   "name": "Mr. Jono & Joni",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/53Epht0Y2ftJqVGa5NbVQs"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebd711577894626157a6562236"
  },
  "mr-whooper": {
@@ -2600,10 +3234,22 @@
  },
  "muria": {
   "name": "Muria",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0g6hhuBWjfjbVbbptqkctH"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebddc383c879f8d6fd21b2ea78"
  },
  "murphy-radio": {
   "name": "Murphy Radio",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2DDfSj2dukX0wA8Xe0pk1N"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebacf0e077227f12678b908a99"
  },
  "my-chemical-romance": {
@@ -2667,6 +3313,12 @@
  },
  "ninety-horsepower": {
   "name": "Ninety Horsepower",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0Dgmxi8oh7NaL332kwpo3a"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebad83cb41bc6c5accd64ace3c"
  },
  "noord": {
@@ -2687,10 +3339,22 @@
  },
  "obbie-messakh": {
   "name": "Obbie Messakh",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6S40FdKeiCsGHth3mulKl6"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb5a518450e8c4c5df310dbd4b"
  },
  "olivia-dean": {
   "name": "Olivia Dean",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb5c7577ad44daeb7ce4b941a1"
  },
  "operet-nusantara": {
@@ -2711,6 +3375,12 @@
  },
  "pegawai-musik-sipil": {
   "name": "Pegawai Musik Sipil",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4WHc6t6ArYp0PLfgqfk2Ut"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2733c79171f4be1e6832c54a4da"
  },
  "periphery": {
@@ -2731,10 +3401,22 @@
  },
  "poris": {
   "name": "PORIS",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6oW4eaSyUiBItGKBghBSTe"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4fd98600fb0b986cfdcf243c"
  },
  "pyong-pyong": {
   "name": "Pyong Pyong",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2uKoAmR9aUGjcuXmYe1ttv"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebed9f43b56be6800c0005c554"
  },
  "qiiba": {
@@ -2742,10 +3424,22 @@
  },
  "marbles": {
   "name": "Marbles",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5f5BQHYqjKGpSrgawqYWHQ"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb324c88f997b52534de9b18ee"
  },
  "marsada-band": {
   "name": "Marsada Band",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1B3UJRJcrpFAYPhFkQx7yS"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebe8ca66d25a1ae4926d50333f"
  },
  "ndx-a-k-a": {
@@ -2779,10 +3473,22 @@
  },
  "noire": {
   "name": "NOIRE",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/18M3FuxxZ6ttzJzBJ0W5mU"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb0b628edda7d7a13107026121"
  },
  "overdeep": {
   "name": "OVERDEEP",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/11OY1oEWkLuN71bVEQiTGa"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebe668cad6ab78e60578ac80a4"
  },
  "kahitna": {
@@ -2815,6 +3521,12 @@
  },
  "residual-energi": {
   "name": "Residual Energi",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6nLjLJodRNoBJXY274cXz5"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebb5044ab9663cc44c4806a370"
  },
  "reza-artamevia": {
@@ -2828,6 +3540,12 @@
  },
  "rony-parulian": {
   "name": "Rony Parulian",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/13y29W8mEcA2gKqUr1SPLJ"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb0f2f0f789e8443f030365145"
  },
  "rood-and-the-monroe": {
@@ -2845,6 +3563,12 @@
  },
  "rub-of-rub": {
   "name": "Rub of Rub",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2ilkbKbduThmNz92sR8gR6"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb944ff9ccb6d05967493bf655"
  },
  "savoury": {
@@ -2855,18 +3579,42 @@
  },
  "sebastian-ingrosso": {
   "name": "Sebastian Ingrosso",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6hyMWrxGBsOx6sWcVj1DqP"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb5c96f2671716de9efcc3c717"
  },
  "secret-hideaway": {
   "name": "Secret Hideaway",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4gEb0kgBuJ9lHAQbrVJ6JR"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebff9c07a8644cb263a9d8fc3c"
  },
  "see-you-on-july": {
   "name": "See You On July",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1n99ayGxDh38d3OTCH8AR8"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb1088e596c65b4fb21524e7bd"
  },
  "seekaam": {
   "name": "Seekaam",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2wiSfSdYb862jKH6PJESZv"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb580cf872f55ea879b06ae618"
  },
  "senandung-bandung": {
@@ -2874,18 +3622,42 @@
  },
  "shaggydog": {
   "name": "Shaggydog",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0AjuoWaVVGH41iEhASaj2r"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebdd0762902404aec9a918fe3c"
  },
  "shanna-shannon": {
   "name": "Shanna Shannon",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2wJ77L3w0hTQDJH9uH39c2"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb8812b2dbf1817ce102025705"
  },
  "shoutul-harokah": {
   "name": "Shoutul Harokah",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3SnGGD9MI4T7TAqSmcadrJ"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebd53b3e1b6a9d218aaeaa9e99"
  },
  "sienna-spiro": {
   "name": "Sienna Spiro",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebfb0ab819bbd4502028cd1feb"
  },
  "simakdialog": {
@@ -2902,6 +3674,12 @@
  },
  "skastra": {
   "name": "Skastra",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/29sYgtFF2sRAVbzZ64rbkB"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb291fb36b86aa1535ce66b49e"
  },
  "slash": {
@@ -2909,6 +3687,12 @@
  },
  "snada": {
   "name": "Snada",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7kPtyYUVq1myNNe3AcRAYD"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273bbb874727ca6b71a8f80c355"
  },
  "soda-crew": {
@@ -2922,18 +3706,42 @@
  },
  "spontan-music": {
   "name": "Spontan Music",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/25GC6a6ZfpML24MAywLz4q"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb42d92b73d5c961530da9f36c"
  },
  "st-vincent": {
   "name": "St Vincent",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7bcbShaqKdcyjnmv4Ix8j6"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebbb8bc9aace3d4d39d7cfd6f1"
  },
  "stand-here-alone": {
   "name": "Stand Here Alone",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3YwAgafEWJCd6Haotq7Qd2"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebffcfc1bde8c99fdeed11a640"
  },
  "stars-and-rabbit": {
   "name": "Stars and Rabbit",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6q7u2CQJKa5j7CpMNT66LD"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf891e6dcc76e03f5ad6252c5"
  },
  "sugar-killaz": {
@@ -2941,6 +3749,12 @@
  },
  "sukatani": {
   "name": "Sukatani",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/6j1La1fkBWt6vQcwwXla0w"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb417f7351a014c978a9f8fd23"
  },
  "swellow": {
@@ -2948,14 +3762,32 @@
  },
  "tactile": {
   "name": "Tactile",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3J03RbHcqBBd4doQWp8NKi"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273107e29747ebd66d69ef849f2"
  },
  "teddy-adhitya": {
   "name": "Teddy Adhitya",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7dOswEYzOtTMECumrZ3NHY"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb081090a227670798946ef42c"
  },
  "teenage-death-star": {
   "name": "Teenage Death Star",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0IawwTkzo4Y48AuJawFBCE"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb0e7894fa3604f9682adc991b"
  },
  "temu-party": {
@@ -2963,6 +3795,12 @@
  },
  "ten2five": {
   "name": "Ten2Five",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5Tl7XjM9Y7Q2D9eIHz5GTO"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf10347bf9a32be958c7536ab"
  },
  "the-cottons": {
@@ -2970,18 +3808,42 @@
  },
  "the-dulurs": {
   "name": "The Dulurs",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0D8m2z6EUEoeL56K7hn0mM"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2732f5d84e83cebdf319a952782"
  },
  "the-jesus-and-mary-chain": {
   "name": "The Jesus and Mary Chain",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4rjlerN21ygkIhmUv55irs"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebf598fce956e0bd62981cb202"
  },
  "the-kitty-story": {
   "name": "The Kitty Story",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3hjHIRYitBX32mA7jVUoVh"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb989f4e7d500050cea92633e5"
  },
  "the-lantis": {
   "name": "The Lantis",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1REvGGP2H7cFLGZgK2sStO"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb5820007af60222c7275cf831"
  },
  "the-lantuiras": {
@@ -3031,6 +3893,12 @@
  },
  "the-milo": {
   "name": "The Milo",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/59sKn5XeA4AI4WdrlW25aS"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb579d840b64b8997c3932daad"
  },
  "the-rayhan": {
@@ -3038,18 +3906,42 @@
  },
  "the-s-i-g-i-t": {
   "name": "The S.I.G.I.T",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4RLzLs2SHeyA0nLLlAJBg4"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4ea32f0f141735dae35750fc"
  },
  "the-skit": {
   "name": "The SKIT",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3SSbowOdeBgnukoCm6dGqT"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb6577e4a9909560adab7cdd7f"
  },
  "thousand-sunny": {
   "name": "Thousand Sunny",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7DsIwK94I9bBDTpceC55Ml"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273d7c3b550df4d3c5526be778b"
  },
  "tingz": {
   "name": "TINGZ!",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4amaYMquRaxZ0qkgtszAeR"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebc7740b18d4d8579976ca8ab9"
  },
  "tohpati-friends": {
@@ -3057,46 +3949,112 @@
  },
  "tomorrow-x-together": {
   "name": "TOMORROW X TOGETHER",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb9759eb2534e0b97fbb93f471"
  },
  "tossing-seed": {
   "name": "Tossing Seed",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4UDHBu1KgTyrukokcu15Il"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb2645f9aa2b3c8c282711300c"
  },
  "trico": {
   "name": "Trico",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1F9dlchjFRruemNF373U61"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebdb12c5003773aa94fcee48c0"
  },
  "under-the-big-bright-yellow-sun": {
   "name": "Under The Big Bright Yellow Sun",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3AycLllyPvWi0BkUAgwyEr"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb80a76603e38a15db6b73261c"
  },
  "vika-chu": {
   "name": "Vika Chu",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5JbFhXv37XHRCh5Dz1cNNh"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2735e6940594a08a96fcad1cd2f"
  },
  "voces8": {
   "name": "VOCES8",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb761f65dd3e9912752d8ffcc3"
  },
  "westlife": {
   "name": "Westlife",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5Z1CCuBsyhEHngq3U5IraY"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb7299fecc45211132432d7d8c"
  },
  "white-chorus": {
   "name": "White Chorus",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5L3RqiyBaI1VDhbNkzhdjc"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb73076c6a8f0eb655c3cd3ee3"
  },
  "white-shoes-the-couples-company": {
   "name": "White Shoes & The Couples Company",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5wm369wshLgPTaW2TDwkus"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eba8bb3bf6688c31b91705028d"
  },
  "whydeep": {
   "name": "Whydeep",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5Q87qKU5aGlkZYsabreQxH"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb7b11e5b58027402c3150ba88"
  },
  "withered-whispers": {
   "name": "Withered Whispers",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3uG0BjYEeeRvTRm75rWJD7"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5ebc735bba26efb649d5bddd069"
  },
  "yosua-hutagalung": {
@@ -3107,6 +4065,12 @@
  },
  "zephter": {
   "name": "Zephter",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1CPs7qT7gZSygXKa35yb8Z"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb6efb121173a16a29d3c0a982"
  },
  "sherina": {
@@ -3129,6 +4093,12 @@
  },
  "wijaya-80": {
   "name": "Wijaya 80",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1ZaYY3Ad5D5KYahXT594BX"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb44bf2e9d6db402e324fd3ae6"
  },
  "afrojack": {
@@ -3169,6 +4139,10 @@
   "label": "Absolute Records",
   "links": [
    {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4LhcLsSfAdKmq5IDzsZf4U"
+   },
+   {
     "platform": "instagram",
     "url": "https://www.instagram.com/alone_at_last"
    }
@@ -3177,6 +4151,12 @@
  },
  "wali": {
   "name": "Wali",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5pnSNZZRyYViu2n58Zlw1J"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb7f5830c12cc6ba3ecb2b0256"
  },
  "sal-priadi": {
@@ -3196,10 +4176,22 @@
  },
  "harra": {
   "name": "Harra",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0bPHN5TpcAXxpuPjgNbh7O"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb9e4b4f5d307cb836a2e04123"
  },
  "herodotvs": {
   "name": "Herodotvs",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0MpQtS4I7KB2cuphvnqimR"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4a1f51076ecb625909e87a81"
  },
  "crayon-case": {
@@ -3227,6 +4219,12 @@
  },
  "antea-turk": {
   "name": "Antea Turk",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2Z03C1za6QnBFp7eIY4wHf"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b2739cc7c334f9b9111f2cce0585"
  },
  "argha-musik": {
@@ -3234,6 +4232,12 @@
  },
  "twentyten": {
   "name": "Twentyten",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5Immivdp0VXsEnocdrgNet"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b273d1219ac5e0015ad1b09f1dd5"
  },
  "kopral-jono": {
@@ -3332,6 +4336,12 @@
   "genre": "Punk rock",
   "kota_asal": "Bogor",
   "bio_singkat": "Band punk rock asal Bogor, Jawa Barat, dengan nuansa punk melodik. Rilisan mereka antara lain mini album “From Bogor to Japan” (2016), “Present Continuous” (2017), “Say Say Say” (2019), dan “Banal Semakin Binal” (2022). The Jansen juga pernah menggelar tur konser di sejumlah negara Asia.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/0q3MCOdd2qGlN2TxJdr0SQ"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb9f267189ab5aabae8ed54a89"
  },
  "mahalini": {
@@ -3439,6 +4449,12 @@
   "genre": "Surf rock",
   "kota_asal": "Jatinangor, Sumedang",
   "bio_singkat": "Band surf rock asal Jatinangor, Sumedang, Jawa Barat, yang personelnya bertemu saat kuliah di Universitas Padjadjaran. Formasinya Abyan Nabilio (vokal, gitar), Rizal (gitar), Bagus Patria (bass), dan Surya Fikri (drum). Rilisan mereka antara lain album “Mabuk Laut” (2018), “Ombak Banyu Asmara” (2021), dan EP “Galura Tropikalia” (2024).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1eblwVFP5H4whVZrYmXQLl"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4d0d9bec5511d4412e2425e8"
  },
  "alkateri": {
@@ -3477,6 +4493,12 @@
   "tahun_aktif_mulai": 2024,
   "bio_singkat": "Band emo/alternative rock asal Pekalongan, Jawa Tengah, terbentuk pada 2024. Single debut \"Alone\" rilis 11 Januari 2025, disusul \"Black & White\" dan \"Hancur\" (feat. Savira Razak). Album penuh perdana \"Story So Far\" (13 lagu) dirilis 12 Februari 2026 lewat Polarity Records.",
   "label": "Polarity Records",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/3dIvbzZNzoNKXAYDjl7HxU"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb6cca5fa9de4234577b58c5b9"
  },
  "skobar": {
@@ -3640,6 +4662,12 @@
   "kota_asal": "Los Angeles",
   "tahun_aktif_mulai": 1974,
   "bio_singkat": "Steven Lee Lukather (lahir 21 Oktober 1957, Los Angeles), gitaris dan satu-satunya anggota pendiri Toto yang bertahan sejak awal. Meraih lima Grammy dan tercatat bermain di lebih dari 1.500 rekaman sebagai musisi sesi, termasuk album Thriller Michael Jackson (1982). Album solonya antara lain “I Found the Sun Again” (2021) dan “Bridges” (2023).",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7vLNQciZsWdkYFCqY2osFM"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb37c5b7ff7a837a345d083af3"
  },
  "atmosphere-borneo": {
@@ -3664,10 +4692,22 @@
  },
  "fanada": {
   "name": "Fanada",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/2z0hkvilLo4Yu6K8fiYnZy"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab67616d0000b27365b64663b599f8eaa066ea34"
  },
  "nancy-band": {
   "name": "Nancy Band",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/1IPOy2SCtifmXL5KdOfo9m"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb79886c15dcd7ead6f2d62367"
  },
  "dj-dharma": {
@@ -3678,6 +4718,12 @@
  },
  "sarada-ethnic": {
   "name": "Sarada Ethnic",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/7awb4agvtQ9Cxj88TvxmJw"
+   }
+  ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb2760b84e99009e8ac75974a0"
  },
  "mc-big-baby": {
