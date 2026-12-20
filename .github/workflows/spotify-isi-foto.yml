@@ -1,23 +1,33 @@
 name: Isi foto Spotify
+# Tugas cari-foto  : cari foto + link Spotify artis yang belum punya foto (daftar dari database).
+# Tugas link-dari-foto: beri link Spotify ke artis yang fotonya sudah ada tetapi linknya belum (tanpa Spotify API).
+# Mode cek = tidak menulis apa pun. Jalankan cek dulu, lihat ringkasannya, baru isi.
 on:
   workflow_dispatch:
     inputs:
+      tugas: {description: "cari-foto atau link-dari-foto", type: choice, options: [cari-foto, link-dari-foto], default: link-dari-foto}
       mode: {description: "cek = tidak menulis, isi = tulis ke database", type: choice, options: [cek, isi], default: cek}
+      batas: {description: "Jumlah artis per putaran (cari-foto)", default: "120"}
 permissions:
   contents: read
 jobs:
   isi:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Cari dan isi foto
+      - name: Jalankan
         env:
           SPOTIFY_ID: ${{ secrets.SPOTIFY_ID }}
           SPOTIFY_SECRET: ${{ secrets.SPOTIFY_SECRET }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-        run: python3 tools/spotify_isi_foto.py ${{ inputs.mode == 'isi' && '--isi' || '' }}
+        run: |
+          ARGS="--batas ${{ inputs.batas || '120' }}"
+          if [ "${{ inputs.tugas }}" = "link-dari-foto" ]; then ARGS="$ARGS --link-dari-foto"; fi
+          if [ "${{ inputs.mode }}" = "isi" ]; then ARGS="$ARGS --isi"; fi
+          python3 tools/spotify_isi_foto.py $ARGS
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: laporan-foto, path: laporan_foto.csv}

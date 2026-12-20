@@ -1,25 +1,34 @@
 #!/usr/bin/env python3
-"""Isi artist_spotify_photo.image_url dari Spotify API.
-Env: SPOTIFY_ID, SPOTIFY_SECRET, SUPABASE_SERVICE_KEY (rahasia, jangan di-commit).
-Pakai: python3 tools/spotify_isi_foto.py          -> cek saja, tidak menulis
-       python3 tools/spotify_isi_foto.py --isi    -> tulis ke Supabase
-       tambahkan --pilih-indonesia agar nama ambigu dipilih otomatis bila hanya satu kandidat berlabel Indonesia
+"""Isi foto + link Spotify artis. Daftar artis diambil LANGSUNG dari database (bukan CSV lama).
+Env: SPOTIFY_ID, SPOTIFY_SECRET, SUPABASE_SERVICE_KEY (rahasia, jangan di-commit). SUPABASE_URL opsional.
+
+Dua tugas:
+  python3 tools/spotify_isi_foto.py [--isi] [--batas N]
+      Cari artis aktif yang belum punya foto Spotify. Bila artis sudah punya link Spotify, ID dari link itu yang dipakai (nama tidak dicari ulang).
+      Bila belum: cari lewat nama, hanya diterima bila SATU artis Spotify bernama persis sama. Nama kembar/ambigu dan yang tidak ketemu
+      hanya dilaporkan (tidak ditebak). Dengan --isi: tulis foto ke artist_spotify_photo DAN link ke artist_links.
+  python3 tools/spotify_isi_foto.py --link-dari-foto [--isi]
+      Tanpa Spotify API: artis yang fotonya sudah ada tetapi belum punya link Spotify diberi link dari artist_spotify_photo.spotify_url.
+Tanpa --isi semuanya hanya CEK (tidak menulis). Hasil: laporan_foto.csv.
+Spotify tidak lagi mengirim genre/pengikut/popularitas untuk aplikasi ini, jadi tool ini TIDAK memakai data itu untuk menilai.
 Nama di tools/spotify_lewati.txt (satu per baris) dilewati."""
 import base64, csv, difflib, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.environ.get("SUPABASE_URL", "https://jhqkylnqvhrljpaknjcg.supabase.co").rstrip("/") + "/rest/v1/"
-REFRESH = {"Axl Rose", "Littlefingers"}
-ISI = "--isi" in sys.argv
-PILIH = "--pilih-indonesia" in sys.argv  # ambigu: pilih otomatis jika hanya satu kandidat berlabel genre Indonesia
+ISI, DARI_FOTO = "--isi" in sys.argv, "--link-dari-foto" in sys.argv
+ARTIST_URL = re.compile(r"^https://open\.spotify\.com/artist/[A-Za-z0-9]{22}$")
+ID_DARI_URL = re.compile(r"/artist/([A-Za-z0-9]{22})")
 
-def indo(x): return any("indo" in g.lower() for g in (x.get("genres") or []))
+def arg(nama, bawaan):
+    return int(sys.argv[sys.argv.index(nama) + 1]) if nama in sys.argv else bawaan
+BATAS = arg("--batas", 120)
 
 class Stop(Exception): pass
 
-def http(url, headers, data=None):
+def http(url, headers, data=None, method=None):
     for coba in range(5):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers, method=method), timeout=60) as r:
                 body = r.read()
                 return json.loads(body) if body else None
         except urllib.error.HTTPError as e:
@@ -37,83 +46,113 @@ def kunci(s):
     s = unicodedata.normalize("NFKD", s.casefold())
     return re.sub(r"[^\w$&]|_", "", "".join(c for c in s if not unicodedata.combining(c))) or s
 
-def main():
-    env = os.environ
-    for k in ("SPOTIFY_ID", "SPOTIFY_SECRET", "SUPABASE_SERVICE_KEY"):
-        if not env.get(k): sys.exit(f"Secret {k} belum diisi")
-    sk = env["SUPABASE_SERVICE_KEY"]
-    H = {"apikey": sk, "Authorization": "Bearer " + sk, "Content-Type": "application/json"}
+def satu(x):  # PostgREST: relasi satu-satu bisa objek atau daftar
+    return x[0] if isinstance(x, list) and x else (x if isinstance(x, dict) else None)
+
+def cari_spotify(nama, S):
+    for limit in (10, 5):
+        q = urllib.parse.urlencode({"q": nama, "type": "artist", "limit": limit, "market": "ID"})
+        try: return [x for x in http("https://api.spotify.com/v1/search?" + q, S)["artists"]["items"] if x]
+        except RuntimeError as e:
+            if "Invalid limit" in str(e) and limit == 10: continue
+            raise
+
+def tulis_link(H, artist_id, url):
+    http(DB + "artist_links", dict(H, Prefer="return=minimal"), json.dumps({"artist_id": artist_id, "platform": "spotify", "url": url, "is_primary": True}).encode())
+
+def tulis_foto(H, artist_id, sp, img):
+    row = {"artist_id": artist_id, "spotify_url": sp, "image_url": img, "status": "ok", "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    http(DB + "artist_spotify_photo?on_conflict=artist_id", dict(H, Prefer="resolution=merge-duplicates,return=minimal"), json.dumps(row).encode())
+
+def ringkas(hasil, judul, env):
+    with open(f"{ROOT}/laporan_foto.csv", "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["nama", "status", "keterangan", "spotify_url", "image_url"]); w.writeheader(); w.writerows(hasil)
+    jml = {}
+    for h in hasil: jml[h["status"]] = jml.get(h["status"], 0) + 1
+    teks = [judul, ", ".join(f"{k}: {v}" for k, v in sorted(jml.items())) or "tidak ada yang diproses", "", "### Perlu dicek / gagal"]
+    teks += [f"- {h['nama']}: {h['keterangan']}" for h in hasil if h["status"] in ("gagal", "ambigu", "tidak-ketemu")][:120]
+    print("\n".join(teks))
+    if env.get("GITHUB_STEP_SUMMARY"): open(env["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write("\n".join(teks) + "\n")
+
+def ambil_artis(H):
+    arts = http(DB + "artists?select=id,name,artist_links(platform,url,is_primary),artist_spotify_photo(spotify_url,image_url,status)&status=eq.aktif&order=name&limit=2000", H)
+    for a in arts: a["foto"] = satu(a.pop("artist_spotify_photo", None))
+    return arts
+
+def spotify_link(a):
+    links = sorted((l for l in a["artist_links"] if l["platform"] == "spotify"), key=lambda l: not l["is_primary"])
+    return links[0]["url"] if links else None
+
+def tugas_link_dari_foto(H, env):
+    hasil = []
+    for a in ambil_artis(H):
+        f = a["foto"]
+        if not f or f.get("status") != "ok" or spotify_link(a): continue
+        url = f.get("spotify_url") or ""
+        h = {"nama": a["name"], "status": "", "keterangan": "", "spotify_url": url, "image_url": ""}
+        if not ARTIST_URL.match(url): h["status"], h["keterangan"] = "gagal", "spotify_url di tabel foto bukan link artis"
+        else:
+            try:
+                if ISI: tulis_link(H, a["id"], url)
+                h["status"] = "berhasil" if ISI else "cocok"
+            except Exception as e: h["status"], h["keterangan"] = "gagal", str(e)[:160]
+        hasil.append(h); print(f"{a['name']}: {h['status']} {h['keterangan']}", flush=True)
+    ringkas(hasil, "## Link Spotify dari data foto" + ("" if ISI else " (CEK, belum ditulis)"), env)
+
+def tugas_cari_foto(H, env):
     basic = base64.b64encode(f"{env['SPOTIFY_ID']}:{env['SPOTIFY_SECRET']}".encode()).decode()
     tok = http("https://accounts.spotify.com/api/token", {"Authorization": "Basic " + basic}, b"grant_type=client_credentials")["access_token"]
     S = {"Authorization": "Bearer " + tok}
-
-    names = [r["nama"] for r in csv.DictReader(open(f"{ROOT}/tools/artis_tanpa_foto_spotify.csv", encoding="utf-8-sig"))]
     lewati = set()
     if os.path.exists(f"{ROOT}/tools/spotify_lewati.txt"):
         lewati = {x.strip() for x in open(f"{ROOT}/tools/spotify_lewati.txt", encoding="utf-8") if x.strip()}
-    arts = {}
-    for a in http(DB + "artists?select=id,name,artist_links(platform,url,is_primary)&status=eq.aktif&limit=1000", H):
-        arts.setdefault(a["name"], []).append(a)
-    foto = {p["artist_id"]: p["image_url"] for p in http(DB + "artist_spotify_photo?select=artist_id,image_url&limit=1000", H)}
-
+    antre = [a for a in ambil_artis(H) if not (a["foto"] and a["foto"].get("status") == "ok") and a["name"] not in lewati][:BATAS]
+    print(f"{len(antre)} artis tanpa foto Spotify diproses (maks {BATAS})")
     hasil, stop = [], ""
-    for n, nama in enumerate(names, 1):
-        status, ket, sp, img, gen = "gagal", "", "", "", ""
+    for n, a in enumerate(antre, 1):
+        nama = a["name"]; h = {"nama": nama, "status": "gagal", "keterangan": "", "spotify_url": "", "image_url": ""}
         try:
             if stop: raise RuntimeError("belum diproses: " + stop)
-            baris = arts.get(nama, [])
-            if len(baris) != 1: raise RuntimeError("nama tidak ada / ganda di tabel artists")
-            a = baris[0]
-            if nama in lewati: status, ket = "dilewati", "ada di spotify_lewati.txt"
-            elif foto.get(a["id"]) and nama not in REFRESH: status, ket = "dilewati", "sudah ada foto"
+            ada_link = spotify_link(a)
+            if ada_link:  # pakai ID dari link yang sudah ada
+                m = ID_DARI_URL.search(ada_link)
+                if not m: raise RuntimeError("link Spotify bukan link artis")
+                art = http("https://api.spotify.com/v1/artists/" + m.group(1), S); sp = ada_link
             else:
-                links = sorted((l for l in a["artist_links"] if l["platform"] == "spotify"), key=lambda l: not l["is_primary"])
-                if links:  # sudah punya link: pakai ID dari link itu, tidak mencari nama
-                    m = re.search(r"/artist/([A-Za-z0-9]+)", links[0]["url"])
-                    if not m: raise RuntimeError("link Spotify bukan link artis")
-                    art = http("https://api.spotify.com/v1/artists/" + m.group(1), S)
-                    sp = links[0]["url"]  # harus sama persis dengan link, agar cron tidak mengosongkan foto
-                else:
-                    q = urllib.parse.urlencode({"q": nama, "type": "artist", "limit": 10, "market": "ID"})
-                    items = [x for x in http("https://api.spotify.com/v1/search?" + q, S)["artists"]["items"] if x]
-                    cocok = [x for x in items if kunci(x["name"]) == kunci(nama)]
-                    if not cocok:
-                        mirip = sorted(((difflib.SequenceMatcher(None, kunci(x["name"]), kunci(nama)).ratio(), x) for x in items), key=lambda t: -t[0])
-                        saran = [f'{x["name"]} {x["external_urls"]["spotify"]}' for r, x in mirip if r >= 0.8][:3]
-                        raise RuntimeError("tidak ada artis dengan nama persis" + (" | mirip: " + " ; ".join(saran) if saran else ""))
-                    if len(cocok) > 1:
-                        indo_c = [x for x in cocok if indo(x)]
-                        if PILIH and len(indo_c) == 1:
-                            cocok = indo_c; ket = "dipilih otomatis (satu-satunya berlabel Indonesia), periksa hasilnya"
-                        else:
-                            raise RuntimeError("ambigu: " + " ; ".join(x["external_urls"]["spotify"] + " [" + ", ".join((x.get("genres") or [])[:3]) + "]" for x in cocok[:4]))
-                    art = cocok[0]; sp = art["external_urls"]["spotify"]
-                if not art.get("images"): raise RuntimeError("artis tidak punya foto di Spotify")
-                gen = ", ".join((art.get("genres") or [])[:5])
-                img = max(art["images"], key=lambda i: (i.get("width") or 0) * (i.get("height") or 0))["url"]
-                if not img.startswith("https://i.scdn.co/image/"): raise RuntimeError("host foto tidak dikenal")
-                if ISI:
-                    row = {"artist_id": a["id"], "spotify_url": sp, "image_url": img, "status": "ok",
-                           "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
-                    http(DB + "artist_spotify_photo?on_conflict=artist_id", dict(H, Prefer="resolution=merge-duplicates,return=minimal"), json.dumps(row).encode())
-                status = "berhasil" if ISI else "cocok"
-                time.sleep(0.5)
-        except Stop as e: stop = ket = str(e)
-        except Exception as e: ket = str(e)
-        hasil.append({"nama": nama, "status": status, "keterangan": ket, "spotify_url": sp, "image_url": img, "genre_spotify": gen})
-        print(f"[{n}/{len(names)}] {nama}: {status} {ket}", flush=True)
-
-    with open(f"{ROOT}/laporan_foto.csv", "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(hasil[0])); w.writeheader(); w.writerows(hasil)
-    jml = {s: sum(h["status"] == s for h in hasil) for s in ("berhasil" if ISI else "cocok", "gagal", "dilewati")}
-    teks = [("## Hasil isi foto" if ISI else "## Hasil cek (belum ditulis)"), ", ".join(f"{k}: {v}" for k, v in jml.items()), "", "### Gagal"]
-    teks += [f"- {h['nama']}: {h['keterangan']}" for h in hasil if h["status"] == "gagal"]
-    oto = [h for h in hasil if h["keterangan"].startswith("dipilih otomatis")]
-    if oto: teks += ["", "### Dipilih otomatis (periksa)"] + [f"- {h['nama']}: {h['spotify_url']} [{h['genre_spotify']}]" for h in oto]
-    print("\n".join(teks))
-    if env.get("GITHUB_STEP_SUMMARY"):
-        open(env["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write("\n".join(teks) + "\n")
+                items = cari_spotify(nama, S)
+                cocok = [x for x in items if kunci(x["name"]) == kunci(nama)]
+                if not cocok:
+                    mirip = sorted(((difflib.SequenceMatcher(None, kunci(x["name"]), kunci(nama)).ratio(), x) for x in items), key=lambda t: -t[0])
+                    saran = [f'{x["name"]} {x["external_urls"]["spotify"]}' for r, x in mirip if r >= 0.8][:3]
+                    h["status"] = "tidak-ketemu"; raise RuntimeError("tidak ada artis dengan nama persis" + (" | mirip: " + " ; ".join(saran) if saran else ""))
+                if len(cocok) > 1:
+                    h["status"] = "ambigu"; raise RuntimeError("nama sama dipakai beberapa artis: " + " ; ".join(x["external_urls"]["spotify"] for x in cocok[:4]) + " (pilih manual, lalu isi link di profil)")
+                art = cocok[0]; sp = art["external_urls"]["spotify"]
+            if not ARTIST_URL.match(sp): raise RuntimeError("link bukan link artis")
+            if not art.get("images"): raise RuntimeError("artis tidak punya foto di Spotify")
+            img = max(art["images"], key=lambda i: (i.get("width") or 0) * (i.get("height") or 0))["url"]
+            if not img.startswith("https://i.scdn.co/image/"): raise RuntimeError("host foto tidak dikenal")
+            h.update(spotify_url=sp, image_url=img)
+            if ISI:
+                if not ada_link: tulis_link(H, a["id"], sp)   # link dulu; kalau gagal, foto tidak ditulis
+                tulis_foto(H, a["id"], sp, img)
+            h["status"] = "berhasil" if ISI else "cocok"; time.sleep(0.5)
+        except Stop as e: stop = h["keterangan"] = str(e); h["status"] = "gagal"
+        except Exception as e:
+            h["keterangan"] = str(e)
+            if h["status"] == "gagal" and str(e).startswith("belum diproses"): pass
+        hasil.append(h); print(f"[{n}/{len(antre)}] {nama}: {h['status']} {h['keterangan']}", flush=True)
+    ringkas(hasil, "## Hasil isi foto + link" if ISI else "## Hasil cek (belum ditulis)", env)
     if stop: sys.exit(1)
+
+def main():
+    env = os.environ
+    perlu = ("SUPABASE_SERVICE_KEY",) if DARI_FOTO else ("SPOTIFY_ID", "SPOTIFY_SECRET", "SUPABASE_SERVICE_KEY")
+    for k in perlu:
+        if not env.get(k): sys.exit(f"Secret {k} belum diisi")
+    sk = env["SUPABASE_SERVICE_KEY"]
+    H = {"apikey": sk, "Authorization": "Bearer " + sk, "Content-Type": "application/json"}
+    (tugas_link_dari_foto if DARI_FOTO else tugas_cari_foto)(H, env)
 
 if __name__ == "__main__":
     try: main()
