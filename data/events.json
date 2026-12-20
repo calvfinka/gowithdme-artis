@@ -2205,21 +2205,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "ambon-car-free-night-soa-festival-2026-12-19",
-  "title": "Ambon Car Free Night x SOA Festival 2026",
-  "title_en": "Ambon Car Free Night x SOA Festival 2026",
-  "category": "festival",
-  "venue": "Jl. Diponegoro, Urimessing, Kota Ambon",
-  "event_date": "2026-12-19",
-  "end_date": null,
-  "lineup": "Novia Bachmid\nKamba Ipa\nX Project\nWarmus Band\nQueenthania\nKhayla Harmusial\nGalaks\nPalita Project\nDJ Kenza\nSanggar Seni Nusaniwel",
-  "price_label": "Gratis (tidak ada tiket diumumkan)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797539443081-607497.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-17T20:29:38.450124+00:00",
-  "city": "Ambon"
- },
- {
   "slug": "bercanda-bersama-2026-kotawaringin-barat",
   "title": "Bercanda Bersama 2026",
   "title_en": "Bercanda Bersama 2026",
@@ -2233,6 +2218,21 @@
   "ticket_url": "https://www.yesplis.com/event/bercandabersama2026/tickets",
   "created_at": "2026-11-17T00:06:36.882091+00:00",
   "city": "Kotawaringin Barat"
+ },
+ {
+  "slug": "ambon-car-free-night-soa-festival-2026-12-19",
+  "title": "Ambon Car Free Night x SOA Festival 2026",
+  "title_en": "Ambon Car Free Night x SOA Festival 2026",
+  "category": "festival",
+  "venue": "Jl. Diponegoro, Urimessing, Kota Ambon",
+  "event_date": "2026-12-19",
+  "end_date": null,
+  "lineup": "Novia Bachmid\nKamba Ipa\nX Project\nWarmus Band\nQueenthania\nKhayla Harmusial\nGalaks\nPalita Project\nDJ Kenza\nSanggar Seni Nusaniwel",
+  "price_label": "Gratis (tidak ada tiket diumumkan)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797539443081-607497.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-17T20:29:38.450124+00:00",
+  "city": "Ambon"
  },
  {
   "slug": "weird-genius-album-tour-platinum-yogyakarta-2026-12-19",
@@ -2250,36 +2250,6 @@
   "city": "Yogyakarta"
  },
  {
-  "slug": "nuon-fest-cokelat-metropolitan-mall-bekasi-2026-12-20",
-  "title": "NUON Fest: Cokelat di Metropolitan Mall Bekasi",
-  "title_en": "NUON Fest: Cokelat at Metropolitan Mall Bekasi",
-  "category": "konser",
-  "venue": "Metropolitan Mall Bekasi, Atrium Stage (Lantai Dasar)",
-  "event_date": "2026-12-20",
-  "end_date": "2026-12-20",
-  "lineup": "Cokelat",
-  "price_label": "Gratis",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797570180621-607817.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-18T05:00:25.368642+00:00",
-  "city": "Bekasi"
- },
- {
-  "slug": "maliki-festival-vol-4-malang-2026-12-20",
-  "title": "Maliki Festival Vol. 4",
-  "title_en": null,
-  "category": "festival",
-  "venue": "Lapangan Utama Kampus 1 UIN Malang, Kota Malang",
-  "event_date": "2026-12-20",
-  "end_date": null,
-  "lineup": "Fiersa Besari, The Jansen, Hal Stage, Enamore",
-  "price_label": "Mulai Rp35.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797427931034-606441.jpg",
-  "ticket_url": "https://www.yesplis.com/event/maliki-festival-vol4",
-  "created_at": "2026-12-16T13:31:28.310379+00:00",
-  "city": "Malang"
- },
- {
   "slug": "dita-look-mini-fan-meeting-jakarta-2026",
   "title": "Dita 'LOOK!' Mini Fan-Meeting in Jakarta",
   "title_en": "Dita 'LOOK!' Mini Fan-Meeting in Jakarta",
@@ -2295,19 +2265,34 @@
   "city": "Jakarta"
  },
  {
-  "slug": "mocca-pop-up-show-27th-anniversary-bandung-2026-12-20",
-  "title": "MOCCA Pop Up Show 27th Anniversary",
-  "title_en": null,
+  "slug": "nuon-fest-cokelat-metropolitan-mall-bekasi-2026-12-20",
+  "title": "NUON Fest: Cokelat di Metropolitan Mall Bekasi",
+  "title_en": "NUON Fest: Cokelat at Metropolitan Mall Bekasi",
   "category": "konser",
-  "venue": "The Hallway Space, Bandung",
+  "venue": "Metropolitan Mall Bekasi, Atrium Stage (Lantai Dasar)",
   "event_date": "2026-12-20",
-  "end_date": null,
-  "lineup": "MOCCA, Vicky Mono (Burgerkill), Friska (White Chorus)",
-  "price_label": null,
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797426395039-606435.jpg",
-  "ticket_url": "https://docs.google.com/forms/d/e/1FAIpQLSedPZDOzizOS8rJMlbUfp8t18vzUwSWttHbFQ9ULwmDey0QuQ/viewform?usp=send_form",
-  "created_at": "2026-12-16T13:04:42.998473+00:00",
-  "city": "Bandung"
+  "end_date": "2026-12-20",
+  "lineup": "Cokelat",
+  "price_label": "Gratis",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797570180621-607817.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-18T05:00:25.368642+00:00",
+  "city": "Bekasi"
+ },
+ {
+  "slug": "kanan-kiri-festival-chapter-3-karawang-2026-12-20",
+  "title": "Kanan Kiri Festival Chapter 3 - Karawang",
+  "title_en": "Kanan Kiri Festival Chapter 3 - Karawang",
+  "category": "festival",
+  "venue": "Galuh Mas, Karawang",
+  "event_date": "2026-12-20",
+  "end_date": "2026-12-20",
+  "lineup": "Tulus, Denny Caknan, Reality Club, The Panturas, Lomba Sihir, FSTVLST, Bungsu Bandung, DJ Panda, Threesixty, Om Abidin",
+  "price_label": "Mulai Rp100.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797338962102-605515.jpg",
+  "ticket_url": "https://www.goersapp.com/events/kanan-kiri-festival-chapter-3-karawang-by-sound-groove--kanankirifestivalchapter3karawang",
+  "created_at": "2026-12-15T12:28:32.737656+00:00",
+  "city": "Karawang"
  },
  {
   "slug": "keluarga-sehat-indonesia-depok-2026-12-20",
@@ -2325,19 +2310,34 @@
   "city": "Depok"
  },
  {
-  "slug": "kanan-kiri-festival-chapter-3-karawang-2026-12-20",
-  "title": "Kanan Kiri Festival Chapter 3 - Karawang",
-  "title_en": "Kanan Kiri Festival Chapter 3 - Karawang",
-  "category": "festival",
-  "venue": "Galuh Mas, Karawang",
+  "slug": "mocca-pop-up-show-27th-anniversary-bandung-2026-12-20",
+  "title": "MOCCA Pop Up Show 27th Anniversary",
+  "title_en": null,
+  "category": "konser",
+  "venue": "The Hallway Space, Bandung",
   "event_date": "2026-12-20",
-  "end_date": "2026-12-20",
-  "lineup": "Tulus, Denny Caknan, Reality Club, The Panturas, Lomba Sihir, FSTVLST, Bungsu Bandung, DJ Panda, Threesixty, Om Abidin",
-  "price_label": "Mulai Rp100.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797338962102-605515.jpg",
-  "ticket_url": "https://www.goersapp.com/events/kanan-kiri-festival-chapter-3-karawang-by-sound-groove--kanankirifestivalchapter3karawang",
-  "created_at": "2026-12-15T12:28:32.737656+00:00",
-  "city": "Karawang"
+  "end_date": null,
+  "lineup": "MOCCA, Vicky Mono (Burgerkill), Friska (White Chorus)",
+  "price_label": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797426395039-606435.jpg",
+  "ticket_url": "https://docs.google.com/forms/d/e/1FAIpQLSedPZDOzizOS8rJMlbUfp8t18vzUwSWttHbFQ9ULwmDey0QuQ/viewform?usp=send_form",
+  "created_at": "2026-12-16T13:04:42.998473+00:00",
+  "city": "Bandung"
+ },
+ {
+  "slug": "maliki-festival-vol-4-malang-2026-12-20",
+  "title": "Maliki Festival Vol. 4",
+  "title_en": null,
+  "category": "festival",
+  "venue": "Lapangan Utama Kampus 1 UIN Malang, Kota Malang",
+  "event_date": "2026-12-20",
+  "end_date": null,
+  "lineup": "Fiersa Besari, The Jansen, Hal Stage, Enamore",
+  "price_label": "Mulai Rp35.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797427931034-606441.jpg",
+  "ticket_url": "https://www.yesplis.com/event/maliki-festival-vol4",
+  "created_at": "2026-12-16T13:31:28.310379+00:00",
+  "city": "Malang"
  },
  {
   "slug": "weird-genius-album-tour-black-owl-surabaya-2026-12-22",
@@ -3585,21 +3585,6 @@
   "city": "Cirebon"
  },
  {
-  "slug": "swarafest-cerita-penuh-makna-samarinda-2027",
-  "title": "SwaraFest: Cerita Penuh Makna",
-  "title_en": "SwaraFest: Cerita Penuh Makna",
-  "category": "konser",
-  "venue": "Lap. Parkir GOR Kadrie Oening, Sempaja, Samarinda",
-  "event_date": "2027-01-31",
-  "end_date": null,
-  "lineup": "Sal Priadi, Kunto Aji, .Feast, Rumah Sakit",
-  "price_label": "Mulai Rp121.212",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795007095516-539591.webp",
-  "ticket_url": "https://www.yesplis.com/event/swarafest-cerita-penuh-makna",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Samarinda"
- },
- {
   "slug": "distorsi-melody-2027-pati-2027-01-31",
   "title": "Distorsi Melody 2027: Pati",
   "title_en": null,
@@ -3615,6 +3600,36 @@
   "city": "Pati"
  },
  {
+  "slug": "swarafest-cerita-penuh-makna-samarinda-2027",
+  "title": "SwaraFest: Cerita Penuh Makna",
+  "title_en": "SwaraFest: Cerita Penuh Makna",
+  "category": "konser",
+  "venue": "Lap. Parkir GOR Kadrie Oening, Sempaja, Samarinda",
+  "event_date": "2027-01-31",
+  "end_date": null,
+  "lineup": "Sal Priadi, Kunto Aji, .Feast, Rumah Sakit",
+  "price_label": "Mulai Rp121.212",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795007095516-539591.webp",
+  "ticket_url": "https://www.yesplis.com/event/swarafest-cerita-penuh-makna",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Samarinda"
+ },
+ {
+  "slug": "maroon-5-jakarta-2027",
+  "title": "Maroon 5 Live in Jakarta 2027",
+  "title_en": "Maroon 5 Live in Jakarta 2027",
+  "category": "konser",
+  "venue": "Indonesia Arena, Kompleks GBK Senayan, Jakarta",
+  "event_date": "2027-02-05",
+  "end_date": null,
+  "lineup": "Maroon 5",
+  "price_label": "Mulai Rp1.250.000 (belum termasuk pajak 10%, biaya platform 6%, dan biaya lain)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795006789157-539590.jpg",
+  "ticket_url": "https://maroon5jakarta2027.com/#list-tickets",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
+ },
+ {
   "slug": "manakala-spirit-60-smada-banjarmasin-2027-02-05",
   "title": "Manakala Spirit 60 Smada",
   "title_en": "Manakala Spirit 60 Smada",
@@ -3628,21 +3643,6 @@
   "ticket_url": "https://www.yesplis.com/event/manakala-spirit-60-smada?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacFBBOnjyvkdfb1BNkACk1mfLxq74iS66RscPlhpIsD5znSsccG3CIHw6j89A_aem_WEtMy1-wcTDj-Ilrqp7PBA",
   "created_at": "2026-12-12T11:28:39.535767+00:00",
   "city": "Banjarmasin"
- },
- {
-  "slug": "maroon-5-jakarta-2027",
-  "title": "Maroon 5 Live in Jakarta 2027",
-  "title_en": "Maroon 5 Live in Jakarta 2027",
-  "category": "konser",
-  "venue": "Jakarta International Stadium (JIS), Jakarta Utara",
-  "event_date": "2027-02-05",
-  "end_date": null,
-  "lineup": "Maroon 5",
-  "price_label": "Mulai sekitar Rp1,2 juta (cek situs resmi)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795006789157-539590.jpg",
-  "ticket_url": "https://maroon5jakarta2027.com/#list-tickets",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
  },
  {
   "slug": "ramadan-berdendang-vol-3-jakarta-2027",
@@ -3720,21 +3720,6 @@
   "city": "Cilacap"
  },
  {
-  "slug": "gemaria-fest-singkawang-2027-03-20",
-  "title": "Gemaria Fest 2027 Singkawang",
-  "title_en": "Gemaria Fest 2027 Singkawang",
-  "category": "konser",
-  "venue": "Stadion Kridasana, Singkawang",
-  "event_date": "2027-03-20",
-  "end_date": null,
-  "lineup": "Dewa 19 feat. Ello\nMr. Jono & Joni",
-  "price_label": "Mulai Rp219.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904037583-599750.jpg",
-  "ticket_url": "https://snaptix.id/events/gemaria-fest-2027",
-  "created_at": "2026-12-10T11:58:37.481316+00:00",
-  "city": "Singkawang"
- },
- {
   "slug": "txt-steal-the-wind-jakarta-2027",
   "title": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
   "title_en": "TOMORROW X TOGETHER World Tour \"STEAL THE WIND\" in Jakarta",
@@ -3748,6 +3733,21 @@
   "ticket_url": null,
   "created_at": "2026-11-18T09:17:49.690377+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "gemaria-fest-singkawang-2027-03-20",
+  "title": "Gemaria Fest 2027 Singkawang",
+  "title_en": "Gemaria Fest 2027 Singkawang",
+  "category": "konser",
+  "venue": "Stadion Kridasana, Singkawang",
+  "event_date": "2027-03-20",
+  "end_date": null,
+  "lineup": "Dewa 19 feat. Ello\nMr. Jono & Joni",
+  "price_label": "Mulai Rp219.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904037583-599750.jpg",
+  "ticket_url": "https://snaptix.id/events/gemaria-fest-2027",
+  "created_at": "2026-12-10T11:58:37.481316+00:00",
+  "city": "Singkawang"
  },
  {
   "slug": "neverland-bandung-2027-03-21",
@@ -3840,21 +3840,6 @@
   "city": "Kediri"
  },
  {
-  "slug": "the-script-man-in-the-arena-jakarta-2027",
-  "title": "The Script – Man in the Arena Tour9 2027 Jakarta",
-  "title_en": "The Script – Man in the Arena Tour 2027 Jakarta",
-  "category": "konser",
-  "venue": "Indonesia Arena, GBK Senayan",
-  "event_date": "2027-04-03",
-  "end_date": null,
-  "lineup": "The Script, The Calling",
-  "price_label": "Mulai Rp750.000 (Red) – Rp2.950.000 (Diamond VIP), belum termasuk pajak dan biaya platform",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643073463-589010.webp",
-  "ticket_url": "https://tiptip.id/event/59bb31f2-be1a-4aee-81fa-0bd722812c84",
-  "created_at": "2026-12-07T05:10:55.990553+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "dream-festival-2027-jakarta",
   "title": "Dream Festival 2027",
   "title_en": null,
@@ -3883,6 +3868,21 @@
   "ticket_url": "https://www.yesplis.com/event/rindu-berisik-festival-samarinda",
   "created_at": "2026-11-17T00:06:36.882091+00:00",
   "city": "Samarinda"
+ },
+ {
+  "slug": "the-script-man-in-the-arena-jakarta-2027",
+  "title": "The Script – Man in the Arena Tour9 2027 Jakarta",
+  "title_en": "The Script – Man in the Arena Tour 2027 Jakarta",
+  "category": "konser",
+  "venue": "Indonesia Arena, GBK Senayan",
+  "event_date": "2027-04-03",
+  "end_date": null,
+  "lineup": "The Script, The Calling",
+  "price_label": "Mulai Rp750.000 (Red) – Rp2.950.000 (Diamond VIP), belum termasuk pajak dan biaya platform",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796643073463-589010.webp",
+  "ticket_url": "https://tiptip.id/event/59bb31f2-be1a-4aee-81fa-0bd722812c84",
+  "created_at": "2026-12-07T05:10:55.990553+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "euphiverse-live-cirebon-2027-04-04",
