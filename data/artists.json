@@ -1891,6 +1891,23 @@
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174841dc93df4dcfd887cc04f5e"
  },
+ "naykilla": {
+  "name": "Naykilla",
+  "genre": "Hipdut",
+  "kota_asal": "Surabaya",
+  "bio_singkat": "Penyanyi dan penulis lagu asal Surabaya, Jawa Timur, dari keluarga musisi dan adik penyanyi Sara Fajira. Dikenal lewat lagu bergenre hipdut, perpaduan hip hop dan dangdut, serta “Garam & Madu” (bersama Tenxi dan Jemsii) yang viral di TikTok sejak akhir 2024. Sebelumnya ia pernah mengikuti audisi Indonesian Idol Junior.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://instagram.com/naykillaaa"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741a08868838044f7110d743de"
+ },
  "anggis-devaki": {
   "name": "Anggis Devaki",
   "genre": "Pop",
@@ -1913,23 +1930,6 @@
    }
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749e5f175b82d79aa6a54da84e"
- },
- "naykilla": {
-  "name": "Naykilla",
-  "genre": "Hipdut",
-  "kota_asal": "Surabaya",
-  "bio_singkat": "Penyanyi dan penulis lagu asal Surabaya, Jawa Timur, dari keluarga musisi dan adik penyanyi Sara Fajira. Dikenal lewat lagu bergenre hipdut, perpaduan hip hop dan dangdut, serta “Garam & Madu” (bersama Tenxi dan Jemsii) yang viral di TikTok sejak akhir 2024. Sebelumnya ia pernah mengikuti audisi Indonesian Idol Junior.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq"
-   },
-   {
-    "platform": "instagram",
-    "url": "https://instagram.com/naykillaaa"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741a08868838044f7110d743de"
  },
  "510": {
   "name": "510",
@@ -4270,20 +4270,6 @@
   ],
   "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517460c08baba314a1e5eec7a736"
  },
- "guyon-waton": {
-  "name": "Guyon Waton",
-  "genre": "Pop Jawa, dangdut",
-  "kota_asal": "Kulon Progo",
-  "tahun_aktif_mulai": 2015,
-  "bio_singkat": "Grup musik pop Jawa dan dangdut asal Kulon Progo, Daerah Istimewa Yogyakarta, yang berdiri pada 2015 dari sekumpulan remaja desa yang bermain musik di warung bakso. Namanya berarti “bercanda asal-asalan” dalam bahasa Jawa. Dikenal lewat lagu patah hati berbahasa Jawa yang memadukan nuansa pop atau akustik dengan irama dangdut; lagu “Korban Janji” (2018) membuat namanya viral. Kini digawangi enam personel.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/5CROBjCskHMjRlerJor7Gx"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174299f40ea9e00376dd2077075"
- },
  "the-jansen": {
   "name": "The Jansen",
   "genre": "Punk rock",
@@ -4409,6 +4395,20 @@
    }
   ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eb4d0d9bec5511d4412e2425e8"
+ },
+ "guyon-waton": {
+  "name": "Guyon Waton",
+  "genre": "Pop Jawa, dangdut",
+  "kota_asal": "Kulon Progo",
+  "tahun_aktif_mulai": 2015,
+  "bio_singkat": "Grup musik pop Jawa dan dangdut asal Kulon Progo, Daerah Istimewa Yogyakarta, yang berdiri pada 2015 dari sekumpulan remaja desa yang bermain musik di warung bakso. Namanya berarti “bercanda asal-asalan” dalam bahasa Jawa. Dikenal lewat lagu patah hati berbahasa Jawa yang memadukan nuansa pop atau akustik dengan irama dangdut; lagu “Korban Janji” (2018) membuat namanya viral. Kini digawangi enam personel.",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/5CROBjCskHMjRlerJor7Gx"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174299f40ea9e00376dd2077075"
  },
  "alkateri": {
   "name": "Alkateri",
