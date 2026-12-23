@@ -2514,7 +2514,7 @@
   "end_date": "2027-01-01",
   "lineup": "Lolot\nRaka Sidan\nPemoeda Soeka Karokoe (PSK)\nNot So Koplo",
   "price_label": "Regular Rp35.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795434353382-915037490-122111337441526419-3826475204044261539-n.jpg",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798003059361-615832.png",
   "ticket_url": "https://linktr.ee/pandawafestivalbali",
   "created_at": "2026-11-21T18:42:00.676724+00:00",
   "city": "Badung"
@@ -2685,19 +2685,19 @@
   "city": "Bekasi"
  },
  {
-  "slug": "cilacap-indie-fest-2026-2026-12-27",
-  "title": "Cilacap Indie Fest 2026",
-  "title_en": null,
+  "slug": "social-harmony-12-who-next-2026-12-27",
+  "title": "Social Harmony #12: Who Next",
+  "title_en": "Social Harmony #12: Who Next",
   "category": "konser",
-  "venue": "Lapangan Kopassus (Titik Nol) Cilacap, Jl. Veteran, Cilacap Selatan",
+  "venue": "Lapangan Kampus Tengah Undiksha, Singaraja",
   "event_date": "2026-12-27",
   "end_date": null,
-  "lineup": "Stand Here Alone, Threesixty, MCPR, Sukses Lancar Rejeki, The Kick, Pyong Pyong Rock, Polkadots, The Alibi, Defana, Infinite Ina, Conello Reggae",
-  "price_label": "Mulai Rp75.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797684529401-610415.webp",
-  "ticket_url": "https://www.goersapp.com/events/cilacap-indie-fest-2026--indiefest2026",
-  "created_at": "2026-12-19T12:38:14.857508+00:00",
-  "city": "Cilacap"
+  "lineup": "510\nPainful By Kisses",
+  "price_label": "Presale 2 Rp70.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797742774923-612299.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-20T02:16:02.373977+00:00",
+  "city": "Singaraja"
  },
  {
   "slug": "svarasa-vol-2-bogor-2026",
@@ -2715,19 +2715,19 @@
   "city": "Bogor"
  },
  {
-  "slug": "social-harmony-12-who-next-2026-12-27",
-  "title": "Social Harmony #12: Who Next",
-  "title_en": "Social Harmony #12: Who Next",
+  "slug": "cilacap-indie-fest-2026-2026-12-27",
+  "title": "Cilacap Indie Fest 2026",
+  "title_en": null,
   "category": "konser",
-  "venue": "Lapangan Kampus Tengah Undiksha, Singaraja",
+  "venue": "Lapangan Kopassus (Titik Nol) Cilacap, Jl. Veteran, Cilacap Selatan",
   "event_date": "2026-12-27",
   "end_date": null,
-  "lineup": "510\nPainful By Kisses",
-  "price_label": "Presale 2 Rp70.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797742774923-612299.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-20T02:16:02.373977+00:00",
-  "city": "Singaraja"
+  "lineup": "Stand Here Alone, Threesixty, MCPR, Sukses Lancar Rejeki, The Kick, Pyong Pyong Rock, Polkadots, The Alibi, Defana, Infinite Ina, Conello Reggae",
+  "price_label": "Mulai Rp75.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797684529401-610415.webp",
+  "ticket_url": "https://www.goersapp.com/events/cilacap-indie-fest-2026--indiefest2026",
+  "created_at": "2026-12-19T12:38:14.857508+00:00",
+  "city": "Cilacap"
  },
  {
   "slug": "felix-fest-kroya-2026-12-27",
@@ -2970,19 +2970,19 @@
   "city": "Surabaya"
  },
  {
-  "slug": "blond-ish-savaya-bali-2027-01-09",
-  "title": "BLOND:ISH — Savaya Bali",
-  "title_en": "BLOND:ISH — Savaya Bali",
+  "slug": "pengasinan-bersatu-vol-3-rukun-semesta-bogor-2027-01-09",
+  "title": "Pengasinan Bersatu Vol.3 - Rukun Semesta",
+  "title_en": null,
   "category": "konser",
-  "venue": "Savaya Bali, Badung",
+  "venue": "Kp. Pengasinan, Ds. Pengasinan, Gunung Sindur (dekat PT Lane Archive Technologies), Kabupaten Bogor",
   "event_date": "2027-01-09",
-  "end_date": null,
-  "lineup": "BLOND:ISH",
-  "price_label": "Reservasi",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011401360-539699.jpg",
-  "ticket_url": "https://www.savaya.com/event-calendar",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Badung"
+  "end_date": "2027-01-09",
+  "lineup": "Sunset, Atmosphere Borneo, Little Ras feat. Joe Bunaken",
+  "price_label": "info menyusul",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797224876401-603916.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-14T05:11:59.417453+00:00",
+  "city": "Bogor"
  },
  {
   "slug": "tiba-tiba-ada-lhokseumawe-2027",
@@ -3015,6 +3015,21 @@
   "city": "Surabaya"
  },
  {
+  "slug": "blond-ish-savaya-bali-2027-01-09",
+  "title": "BLOND:ISH — Savaya Bali",
+  "title_en": "BLOND:ISH — Savaya Bali",
+  "category": "konser",
+  "venue": "Savaya Bali, Badung",
+  "event_date": "2027-01-09",
+  "end_date": null,
+  "lineup": "BLOND:ISH",
+  "price_label": "Reservasi",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011401360-539699.jpg",
+  "ticket_url": "https://www.savaya.com/event-calendar",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Badung"
+ },
+ {
   "slug": "ruang-bermusik-2027-tasikmalaya-2027-01-09",
   "title": "Ruang Bermusik 2027 - Tasikmalaya",
   "title_en": "Ruang Bermusik 2027 - Tasikmalaya",
@@ -3028,21 +3043,6 @@
   "ticket_url": "https://snaptix.id/events/ruang-bermusik-2027",
   "created_at": "2026-12-02T14:28:02.311204+00:00",
   "city": "Tasikmalaya"
- },
- {
-  "slug": "pengasinan-bersatu-vol-3-rukun-semesta-bogor-2027-01-09",
-  "title": "Pengasinan Bersatu Vol.3 - Rukun Semesta",
-  "title_en": null,
-  "category": "konser",
-  "venue": "Kp. Pengasinan, Ds. Pengasinan, Gunung Sindur (dekat PT Lane Archive Technologies), Kabupaten Bogor",
-  "event_date": "2027-01-09",
-  "end_date": "2027-01-09",
-  "lineup": "Sunset, Atmosphere Borneo, Little Ras feat. Joe Bunaken",
-  "price_label": "info menyusul",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797224876401-603916.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-14T05:11:59.417453+00:00",
-  "city": "Bogor"
  },
  {
   "slug": "2027-n-flying-live-con5-into-rem-jakarta-2027-01-10",
