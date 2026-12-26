@@ -3105,17 +3105,17 @@
   "city": "Kebumen"
  },
  {
-  "slug": "tago-festival-lumajang-2027-lumajang-2027-01-03",
+  "slug": "tago-festival-lumajang-2027",
   "title": "Tago Festival Lumajang 2027",
   "title_en": "Tago Festival Lumajang 2027",
   "category": "festival",
   "venue": "Stadion Semeru, Lumajang",
   "event_date": "2027-01-03",
   "end_date": null,
-  "lineup": "NDX AKA",
-  "price_label": "Rp80.000–Rp130.000 (Early Bird & Presale 1)",
+  "lineup": "NDX AKA, Aftershine, Lavora, Pendhoza, Mr. Jono & Joni, Ajeng Febria",
+  "price_label": "Presale 3: Festival Rp110.000, VIP Rp200.000",
   "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798283734116-618727.jpg",
-  "ticket_url": "https://infokonser.id/konser/tago-festival-lumajang-2027",
+  "ticket_url": "https://www.tagmedia.id/event/64",
   "created_at": "2026-12-26T04:47:07.049082+00:00",
   "city": "Lumajang"
  },
