@@ -3082,26 +3082,11 @@
   "venue": "Bundaran HI, kawasan Sudirman-Thamrin, Jakarta Pusat",
   "event_date": "2026-12-31",
   "end_date": "2027-01-01",
-  "lineup": "Denny Caknan (bintang tamu)",
+  "lineup": "Wali Band\nDenny Caknan\nWika Salim\nMoluccan Soul\nIndahkus\nPasming Based\nClub Dangdut Racun\nHeritage Band\nRara Sudirman\nBellaqueen\nSkarbu\nSeroja Band\nHalfband",
   "price_label": "Gratis",
   "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798219439975-618109.jpg",
   "ticket_url": null,
   "created_at": "2026-12-25T17:17:46.33271+00:00",
-  "city": "Jakarta"
- },
- {
-  "slug": "pasar-wiwitan-scbd-2027-01-02",
-  "title": "SCBD Festive Tetralogy: Pasar Wiwitan SCBD",
-  "title_en": null,
-  "category": "festival",
-  "venue": "SCBD Park, Jakarta Selatan",
-  "event_date": "2027-01-02",
-  "end_date": "2027-01-03",
-  "lineup": "Ardhito Pramono (2 Jan)\nBilal Indrajaya (3 Jan)",
-  "price_label": "Gratis",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798128792213-617487.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-24T16:09:19.788381+00:00",
   "city": "Jakarta"
  },
  {
@@ -3120,6 +3105,21 @@
   "city": "Kebumen"
  },
  {
+  "slug": "pasar-wiwitan-scbd-2027-01-02",
+  "title": "SCBD Festive Tetralogy: Pasar Wiwitan SCBD",
+  "title_en": null,
+  "category": "festival",
+  "venue": "SCBD Park, Jakarta Selatan",
+  "event_date": "2027-01-02",
+  "end_date": "2027-01-03",
+  "lineup": "Ardhito Pramono (2 Jan)\nBilal Indrajaya (3 Jan)",
+  "price_label": "Gratis",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798128792213-617487.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-24T16:09:19.788381+00:00",
+  "city": "Jakarta"
+ },
+ {
   "slug": "tago-festival-lumajang-2027",
   "title": "Tago Festival Lumajang 2027",
   "title_en": "Tago Festival Lumajang 2027",
@@ -3133,21 +3133,6 @@
   "ticket_url": "https://www.tagmedia.id/event/64",
   "created_at": "2026-12-26T04:47:07.049082+00:00",
   "city": "Lumajang"
- },
- {
-  "slug": "n-flying-live-surabaya-2027",
-  "title": "N.Flying LIVE \"&CON5 : into REM\" — Surabaya",
-  "title_en": "N.Flying LIVE \"&CON5 : into REM\" — Surabaya",
-  "category": "konser",
-  "venue": "Jawa Pos Arena, Surabaya",
-  "event_date": "2027-01-08",
-  "end_date": null,
-  "lineup": "N.Flying",
-  "price_label": "Rp1.200.000 – Rp3.200.000 (belum termasuk pajak & biaya)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011539287-539700.jpg",
-  "ticket_url": "https://orion.loket.com/order/b1f7f8e91a69dd01abcec5d359c00a05",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Surabaya"
  },
  {
   "slug": "sesi-potret-luz-malam-bersama-enau-cibarusah-2027-01-08",
@@ -3165,19 +3150,19 @@
   "city": "Bekasi"
  },
  {
-  "slug": "ruang-bermusik-2027-tasikmalaya-2027-01-09",
-  "title": "Ruang Bermusik 2027 - Tasikmalaya",
-  "title_en": "Ruang Bermusik 2027 - Tasikmalaya",
+  "slug": "n-flying-live-surabaya-2027",
+  "title": "N.Flying LIVE \"&CON5 : into REM\" — Surabaya",
+  "title_en": "N.Flying LIVE \"&CON5 : into REM\" — Surabaya",
   "category": "konser",
-  "venue": "Lanud Wiriadinata, Tasikmalaya",
-  "event_date": "2027-01-09",
-  "end_date": "2027-01-09",
-  "lineup": "For Revenge",
-  "price_label": "Mulai Rp150.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796224038641-581586.png",
-  "ticket_url": "https://snaptix.id/events/ruang-bermusik-2027",
-  "created_at": "2026-12-02T14:28:02.311204+00:00",
-  "city": "Tasikmalaya"
+  "venue": "Jawa Pos Arena, Surabaya",
+  "event_date": "2027-01-08",
+  "end_date": null,
+  "lineup": "N.Flying",
+  "price_label": "Rp1.200.000 – Rp3.200.000 (belum termasuk pajak & biaya)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011539287-539700.jpg",
+  "ticket_url": "https://orion.loket.com/order/b1f7f8e91a69dd01abcec5d359c00a05",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Surabaya"
  },
  {
   "slug": "sing-along-festival-2027-01-09",
@@ -3225,19 +3210,19 @@
   "city": "Bogor"
  },
  {
-  "slug": "blond-ish-savaya-bali-2027-01-09",
-  "title": "BLOND:ISH — Savaya Bali",
-  "title_en": "BLOND:ISH — Savaya Bali",
+  "slug": "ruang-bermusik-2027-tasikmalaya-2027-01-09",
+  "title": "Ruang Bermusik 2027 - Tasikmalaya",
+  "title_en": "Ruang Bermusik 2027 - Tasikmalaya",
   "category": "konser",
-  "venue": "Savaya Bali, Badung",
+  "venue": "Lanud Wiriadinata, Tasikmalaya",
   "event_date": "2027-01-09",
-  "end_date": null,
-  "lineup": "BLOND:ISH",
-  "price_label": "Reservasi",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011401360-539699.jpg",
-  "ticket_url": "https://www.savaya.com/event-calendar",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Badung"
+  "end_date": "2027-01-09",
+  "lineup": "For Revenge",
+  "price_label": "Mulai Rp150.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796224038641-581586.png",
+  "ticket_url": "https://snaptix.id/events/ruang-bermusik-2027",
+  "created_at": "2026-12-02T14:28:02.311204+00:00",
+  "city": "Tasikmalaya"
  },
  {
   "slug": "tiba-tiba-ada-lhokseumawe-2027",
@@ -3253,6 +3238,21 @@
   "ticket_url": "https://www.yesplis.com/event/tiba-tiba-ada",
   "created_at": "2026-11-17T00:06:36.882091+00:00",
   "city": "Lhokseumawe"
+ },
+ {
+  "slug": "blond-ish-savaya-bali-2027-01-09",
+  "title": "BLOND:ISH — Savaya Bali",
+  "title_en": "BLOND:ISH — Savaya Bali",
+  "category": "konser",
+  "venue": "Savaya Bali, Badung",
+  "event_date": "2027-01-09",
+  "end_date": null,
+  "lineup": "BLOND:ISH",
+  "price_label": "Reservasi",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795011401360-539699.jpg",
+  "ticket_url": "https://www.savaya.com/event-calendar",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Badung"
  },
  {
   "slug": "sukaria-2027-tegal",
@@ -3360,21 +3360,6 @@
   "city": "Yogyakarta"
  },
  {
-  "slug": "dept-indonesia-tour-2027-surabaya-2027-01-15",
-  "title": "DEPT Indonesia Tour 2027 — Surabaya",
-  "title_en": "DEPT Indonesia Tour 2027 — Surabaya",
-  "category": "konser",
-  "venue": "Kedai Harapan Djaja Signature (Sky Garden Magical Forest), Surabaya",
-  "event_date": "2027-01-15",
-  "end_date": null,
-  "lineup": "DEPT",
-  "price_label": "Rp150.000 (termasuk 1 minuman & snack)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798283547921-618716.webp",
-  "ticket_url": "https://www.goersapp.com/collections/music-nightlife--ticketmusic",
-  "created_at": "2026-12-26T04:47:07.049082+00:00",
-  "city": "Surabaya"
- },
- {
   "slug": "artefac-uns-2026-karanganyar-2027-01-15",
   "title": "Artefac UNS 2026",
   "title_en": "Artefac UNS 2026",
@@ -3388,6 +3373,21 @@
   "ticket_url": "https://artatix.co.id/event/artefac_uns_2026",
   "created_at": "2026-12-26T04:47:07.049082+00:00",
   "city": "Karanganyar"
+ },
+ {
+  "slug": "dept-indonesia-tour-2027-surabaya-2027-01-15",
+  "title": "DEPT Indonesia Tour 2027 — Surabaya",
+  "title_en": "DEPT Indonesia Tour 2027 — Surabaya",
+  "category": "konser",
+  "venue": "Kedai Harapan Djaja Signature (Sky Garden Magical Forest), Surabaya",
+  "event_date": "2027-01-15",
+  "end_date": null,
+  "lineup": "DEPT",
+  "price_label": "Rp150.000 (termasuk 1 minuman & snack)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798283547921-618716.webp",
+  "ticket_url": "https://www.goersapp.com/collections/music-nightlife--ticketmusic",
+  "created_at": "2026-12-26T04:47:07.049082+00:00",
+  "city": "Surabaya"
  },
  {
   "slug": "bigbang-jakarta-2027-jakarta-2027-01-16",
@@ -3450,21 +3450,6 @@
   "city": "Bali"
  },
  {
-  "slug": "medan-festival-music-medan-2027-01-16",
-  "title": "Medan Festival Music",
-  "title_en": "Medan Festival Music",
-  "category": "festival",
-  "venue": "Gedung Serbaguna Pemprovsu, Jl. Williem Iskandar No.9, Medan",
-  "event_date": "2027-01-16",
-  "end_date": null,
-  "lineup": "Padi Reborn, Secret Recipe, Glitromantic, Grasspark, SGS7",
-  "price_label": "Rp185.000–Rp335.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798416780975-619903.jpg",
-  "ticket_url": "https://mantravent.com",
-  "created_at": "2026-12-26T04:47:07.049082+00:00",
-  "city": "Medan"
- },
- {
   "slug": "merekah-project-live-the-first-chapter-blora-2027-01-16",
   "title": "Merekah Project Live: The First Chapter",
   "title_en": "Merekah Project Live: The First Chapter",
@@ -3508,6 +3493,21 @@
   "ticket_url": "https://www.goersapp.com/events/sound-groove-festival-vol-5--soundgroovefestivalvol5",
   "created_at": "2026-12-07T12:38:23.11653+00:00",
   "city": "Tangerang"
+ },
+ {
+  "slug": "medan-festival-music-medan-2027-01-16",
+  "title": "Medan Festival Music",
+  "title_en": "Medan Festival Music",
+  "category": "festival",
+  "venue": "Gedung Serbaguna Pemprovsu, Jl. Williem Iskandar No.9, Medan",
+  "event_date": "2027-01-16",
+  "end_date": null,
+  "lineup": "Padi Reborn, Secret Recipe, Glitromantic, Grasspark, SGS7",
+  "price_label": "Rp185.000–Rp335.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798416780975-619903.jpg",
+  "ticket_url": "https://mantravent.com",
+  "created_at": "2026-12-26T04:47:07.049082+00:00",
+  "city": "Medan"
  },
  {
   "slug": "3butes-aeterna-bandung-2027-01-16",
@@ -3615,19 +3615,19 @@
   "city": "Garut"
  },
  {
-  "slug": "sekitar-fest-2027-sumbawa-barat",
-  "title": "Sekitar Fest 2027",
-  "title_en": "Sekitar Fest 2027",
-  "category": "festival",
-  "venue": "Kuang, Kecamatan Taliwang, Kabupaten Sumbawa Barat",
+  "slug": "amora-1-0-intimate-concert-by-soul-yogyakarta-2027-01-23",
+  "title": "Amora 1.0 - Intimate Concert by Soul",
+  "title_en": null,
+  "category": "konser",
+  "venue": "Sportorium UMY, Yogyakarta",
   "event_date": "2027-01-23",
-  "end_date": null,
-  "lineup": "For Revenge, Perunggu, Raim Laode, Hindia, Bernadya, Pamungkas, Rizky Febian, SO7",
-  "price_label": "Early Bird General Rp100.000 · Early Bird VIP Standing Rp200.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795534400937-sekitar-fest-2027.jpg",
-  "ticket_url": "https://pytixs.com/id/event/sekitar-fest-2027",
-  "created_at": "2026-11-24T15:27:54.554699+00:00",
-  "city": "Sumbawa Barat"
+  "end_date": "2027-01-23",
+  "lineup": "KLa Project, Jikustik, Ebiet G. Ade, Letto",
+  "price_label": "CAT 1 Rp 849.000 - CAT 2 Rp 1.279.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797414366897-606228.jpg",
+  "ticket_url": "https://amoraconcert.id",
+  "created_at": "2026-12-16T09:41:48.897025+00:00",
+  "city": "Yogyakarta"
  },
  {
   "slug": "akmu-akdongdeul-jakarta-2027",
@@ -3643,6 +3643,21 @@
   "ticket_url": "https://www.loket.com/event/akmu-asia-tour-2027-akdongdeul-in-jakarta_wJDg",
   "created_at": "2026-11-21T18:26:06.213664+00:00",
   "city": "Jakarta"
+ },
+ {
+  "slug": "meraya-festival-2027-medan-2027-01-23",
+  "title": "Meraya Festival 2027",
+  "title_en": null,
+  "category": "konser",
+  "venue": "Lapangan Parkir Lotte Grosir, Medan",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "Tulus\nHindia\nShanghai Karate Club\nProu",
+  "price_label": "Mulai Rp175.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797483652751-607010.jpg",
+  "ticket_url": "https://tiketmart.com/en/event/cmqykp51208xlw21cmjdod5mq",
+  "created_at": "2026-12-17T04:59:51.90705+00:00",
+  "city": "Medan"
  },
  {
   "slug": "the-two-of-us-afgan-rossa-bandung-2027-01-23",
@@ -3675,19 +3690,19 @@
   "city": "Kuningan"
  },
  {
-  "slug": "meraya-festival-2027-medan-2027-01-23",
-  "title": "Meraya Festival 2027",
-  "title_en": null,
-  "category": "konser",
-  "venue": "Lapangan Parkir Lotte Grosir, Medan",
+  "slug": "sekitar-fest-2027-sumbawa-barat",
+  "title": "Sekitar Fest 2027",
+  "title_en": "Sekitar Fest 2027",
+  "category": "festival",
+  "venue": "Kuang, Kecamatan Taliwang, Kabupaten Sumbawa Barat",
   "event_date": "2027-01-23",
   "end_date": null,
-  "lineup": "Tulus\nHindia\nShanghai Karate Club\nProu",
-  "price_label": "Mulai Rp175.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797483652751-607010.jpg",
-  "ticket_url": "https://tiketmart.com/en/event/cmqykp51208xlw21cmjdod5mq",
-  "created_at": "2026-12-17T04:59:51.90705+00:00",
-  "city": "Medan"
+  "lineup": "For Revenge, Perunggu, Raim Laode, Hindia, Bernadya, Pamungkas, Rizky Febian, SO7",
+  "price_label": "Early Bird General Rp100.000 · Early Bird VIP Standing Rp200.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795534400937-sekitar-fest-2027.jpg",
+  "ticket_url": "https://pytixs.com/id/event/sekitar-fest-2027",
+  "created_at": "2026-11-24T15:27:54.554699+00:00",
+  "city": "Sumbawa Barat"
  },
  {
   "slug": "enhypen-blood-saga-jakarta-2027",
@@ -3720,36 +3735,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "kaha-fest-kapuas-hulu-2027",
-  "title": "Kaha Fest",
-  "title_en": "Kaha Fest",
-  "category": "konser",
-  "venue": "Stadion Uncak Kapuas Hulu, Kabupaten Kapuas Hulu",
-  "event_date": "2027-01-23",
-  "end_date": null,
-  "lineup": "Ecko Show, Younglex",
-  "price_label": "Info menyusul",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009475416-539638.jpg",
-  "ticket_url": "https://kahafest2026.vercel.app/#tiket",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Kapuas Hulu"
- },
- {
-  "slug": "amora-1-0-intimate-concert-by-soul-yogyakarta-2027-01-23",
-  "title": "Amora 1.0 - Intimate Concert by Soul",
-  "title_en": null,
-  "category": "konser",
-  "venue": "Sportorium UMY, Yogyakarta",
-  "event_date": "2027-01-23",
-  "end_date": "2027-01-23",
-  "lineup": "KLa Project, Jikustik, Ebiet G. Ade, Letto",
-  "price_label": "CAT 1 Rp 849.000 - CAT 2 Rp 1.279.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797414366897-606228.jpg",
-  "ticket_url": "https://amoraconcert.id",
-  "created_at": "2026-12-16T09:41:48.897025+00:00",
-  "city": "Yogyakarta"
- },
- {
   "slug": "songlist-festival-cirebon-2027-01-23",
   "title": "SONGLIST FESTIVAL",
   "title_en": "SONGLIST FESTIVAL",
@@ -3765,19 +3750,34 @@
   "city": "Cirebon"
  },
  {
-  "slug": "kapal-api-rame-rame-radio-cakra-festival-nu-katilu-bersama-ajm-empire-bandung-2027-01-24",
-  "title": "Kapal Api Rame-Rame Radio Cakra Festival Nu Katilu Bersama AJM Empire",
-  "title_en": "Kapal Api Rame-Rame Radio Cakra Festival Nu Katilu with AJM Empire",
-  "category": "festival",
-  "venue": "Lapangan Tegalega",
+  "slug": "kaha-fest-kapuas-hulu-2027",
+  "title": "Kaha Fest",
+  "title_en": "Kaha Fest",
+  "category": "konser",
+  "venue": "Stadion Uncak Kapuas Hulu, Kabupaten Kapuas Hulu",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "Ecko Show, Younglex",
+  "price_label": "Info menyusul",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009475416-539638.jpg",
+  "ticket_url": "https://kahafest2026.vercel.app/#tiket",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Kapuas Hulu"
+ },
+ {
+  "slug": "a-gala-mandopop-evening-jakarta-2027",
+  "title": "A Gala Mandopop Evening Jakarta 2027",
+  "title_en": "A Gala Mandopop Evening Jakarta 2027",
+  "category": "konser",
+  "venue": "NICE PIK 2, Jakarta Utara",
   "event_date": "2027-01-24",
   "end_date": null,
-  "lineup": "UNGU\nWIKA SALIM\nRIKA RAFIKA\nBIAN GINDAS\nBUNGSU BANDUNG\nNOVIA ROZMA\nYAYAN JATNIKA\nImeymey\nRya Fitria KDI\nSrimega\nNina Mincreung\nCheppy Zamani\nAri Batara\nAjang Nassar\nArief Kaka\nIkeu Kekey Marema\nRando Sembiring\nAbinaya\nDella Nalurita\nTika Diaz\nSilvia Makarov\nLina Tespong",
-  "price_label": "Gratis (Jalan Sehat Rp30.000)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796675209228-589551.jpg",
-  "ticket_url": "https://linktr.ee/radiocakrabandungfm?utm_source=linktree_profile_share&ltsid=b8d22b2a-f476-453d-9b56-aee727f24701",
-  "created_at": "2026-12-07T20:16:54.494761+00:00",
-  "city": "Bandung"
+  "lineup": "Hai Lai A Mu, Nicholas Teo, Desy Huang",
+  "price_label": "Cek penjual tiket resmi",
+  "poster_url": null,
+  "ticket_url": "https://www.mandopopgala.com",
+  "created_at": "2026-12-20T04:03:44.972981+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "campur-campur-fest-makassar-2027",
@@ -3795,19 +3795,19 @@
   "city": "Makassar"
  },
  {
-  "slug": "a-gala-mandopop-evening-jakarta-2027",
-  "title": "A Gala Mandopop Evening Jakarta 2027",
-  "title_en": "A Gala Mandopop Evening Jakarta 2027",
-  "category": "konser",
-  "venue": "NICE PIK 2, Jakarta Utara",
+  "slug": "kapal-api-rame-rame-radio-cakra-festival-nu-katilu-bersama-ajm-empire-bandung-2027-01-24",
+  "title": "Kapal Api Rame-Rame Radio Cakra Festival Nu Katilu Bersama AJM Empire",
+  "title_en": "Kapal Api Rame-Rame Radio Cakra Festival Nu Katilu with AJM Empire",
+  "category": "festival",
+  "venue": "Lapangan Tegalega",
   "event_date": "2027-01-24",
   "end_date": null,
-  "lineup": "Hai Lai A Mu, Nicholas Teo, Desy Huang",
-  "price_label": "Cek penjual tiket resmi",
-  "poster_url": null,
-  "ticket_url": "https://www.mandopopgala.com",
-  "created_at": "2026-12-20T04:03:44.972981+00:00",
-  "city": "Jakarta"
+  "lineup": "UNGU\nWIKA SALIM\nRIKA RAFIKA\nBIAN GINDAS\nBUNGSU BANDUNG\nNOVIA ROZMA\nYAYAN JATNIKA\nImeymey\nRya Fitria KDI\nSrimega\nNina Mincreung\nCheppy Zamani\nAri Batara\nAjang Nassar\nArief Kaka\nIkeu Kekey Marema\nRando Sembiring\nAbinaya\nDella Nalurita\nTika Diaz\nSilvia Makarov\nLina Tespong",
+  "price_label": "Gratis (Jalan Sehat Rp30.000)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796675209228-589551.jpg",
+  "ticket_url": "https://linktr.ee/radiocakrabandungfm?utm_source=linktree_profile_share&ltsid=b8d22b2a-f476-453d-9b56-aee727f24701",
+  "created_at": "2026-12-07T20:16:54.494761+00:00",
+  "city": "Bandung"
  },
  {
   "slug": "post-order-party-jakarta-2027-01-27",
