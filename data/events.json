@@ -2820,19 +2820,19 @@
   "city": "Demak"
  },
  {
-  "slug": "swara-prambanan-2026-yogyakarta-2026-12-31",
-  "title": "Swara Prambanan 2026",
-  "title_en": "Swara Prambanan 2026",
+  "slug": "malam-tahun-baru-2027-bundaran-hi-jakarta",
+  "title": "Saya, Kamu, Kita Semua Sambut Tahun Baru 2027 di Jakarta - Bundaran HI",
+  "title_en": "Ring in 2027 in Jakarta - New Year’s Eve at Bundaran HI",
   "category": "festival",
-  "venue": "Lapangan Brahma dan Wisnu, Candi Prambanan, Sleman",
+  "venue": "Bundaran HI, kawasan Sudirman-Thamrin, Jakarta Pusat",
   "event_date": "2026-12-31",
-  "end_date": null,
-  "lineup": "Pamungkas\nAstrid\n510\nOm Janema\nSkandal\nSunlotus\nNiskala",
-  "price_label": "Mulai Rp50.000 (reguler Rp100.000)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798500877295-620565.jpg",
-  "ticket_url": "https://fasticket.id/acara/swara-prambanan-2026",
-  "created_at": "2026-12-28T23:29:07.533624+00:00",
-  "city": "Yogyakarta"
+  "end_date": "2027-01-01",
+  "lineup": "Wali Band\nDenny Caknan\nWika Salim\nMoluccan Soul\nIndahkus\nPasming Based\nClub Dangdut Racun\nHeritage Band\nRara Sudirman\nBellaqueen\nSkarbu\nSeroja Band\nHalfband",
+  "price_label": "Gratis",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798219439975-618109.jpg",
+  "ticket_url": null,
+  "created_at": "2026-12-25T17:17:46.33271+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "the-grand-2027-new-years-celebration-morazen-surabaya-2026",
@@ -3075,19 +3075,19 @@
   "city": "Yogyakarta"
  },
  {
-  "slug": "malam-tahun-baru-2027-bundaran-hi-jakarta",
-  "title": "Malam Tahun Baru Jakarta 2027 di Bundaran HI: Satu Kota, Seribu Cerita",
-  "title_en": "Jakarta New Year's Eve 2027 at Bundaran HI",
+  "slug": "swara-prambanan-2026-yogyakarta-2026-12-31",
+  "title": "Swara Prambanan 2026",
+  "title_en": "Swara Prambanan 2026",
   "category": "festival",
-  "venue": "Bundaran HI, kawasan Sudirman-Thamrin, Jakarta Pusat",
+  "venue": "Lapangan Brahma dan Wisnu, Candi Prambanan, Sleman",
   "event_date": "2026-12-31",
-  "end_date": "2027-01-01",
-  "lineup": "Wali Band\nDenny Caknan\nWika Salim\nMoluccan Soul\nIndahkus\nPasming Based\nClub Dangdut Racun\nHeritage Band\nRara Sudirman\nBellaqueen\nSkarbu\nSeroja Band\nHalfband",
-  "price_label": "Gratis",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798219439975-618109.jpg",
-  "ticket_url": null,
-  "created_at": "2026-12-25T17:17:46.33271+00:00",
-  "city": "Jakarta"
+  "end_date": null,
+  "lineup": "Pamungkas\nAstrid\n510\nOm Janema\nSkandal\nSunlotus\nNiskala",
+  "price_label": "Mulai Rp50.000 (reguler Rp100.000)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798500877295-620565.jpg",
+  "ticket_url": "https://fasticket.id/acara/swara-prambanan-2026",
+  "created_at": "2026-12-28T23:29:07.533624+00:00",
+  "city": "Yogyakarta"
  },
  {
   "slug": "jazz-cosplay-party-kebumen-2027-01-02",
