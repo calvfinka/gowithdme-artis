@@ -1931,27 +1931,6 @@
   ],
   "photo": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749e5f175b82d79aa6a54da84e"
  },
- "510": {
-  "name": "510",
-  "kota_asal": "Bandung",
-  "tahun_aktif_mulai": 2021,
-  "bio_singkat": "510 adalah grup musik rock alternatif asal Bandung yang terbentuk pada pertengahan tahun 2021.",
-  "links": [
-   {
-    "platform": "spotify",
-    "url": "https://open.spotify.com/artist/298CtZa1wRSxNc38FmWbiX"
-   },
-   {
-    "platform": "instagram",
-    "url": "https://www.instagram.com/510.angelic"
-   },
-   {
-    "platform": "applemusic",
-    "url": "https://music.apple.com/id/artist/510/463857296"
-   }
-  ],
-  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517475a41be008464a74f537e875"
- },
  "alpha-drive-one": {
   "name": "ALPHA DRIVE ONE",
   "genre": "K-pop",
@@ -1987,6 +1966,28 @@
    }
   ],
   "photo": "https://i.scdn.co/image/ab6761610000e5eba59a5bcab211f964fe9bfb06"
+ },
+ "510": {
+  "name": "510",
+  "kota_asal": "Bandung",
+  "tahun_aktif_mulai": 2021,
+  "bio_singkat": "510 adalah grup musik rock alternatif asal Bandung yang terbentuk pada pertengahan tahun 2021.",
+  "label": "Kalimasada Records",
+  "links": [
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/298CtZa1wRSxNc38FmWbiX"
+   },
+   {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/510.angelic"
+   },
+   {
+    "platform": "applemusic",
+    "url": "https://music.apple.com/id/artist/510/463857296"
+   }
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517475a41be008464a74f537e875"
  },
  "hindia": {
   "name": "Hindia",
