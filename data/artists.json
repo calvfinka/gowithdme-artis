@@ -5510,8 +5510,13 @@
    {
     "platform": "tiktok",
     "url": "https://www.tiktok.com/@ramaditya.adikara"
+   },
+   {
+    "platform": "spotify",
+    "url": "https://open.spotify.com/artist/4g69iZz2nk9El5Zf3ttiBN"
    }
-  ]
+  ],
+  "photo": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174925b775f97f11d729faa0bad"
  },
  "painful-by-kisses": {
   "name": "Painful By Kisses"
@@ -5705,6 +5710,12 @@
   "tahun_aktif_mulai": 2019,
   "bio_singkat": "Nama panggung Siprianus Bhuka, penyanyi, rapper, dan pencipta lagu asal Ngada, Flores, NTT (lahir 22 November 1993). Dikenal sebagai figur gelombang \"Pop Timur\" lewat lagu “Tabola Bale” (2025) bersama Jacson Zeran, Juan Reza, dan Diva Aurel. Album perdananya, “Taguling Guling”, dirilis pada 16 Januari 2026."
  },
+ "ello": {
+  "name": "Ello"
+ },
+ "virzha": {
+  "name": "Virzha"
+ },
  "jacson-zeran": {
   "name": "Jacson Zeran",
   "genre": "Pop Timur, hip hop",
@@ -5864,5 +5875,26 @@
  },
  "niskala": {
   "name": "Niskala"
+ },
+ "wawes": {
+  "name": "Wawes"
+ },
+ "hunian": {
+  "name": "Hunian"
+ },
+ "bima-ayman-mojo": {
+  "name": "Bima Ayman Mojo"
+ },
+ "mitha-talahatu": {
+  "name": "Mitha Talahatu"
+ },
+ "miguel-kaidel": {
+  "name": "Miguel Kaidel"
+ },
+ "juicy-luicy": {
+  "name": "Juicy Luicy"
+ },
+ "iwan-fals": {
+  "name": "Iwan Fals"
  }
 }
