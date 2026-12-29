@@ -3630,21 +3630,6 @@
   "city": "Sumbawa Barat"
  },
  {
-  "slug": "westlife-anniversary-tour-jakarta-2027",
-  "title": "Westlife — The Anniversary World Tour (Jakarta)",
-  "title_en": "Westlife — The Anniversary World Tour (Jakarta)",
-  "category": "konser",
-  "venue": "Stadion Utama Gelora Bung Karno (GBK), Senayan, Jakarta",
-  "event_date": "2027-01-23",
-  "end_date": null,
-  "lineup": "Westlife",
-  "price_label": "Rp850.000 – Rp2.750.000 (belum termasuk pajak & biaya)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009350717-539636.jpg",
-  "ticket_url": "https://widget.loket.com/widget/ytuxagivpgcfvkxta",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "terestra-symphony-of-bumi-pertiwi-bandung-2027-01-23",
   "title": "TERESTRA: Symphony of Bumi Pertiwi",
   "title_en": "TERESTRA: Symphony of Bumi Pertiwi",
@@ -3658,6 +3643,21 @@
   "ticket_url": "https://tixtune.com/events/terestra-concert-2027",
   "created_at": "2026-12-29T00:09:55.311767+00:00",
   "city": "Bandung"
+ },
+ {
+  "slug": "westlife-anniversary-tour-jakarta-2027",
+  "title": "Westlife — The Anniversary World Tour (Jakarta)",
+  "title_en": "Westlife — The Anniversary World Tour (Jakarta)",
+  "category": "konser",
+  "venue": "Stadion Utama Gelora Bung Karno (GBK), Senayan, Jakarta",
+  "event_date": "2027-01-23",
+  "end_date": null,
+  "lineup": "Westlife",
+  "price_label": "Rp850.000 – Rp2.750.000 (belum termasuk pajak & biaya)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009350717-539636.jpg",
+  "ticket_url": "https://widget.loket.com/widget/ytuxagivpgcfvkxta",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "radio-show-tvone-reborn-kuningan-2027",
@@ -4644,7 +4644,7 @@
   "end_date": null,
   "lineup": "Tony Ann",
   "price_label": "Mulai Rp750.000",
-  "poster_url": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798503160327-620617.jpg",
   "ticket_url": "https://megatix.co.id/events/tony-ann-bandung-2027",
   "created_at": "2026-12-29T00:09:55.311767+00:00",
   "city": "Bandung"
