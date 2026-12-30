@@ -3930,21 +3930,6 @@
   "city": "Manado"
  },
  {
-  "slug": "nancy-ajram-jakarta-2027",
-  "title": "Nancy Ajram Live in Jakarta 2027",
-  "title_en": "Nancy Ajram Live in Jakarta 2027",
-  "category": "konser",
-  "venue": "Istora Senayan, Jakarta",
-  "event_date": "2027-01-30",
-  "end_date": null,
-  "lineup": "Nancy Ajram",
-  "price_label": "Mulai Rp1.150.000 (cek situs resmi)",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009000383-539631.jpg",
-  "ticket_url": "https://nancyajramjakarta.com/",
-  "created_at": "2026-11-18T09:17:49.690377+00:00",
-  "city": "Jakarta"
- },
- {
   "slug": "grab-it-fast-2027-bogor",
   "title": "Grab It Fast 2027",
   "title_en": "Grab It Fast 2027",
@@ -3958,6 +3943,21 @@
   "ticket_url": "https://fasticket.id/acara/grab-it-fast-2027",
   "created_at": "2026-12-14T09:18:51.168754+00:00",
   "city": "Bogor"
+ },
+ {
+  "slug": "nancy-ajram-jakarta-2027",
+  "title": "Nancy Ajram Live in Jakarta 2027",
+  "title_en": "Nancy Ajram Live in Jakarta 2027",
+  "category": "konser",
+  "venue": "Istora Senayan, Jakarta",
+  "event_date": "2027-01-30",
+  "end_date": null,
+  "lineup": "Nancy Ajram",
+  "price_label": "Mulai Rp1.150.000 (cek situs resmi)",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1795009000383-539631.jpg",
+  "ticket_url": "https://nancyajramjakarta.com/",
+  "created_at": "2026-11-18T09:17:49.690377+00:00",
+  "city": "Jakarta"
  },
  {
   "slug": "a-night-with-michelle-purnomo-surabaya-2027-01-30",
@@ -4065,19 +4065,19 @@
   "city": "Cirebon"
  },
  {
-  "slug": "arirang-night-party-jakarta-2027-01-31",
-  "title": "Arirang Night Party",
-  "title_en": "Arirang Night Party",
-  "category": "konser",
-  "venue": "Citra Xperience Kemayoran (Outdoor Area), Jakarta",
+  "slug": "monster-of-noise-iiii-bandung-2027-01-31",
+  "title": "Monster of Noise IIII",
+  "title_en": "Monster of Noise IIII",
+  "category": "festival",
+  "venue": "Laswi Heritage, Bandung",
   "event_date": "2027-01-31",
   "end_date": null,
-  "lineup": "Noraebang bertema BTS",
-  "price_label": "Mulai Rp80.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798283614084-618712.jpg",
-  "ticket_url": "https://artatix.co.id/event/arirang_night_party",
+  "lineup": "Total Chaos\nStrife\nDeviloof\nBurgerkill\nEdane\nRomi & The Jahats\nSukatani\nFSTVLST\nDongker\nTCUKIMAY\nJasad\nOutright\nStrangers\nTurtles Jr\nUnder18\nRentenir\nDajjal\nRevenge The Fate\nThreesixty\nResidual\nTuak Berontak\nCalloused\nPower Bentar\nHajar Jahanam\nStivoid",
+  "price_label": "Mulai Rp99.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798280312555-618650.jpg",
+  "ticket_url": "https://artatix.co.id/event/monster_of_noise_iiii",
   "created_at": "2026-12-26T04:47:07.049082+00:00",
-  "city": "Jakarta"
+  "city": "Bandung"
  },
  {
   "slug": "swarafest-cerita-penuh-makna-samarinda-2027",
@@ -4095,19 +4095,19 @@
   "city": "Samarinda"
  },
  {
-  "slug": "monster-of-noise-iiii-bandung-2027-01-31",
-  "title": "Monster of Noise IIII",
-  "title_en": "Monster of Noise IIII",
-  "category": "festival",
-  "venue": "Laswi Heritage, Bandung",
+  "slug": "arirang-night-party-jakarta-2027-01-31",
+  "title": "Arirang Night Party",
+  "title_en": "Arirang Night Party",
+  "category": "konser",
+  "venue": "Citra Xperience Kemayoran (Outdoor Area), Jakarta",
   "event_date": "2027-01-31",
   "end_date": null,
-  "lineup": "Total Chaos\nStrife\nDeviloof\nBurgerkill\nEdane\nRomi & The Jahats\nSukatani\nFSTVLST\nDongker\nTCUKIMAY\nJasad\nOutright\nStrangers\nTurtles Jr\nUnder18\nRentenir\nDajjal\nRevenge The Fate\nThreesixty\nResidual\nTuak Berontak\nCalloused\nPower Bentar\nHajar Jahanam\nStivoid",
-  "price_label": "Mulai Rp99.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798280312555-618650.jpg",
-  "ticket_url": "https://artatix.co.id/event/monster_of_noise_iiii",
+  "lineup": "Noraebang bertema BTS",
+  "price_label": "Mulai Rp80.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798283614084-618712.jpg",
+  "ticket_url": "https://artatix.co.id/event/arirang_night_party",
   "created_at": "2026-12-26T04:47:07.049082+00:00",
-  "city": "Bandung"
+  "city": "Jakarta"
  },
  {
   "slug": "manakala-spirit-60-smada-banjarmasin-2027-02-05",
@@ -4230,21 +4230,6 @@
   "city": "Jakarta"
  },
  {
-  "slug": "gemaria-fest-singkawang-2027-03-20",
-  "title": "Gemaria Fest 2027 Singkawang",
-  "title_en": "Gemaria Fest 2027 Singkawang",
-  "category": "konser",
-  "venue": "Stadion Kridasana, Singkawang",
-  "event_date": "2027-03-20",
-  "end_date": null,
-  "lineup": "Dewa 19 feat. Ello\nMr. Jono & Joni",
-  "price_label": "Mulai Rp219.000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904037583-599750.jpg",
-  "ticket_url": "https://snaptix.id/events/gemaria-fest-2027",
-  "created_at": "2026-12-10T11:58:37.481316+00:00",
-  "city": "Singkawang"
- },
- {
   "slug": "kroya-fest-2027-2027-03-20",
   "title": "Kroya Fest 2027",
   "title_en": null,
@@ -4258,6 +4243,21 @@
   "ticket_url": null,
   "created_at": "2026-12-19T12:43:00.513038+00:00",
   "city": "Cilacap"
+ },
+ {
+  "slug": "gemaria-fest-singkawang-2027-03-20",
+  "title": "Gemaria Fest 2027 Singkawang",
+  "title_en": "Gemaria Fest 2027 Singkawang",
+  "category": "konser",
+  "venue": "Stadion Kridasana, Singkawang",
+  "event_date": "2027-03-20",
+  "end_date": null,
+  "lineup": "Dewa 19 feat. Ello\nMr. Jono & Joni",
+  "price_label": "Mulai Rp219.000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796904037583-599750.jpg",
+  "ticket_url": "https://snaptix.id/events/gemaria-fest-2027",
+  "created_at": "2026-12-10T11:58:37.481316+00:00",
+  "city": "Singkawang"
  },
  {
   "slug": "txt-steal-the-wind-jakarta-2027",
@@ -4335,6 +4335,21 @@
   "city": "Lahat"
  },
  {
+  "slug": "toto-50th-anniversary-jakarta-2027",
+  "title": "TOTO 50th Anniversary Tour 2027 – Live in Jakarta",
+  "title_en": "TOTO 50th Anniversary Tour 2027 – Live in Jakarta",
+  "category": "konser",
+  "venue": "Beach City International Stadium, Ancol, Jakarta Utara",
+  "event_date": "2027-04-02",
+  "end_date": "2027-04-02",
+  "lineup": "TOTO, Steve Lukather, Joseph Williams",
+  "price_label": "Rp950.000 – Rp4.500.000 (belum termasuk pajak & biaya)",
+  "poster_url": "https://totojkt.com/assets/images/image03.jpg?v=c4b50f7e",
+  "ticket_url": "https://totojkt.com/",
+  "created_at": "2026-11-24T19:45:41.401095+00:00",
+  "city": "Jakarta"
+ },
+ {
   "slug": "ruang-berpesta-2027-kediri-2027-04-02",
   "title": "Ruang Berpesta 2027 - Kediri",
   "title_en": "Ruang Berpesta 2027 - Kediri",
@@ -4350,19 +4365,34 @@
   "city": "Kediri"
  },
  {
-  "slug": "toto-50th-anniversary-jakarta-2027",
-  "title": "TOTO 50th Anniversary Tour 2027 – Live in Jakarta",
-  "title_en": "TOTO 50th Anniversary Tour 2027 – Live in Jakarta",
+  "slug": "smd-rindu-berisik-fest-samarinda-2027",
+  "title": "SMD - Rindu Berisik Fest.",
+  "title_en": "SMD - Rindu Berisik Fest.",
   "category": "konser",
-  "venue": "Beach City International Stadium, Ancol, Jakarta Utara",
-  "event_date": "2027-04-02",
-  "end_date": "2027-04-02",
-  "lineup": "TOTO, Steve Lukather, Joseph Williams",
-  "price_label": "Rp950.000 – Rp4.500.000 (belum termasuk pajak & biaya)",
-  "poster_url": "https://totojkt.com/assets/images/image03.jpg?v=c4b50f7e",
-  "ticket_url": "https://totojkt.com/",
-  "created_at": "2026-11-24T19:45:41.401095+00:00",
-  "city": "Jakarta"
+  "venue": "Lap. Parkir GOR Kadrie Oening, Samarinda",
+  "event_date": "2027-04-03",
+  "end_date": null,
+  "lineup": "PAMUNGKAS, INDAHKUS, The Jeblogs, 2MINGGU",
+  "price_label": "Mulai Rp179.000",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6CBJCNSFCGSCHDWPQVSS9RD/1200w.webp",
+  "ticket_url": "https://www.yesplis.com/event/rindu-berisik-festival-samarinda",
+  "created_at": "2026-11-17T00:06:36.882091+00:00",
+  "city": "Samarinda"
+ },
+ {
+  "slug": "people-land-purwokerto-2027-04-03",
+  "title": "People Land Purwokerto 2027",
+  "title_en": "People Land Purwokerto 2027",
+  "category": "festival",
+  "venue": "GOR Satria, Purwokerto",
+  "event_date": "2027-04-03",
+  "end_date": null,
+  "lineup": "Denny Caknan\nfor Revenge\nThe Panturas\nOm Abidin x Aldi Taher",
+  "price_label": "Cek harga di Goers",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798590368648-621422.jpg",
+  "ticket_url": "https://www.goersapp.com/events/schedules/people-land-purwokerto-created-by-sound-groove-festival--peopleland/2027-04-03",
+  "created_at": "2026-12-30T00:13:23.642903+00:00",
+  "city": "Purwokerto"
  },
  {
   "slug": "the-script-man-in-the-arena-jakarta-2027",
@@ -4393,36 +4423,6 @@
   "ticket_url": "https://inspiretix.id",
   "created_at": "2026-12-16T04:06:18.10933+00:00",
   "city": "Jakarta"
- },
- {
-  "slug": "people-land-purwokerto-2027-04-03",
-  "title": "People Land Purwokerto 2027",
-  "title_en": "People Land Purwokerto 2027",
-  "category": "festival",
-  "venue": "GOR Satria, Purwokerto",
-  "event_date": "2027-04-03",
-  "end_date": null,
-  "lineup": "Denny Caknan\nfor Revenge\nThe Panturas\nOm Abidin x Aldi Taher",
-  "price_label": "Cek harga di Goers",
-  "poster_url": null,
-  "ticket_url": "https://www.goersapp.com/events/schedules/people-land-purwokerto-created-by-sound-groove-festival--peopleland/2027-04-03",
-  "created_at": "2026-12-30T00:13:23.642903+00:00",
-  "city": "Purwokerto"
- },
- {
-  "slug": "smd-rindu-berisik-fest-samarinda-2027",
-  "title": "SMD - Rindu Berisik Fest.",
-  "title_en": "SMD - Rindu Berisik Fest.",
-  "category": "konser",
-  "venue": "Lap. Parkir GOR Kadrie Oening, Samarinda",
-  "event_date": "2027-04-03",
-  "end_date": null,
-  "lineup": "PAMUNGKAS, INDAHKUS, The Jeblogs, 2MINGGU",
-  "price_label": "Mulai Rp179.000",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6CBJCNSFCGSCHDWPQVSS9RD/1200w.webp",
-  "ticket_url": "https://www.yesplis.com/event/rindu-berisik-festival-samarinda",
-  "created_at": "2026-11-17T00:06:36.882091+00:00",
-  "city": "Samarinda"
  },
  {
   "slug": "euphiverse-live-cirebon-2027-04-04",
