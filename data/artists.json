@@ -5716,6 +5716,28 @@
  "virzha": {
   "name": "Virzha"
  },
+ "opick": {
+  "name": "Opick",
+  "genre": "Religi"
+ },
+ "nasida-ria": {
+  "name": "Nasida Ria",
+  "genre": "Kasidah",
+  "kota_asal": "Semarang"
+ },
+ "laluna-music": {
+  "name": "Laluna Music",
+  "genre": "Dangdut koplo"
+ },
+ "kerispatih": {
+  "name": "Kerispatih",
+  "genre": "Pop",
+  "kota_asal": "Jakarta"
+ },
+ "sammy-simorangkir": {
+  "name": "Sammy Simorangkir",
+  "genre": "Pop"
+ },
  "jacson-zeran": {
   "name": "Jacson Zeran",
   "genre": "Pop Timur, hip hop",
