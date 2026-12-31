@@ -4327,9 +4327,9 @@
   "venue": "Halaman GOR Satria, Purwokerto",
   "event_date": "2027-03-20",
   "end_date": null,
-  "lineup": "NDX AKA\nNdarboy Genk",
+  "lineup": "NDX AKA\nNdarboy Genk\nGuyon Waton",
   "price_label": "Mulai Rp100.000",
-  "poster_url": null,
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1798714068343-623099.jpg",
   "ticket_url": "https://artatix.co.id/event/bestieval_purwokerto_vol3",
   "created_at": "2026-12-31T10:23:09.661715+00:00",
   "city": "Purwokerto"
