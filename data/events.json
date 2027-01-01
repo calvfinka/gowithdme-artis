@@ -150,19 +150,19 @@
   "city": "Bogor"
  },
  {
-  "slug": "surabaya-urban-fest-vol-5",
-  "title": "Surabaya Urban Fest Vol 5",
+  "slug": "weekend-hardcore-solo-2026",
+  "title": "Weekend Hardcore",
   "title_en": null,
   "category": "konser",
-  "venue": "Halaman Balai Pemuda, Surabaya",
+  "venue": "Lokananta Studio, Surakarta",
   "event_date": "2026-11-20",
-  "end_date": "2026-11-22",
-  "lineup": "DJ Bernard",
-  "price_label": "Info menyusul",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M7EPRXTNPCQRGDZET6D34WE0/800w.webp",
-  "ticket_url": "https://infokonser.id/konser/surabaya-urban-fest-vol-5",
+  "end_date": "2026-11-20",
+  "lineup": "Line-up menyusul",
+  "price_label": "Rp40.000 – Rp60.000",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6WJGS03KVCHK3SJTZ8G719F/800w.webp",
+  "ticket_url": "https://infokonser.id/out/tickets/01M6WJGRHH7C7J4Y9K5BF27K52",
   "created_at": "2026-11-16T11:45:24.878743+00:00",
-  "city": "Surabaya"
+  "city": "Solo"
  },
  {
   "slug": "hiburan-rakyat-batak-2-jambi-2026",
@@ -210,19 +210,19 @@
   "city": "Malang"
  },
  {
-  "slug": "weekend-hardcore-solo-2026",
-  "title": "Weekend Hardcore",
+  "slug": "surabaya-urban-fest-vol-5",
+  "title": "Surabaya Urban Fest Vol 5",
   "title_en": null,
   "category": "konser",
-  "venue": "Lokananta Studio, Surakarta",
+  "venue": "Halaman Balai Pemuda, Surabaya",
   "event_date": "2026-11-20",
-  "end_date": "2026-11-20",
-  "lineup": "Line-up menyusul",
-  "price_label": "Rp40.000 – Rp60.000",
-  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M6WJGS03KVCHK3SJTZ8G719F/800w.webp",
-  "ticket_url": "https://infokonser.id/out/tickets/01M6WJGRHH7C7J4Y9K5BF27K52",
+  "end_date": "2026-11-22",
+  "lineup": "DJ Bernard",
+  "price_label": "Info menyusul",
+  "poster_url": "https://infokonser.id/storage/uploads/media/2026/11/01M7EPRXTNPCQRGDZET6D34WE0/800w.webp",
+  "ticket_url": "https://infokonser.id/konser/surabaya-urban-fest-vol-5",
   "created_at": "2026-11-16T11:45:24.878743+00:00",
-  "city": "Solo"
+  "city": "Surabaya"
  },
  {
   "slug": "soundrenaline-sana-sini-bandung",
@@ -2040,19 +2040,19 @@
   "city": "Jakarta"
  },
  {
-  "slug": "dbotanica-3rd-anniversary-evolution-bandung-2026-12-19",
-  "title": "d'botanica 3rd Anniversary: Celebration of Evolution",
-  "title_en": "d'botanica 3rd Anniversary: Celebration of Evolution",
-  "category": "festival",
-  "venue": "Main Atrium LGF, d'botanica Bandung, Jl. Dr. Djunjunan No. 143-149",
+  "slug": "nuon-fest-element-metropolitan-mall-bekasi-2026-12-19",
+  "title": "NUON Fest: Element di Metropolitan Mall Bekasi",
+  "title_en": "NUON Fest: Element at Metropolitan Mall Bekasi",
+  "category": "konser",
+  "venue": "Metropolitan Mall Bekasi, Outdoor Stage (Area Parkir Timur)",
   "event_date": "2026-12-19",
-  "end_date": null,
-  "lineup": "Fajar Noor\nVinapark\nThe Starlight\nSakatalu\nLepas Penat Music",
-  "price_label": "Haircut RP3000",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797274898331-604573.jpg",
+  "end_date": "2026-12-19",
+  "lineup": "Element",
+  "price_label": "Gratis",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797570166914-607818.jpg",
   "ticket_url": null,
-  "created_at": "2026-12-14T18:57:59.385843+00:00",
-  "city": "Bandung"
+  "created_at": "2026-12-18T05:00:25.368642+00:00",
+  "city": "Bekasi"
  },
  {
   "slug": "melawai-ceria-natal-di-jaksel-jakarta",
@@ -2250,19 +2250,19 @@
   "city": "Jakarta"
  },
  {
-  "slug": "nuon-fest-element-metropolitan-mall-bekasi-2026-12-19",
-  "title": "NUON Fest: Element di Metropolitan Mall Bekasi",
-  "title_en": "NUON Fest: Element at Metropolitan Mall Bekasi",
-  "category": "konser",
-  "venue": "Metropolitan Mall Bekasi, Outdoor Stage (Area Parkir Timur)",
+  "slug": "dbotanica-3rd-anniversary-evolution-bandung-2026-12-19",
+  "title": "d'botanica 3rd Anniversary: Celebration of Evolution",
+  "title_en": "d'botanica 3rd Anniversary: Celebration of Evolution",
+  "category": "festival",
+  "venue": "Main Atrium LGF, d'botanica Bandung, Jl. Dr. Djunjunan No. 143-149",
   "event_date": "2026-12-19",
-  "end_date": "2026-12-19",
-  "lineup": "Element",
-  "price_label": "Gratis",
-  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797570166914-607818.jpg",
+  "end_date": null,
+  "lineup": "Fajar Noor\nVinapark\nThe Starlight\nSakatalu\nLepas Penat Music",
+  "price_label": "Haircut RP3000",
+  "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1797274898331-604573.jpg",
   "ticket_url": null,
-  "created_at": "2026-12-18T05:00:25.368642+00:00",
-  "city": "Bekasi"
+  "created_at": "2026-12-14T18:57:59.385843+00:00",
+  "city": "Bandung"
  },
  {
   "slug": "mocca-pop-up-show-27th-anniversary-bandung-2026-12-20",
@@ -4642,7 +4642,7 @@
   "venue": "Secapa AD",
   "event_date": "2027-04-17",
   "end_date": "2027-04-18",
-  "lineup": "Perunggu\nLomba Sihir\nRumahsakit\n510\nAlkateri\nThe Jeblogs\nKalé\nNDX AKA\nPamungkas\nHIVI!\nLavora\nNaykilla\nAjeng Febria\nGuyon Waton\nSlo",
+  "lineup": "Perunggu\nLomba Sihir\nRumahsakit\n510\nAlkateri\nThe Jeblogs\nKalé\nNDX AKA\nPamungkas\nHIVI!\nLavora\nNaykilla\nAjeng Febria\nGuyon Waton",
   "price_label": "Mulai Rp135.000",
   "poster_url": "https://jhqkylnqvhrljpaknjcg.supabase.co/storage/v1/object/public/posters/1796903488130-599746.jpg",
   "ticket_url": "https://snaptix.id/events/euphoria-life-festival-2027",
